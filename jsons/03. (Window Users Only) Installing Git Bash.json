@@ -1,0 +1,357 @@
+{
+    "number": "03. (Window Users Only) Installing Git Bash",
+    "title": "no_title",
+    "full_text": "Now we will see how to download the command line on the Windows system. First we have to go to the browser and go to this link. Click on the Windows option. We will have different options as we click on the Windows option. And we will click on Click to Download. Click to download and our AXE file download will start. Click on it and we will have this window. Now we can setup our Git Bash from this window. To setup we will click on Next. And after that we will have this default file link. Then we will go to Next. Next we will have many options which will tick and untick. Now we have to click on the additional option which is on the desktop option. We will click on it and next. Next we will have to keep all the other things default. We will click on Next again. We will click on Next again. Now we can change this option and we can main our new branch. By the way, we will get the major significance of this change while reading the GitHub. There will be no difference in the terminal. Now we will click on Next. And here we will choose our Use GitHub and Optional Unix Toons option. That is, this third option. Then we will click on Next. Then we will click on Next again. We will leave all these things default and we will click on Next again. And finally, install. Now as soon as our installation will start, we will finish. And finally our Git Bash is installed. And along with that, our icon will be on the desktop for Git Bash. We can click on this icon and open our Git Bash. Now as soon as we open it, we will show some options. In the beginning, we can show our name. After that we can show the type of system. After that, we can show the type of system like MinjiW64 and then we can show the type of Tilled. The basic meaning of Tilled is that we are talking about our root directory. We will read it later. We can write some basic commands and test it. For example, we can write Git-minus-version. We will get our Git version. We can write LS command and test it. So, if we write LS command here, it will print all the files and folders. We can use a clear command. So, our window will be clear. We can use PWD command. We will get our working directory from this command. And now our working directory is Cusers and Shraddha. Now we will do it cross. And if we want to open it again, we can use our desktop icon again. Or we can search for Git Bash on our system.",
+    "chunks": [
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 0.0,
+            "end": 4.72,
+            "text": "Now we will see how to download the command line on the Windows system."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 4.72,
+            "end": 8.6,
+            "text": "First we have to go to the browser and go to this link."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 8.6,
+            "end": 12.48,
+            "text": "Click on the Windows option."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 12.48,
+            "end": 16.0,
+            "text": "We will have different options as we click on the Windows option."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 16.0,
+            "end": 18.28,
+            "text": "And we will click on Click to Download."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 18.28,
+            "end": 22.080000000000002,
+            "text": "Click to download and our AXE file download will start."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 22.080000000000002,
+            "end": 25.12,
+            "text": "Click on it and we will have this window."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 25.12,
+            "end": 28.88,
+            "text": "Now we can setup our Git Bash from this window."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 29.04,
+            "end": 31.919999999999998,
+            "text": "To setup we will click on Next."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 31.919999999999998,
+            "end": 35.92,
+            "text": "And after that we will have this default file link."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 35.92,
+            "end": 37.28,
+            "text": "Then we will go to Next."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 37.28,
+            "end": 42.64,
+            "text": "Next we will have many options which will tick and untick."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 42.64,
+            "end": 48.16,
+            "text": "Now we have to click on the additional option which is on the desktop option."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 48.16,
+            "end": 50.16,
+            "text": "We will click on it and next."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 50.16,
+            "end": 52.8,
+            "text": "Next we will have to keep all the other things default."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 52.8,
+            "end": 54.64,
+            "text": "We will click on Next again."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 54.64,
+            "end": 56.16,
+            "text": "We will click on Next again."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 56.16,
+            "end": 61.599999999999994,
+            "text": "Now we can change this option and we can main our new branch."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 61.599999999999994,
+            "end": 66.39999999999999,
+            "text": "By the way, we will get the major significance of this change while reading the GitHub."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 66.39999999999999,
+            "end": 69.03999999999999,
+            "text": "There will be no difference in the terminal."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 69.03999999999999,
+            "end": 70.32,
+            "text": "Now we will click on Next."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 70.32,
+            "end": 75.36,
+            "text": "And here we will choose our Use GitHub and Optional Unix Toons option."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 75.36,
+            "end": 76.56,
+            "text": "That is, this third option."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 76.56,
+            "end": 77.75999999999999,
+            "text": "Then we will click on Next."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 77.75999999999999,
+            "end": 79.36,
+            "text": "Then we will click on Next again."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 79.36,
+            "end": 84.72,
+            "text": "We will leave all these things default and we will click on Next again."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 86.72,
+            "end": 88.39999999999999,
+            "text": "And finally, install."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 88.39999999999999,
+            "end": 93.03999999999999,
+            "text": "Now as soon as our installation will start, we will finish."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 93.03999999999999,
+            "end": 95.84,
+            "text": "And finally our Git Bash is installed."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 95.84,
+            "end": 99.52,
+            "text": "And along with that, our icon will be on the desktop for Git Bash."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 99.52,
+            "end": 102.64,
+            "text": "We can click on this icon and open our Git Bash."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 102.64,
+            "end": 107.12,
+            "text": "Now as soon as we open it, we will show some options."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 107.12,
+            "end": 110.47999999999999,
+            "text": "In the beginning, we can show our name."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 110.47999999999999,
+            "end": 114.16,
+            "text": "After that we can show the type of system."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 114.16,
+            "end": 119.67999999999999,
+            "text": "After that, we can show the type of system like MinjiW64 and then we can show the type of Tilled."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 119.67999999999999,
+            "end": 124.16,
+            "text": "The basic meaning of Tilled is that we are talking about our root directory."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 124.16,
+            "end": 125.67999999999999,
+            "text": "We will read it later."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 125.67999999999999,
+            "end": 128.64,
+            "text": "We can write some basic commands and test it."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 128.64,
+            "end": 132.64,
+            "text": "For example, we can write Git-minus-version."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 132.64,
+            "end": 134.88,
+            "text": "We will get our Git version."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 134.88,
+            "end": 137.12,
+            "text": "We can write LS command and test it."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 137.12,
+            "end": 142.96,
+            "text": "So, if we write LS command here, it will print all the files and folders."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 142.96,
+            "end": 146.48000000000002,
+            "text": "We can use a clear command."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 146.48000000000002,
+            "end": 148.8,
+            "text": "So, our window will be clear."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 148.8,
+            "end": 150.64000000000001,
+            "text": "We can use PWD command."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 150.64000000000001,
+            "end": 153.20000000000002,
+            "text": "We will get our working directory from this command."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 153.20000000000002,
+            "end": 157.36,
+            "text": "And now our working directory is Cusers and Shraddha."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 157.36,
+            "end": 159.36,
+            "text": "Now we will do it cross."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 159.36,
+            "end": 163.92000000000002,
+            "text": "And if we want to open it again, we can use our desktop icon again."
+        },
+        {
+            "number": "03. (Window Users Only) Installing Git Bash",
+            "title": "no_title",
+            "start": 163.92000000000002,
+            "end": 166.56,
+            "text": "Or we can search for Git Bash on our system."
+        }
+    ]
+}

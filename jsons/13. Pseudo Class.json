@@ -1,0 +1,3066 @@
+{
+    "number": "13. Pseudo Class",
+    "title": "no_title",
+    "full_text": "Next topic is called pseudo class. We have learnt that if we want to apply CSS to a group of elements, then what selectors can we use for that? Now we are going to talk about how to change CSS based on an element state. For example, we can have any button on any web page. We want the color of the button to change, or we can have a lot of text. We want to take our cursor and hover the text as soon as we change the color. Or we have radio buttons, like I have one button, yes button and no button. And I want to select yes as soon as we select yes, or no as soon as we select yes. Or we can do the same with check boxes. Or we can do that if I have made a list of 20 elements, then all the odd elements will have different background colors. Or I want to give them a border. So there are many conditions like this that are based on an element state. So we are going to study some major pseudo classes from them. Now a pseudo class is actually a keyword, that is a special word in CSS, which is added to a selector. So the selector, that is, we are talking about the state of the element, first we will write the name of that element, or we will write the name of a group of elements. And after that we write our pseudo class. Sudo class, which specifies a special state in which a selected element should be. That is, if this special state of my element is there, then only the property of CSS will be applied. Like if there is a button on my page, then we will hover over the button, then only its color should be changed. So for this we use pseudo classes. First of all, let's talk about the hover pseudo class. Hover means when we move our cursor and take an element on the screen. Like if I talk about this page, then here if I take my cursor over the login button, that is, I am hovering over the login button. Or I am hovering over it over the sign up button. Or I am hovering over the user name input box. So if we want to change the color of any particular element on the basis of hover, then we will write the name of that element. We will write colon, it is important to apply colon, and after that we will write in the pseudo class. Hover and after that normally, like we define CSS properties, we will do the same. Now let's see an example of this. Now I want to hover over the buttons as soon as I hover over it. Similarly, the background color of these buttons should be black and the color of the text should be white. So for that I will go into my CSS. What I have to do in the last part of CSS? I have to write the name of my element, button, and after that I will write colon. After colon, I will define my pseudo class. And inside I have to tell the properties that I want the background color black and I want the color of the text white. Let's do this safe. Now we will come back to the page and refresh. As soon as my cursor, my arrow, goes over the button, the color of my background will be black and the color of my text will be white. If we go over the up vote button, then the color of the up vote button will be black and the color of the text will be white. But if I am going over the login, then the background color of the login was not black, but the color of the text is white. I can see that. And if I go over the sign up button, then no change has come on the sign up button. Now the answer and up vote buttons, I can see a complete change on them. But I can't see a change on the login and sign up button. There is a particular reason for this. And that reason is specificity. This is a property, this is an algorithm, on which the CSS should be given priority and the CSS should not be given priority. This is the decision. So we are going to learn about specificity in detail in a little while. Till then, what I have to pay attention to? I have to pay attention to the fact that the property of my hover is pseudo class. Because of that, if any element is hovered, then I can manipulate its properties. Once the same thing applies to any other element, let's apply it on the heading, which is my H3 headings. If it is hovered on them, then I have to remove their underline. If I have to implement this thing, then what will we do for it? For that, we will write H3. I can write hover. To remove the underline, I will have to write text declaration none. Let's do this, refresh. And now as soon as I am hovering over them, what is happening? As soon as I hover over it, its underline is being removed. Or by changing its underline, I can convert it into an overline. By saving it, it will be refreshed. As soon as I scrolled it, the underline will be converted to an overline. So, if I hover over it, it will be in an overline. It will be converted to an overline. So, this way, our hover pseudo class is useful to us. Next pseudo class, which we will talk about is my active class. Active means, for buttons, active means, whenever any element is being clicked, then a button will be active when it is clicked. Or when a certain portion is clicked on our website, then we are calling it active. So, if any element is active, in that state, if I want to change the CSS properties, then I will use the pseudo class. By using the active name, when I click on this button, I want its color to be changed to pink. So, what can we do for that? I can write button, active, and background color. We are going to convert it into dark pink. Refresh. Now as soon as I am going to answer the button, then my color is getting black. Now, I have just hovered. But as soon as I clicked on this, it will be converted into pink. If I hovered it in the same way, then it will be converted into pink. Now, let's talk about the login button. If I hovered, its background color will not change. Because it has been set here with the help of ID. The same thing can not be changed by the help of ID in the sign up button. It will not change in maximum cases. Why it will not change? We will learn about it now. So, I clicked on it. What happened? There will be no change in the background color. But I want to change the foreground color. The color of the text, if I want it to be black, then refresh. And as soon as I clicked on it, the color of the text has become black again. If I click on the answer, then it will be pink and black. So, we can do the same thing here. If I click on this name, then in that case, it will become bold and the color of it will become dark green. So, what can we do for that case? Let's see how to select the names. The name comes in the text of our paragraph. So, what can we do directly? We can choose for the paragraph that whenever the paragraph is active, in that case, the font weight becomes bold and color becomes green. It will be red. It will be red. Let's refresh it. As soon as I clicked on it, it is turning green. If I click on Adam, then it will turn green. If I click on Katelyn, then it will turn green. But it is turning green. This link is also in the paragraph. So, by clicking on it, this is also my piece of text. It is getting bold and the color of it is changing. Next, the pseudoclass we are going to talk about is the name of the text. The pseudoclass is usually used for our radio buttons or check boxes. So, as soon as there is any radio button, as soon as I select it, I am going to change its CSS. So, we will use the check state for it. And as soon as there is any check box, I have ticked it. We will use the check state for it. So, what I am going to do for its example is we will make two radio buttons on the end of the page. We will create a div. We are going to create a div. We will set two inputs. We are going to set type as well. Radio button. Same thing here. We are going to set input type. Now, for both of them, we are going to give labels. First, I am giving the ID to the radio button. Yes. Second, I am giving the ID to the radio button. No. Now, we are going to give the label for yes. And it will come in the text. The second label will be in the text Yes Let's give the second label For No Let's do it safe and refresh So in this way I can see two buttons, radio buttons Let's zoom in a little on this If I click yes Then this is clicking and this is clicking on no Now we can click on both But we can't do it when we give the same name to both I am going to give the name So let's give the name Name is equal to Agreement Let's give the name to it Yes or No in the agreement Let's do it again Click on yes, click on yes, click on no Now I want to As soon as I click on yes What is the same? The text of yes It should be in red and in bold And as soon as I click on no The text should be in red and in bold So what I have to do for that I have to use it To use the checked pseudo class If I want to change this label So I want to click on yes As soon as my input type Which type Is equal to Radio As soon as it is checked What I have to do Let's color Colors here I have to change my color to red And along with that I have to do My font weight Let's do it safe and Refresh As soon as I refresh If I click on no Then the change is not coming Because the CSS property I have applied on the radio button And I want to change The label that I have attached When does this label come As soon as I write the input Immediately after that my label will come So I can say that The label and The sibling relation In this radio button So we will use the sibling descendant As soon as this radio button is checked I want to apply the property On the label And these two changes Should be shown in the label So in this way We are merging multiple CSS properties We will do this now refresh As soon as I clicked on In the same way, it came in red color As soon as I clicked on In the same way, it came in red color So in this way we will use the CSS property And in this way We will be using this checked pseudo class The next pseudo class Which we will talk about and the important one Is my nth of type What does nth of type pseudo class do It helps you to select Your nth elements What are nth elements If your math is strong Whichever element you want to select In the sequence We usually denote it with nth If I have a lot of elements I have 5 elements 1, 2, 3, 4, 5 We can assume these elements as buttons Now if I want Every odd number button to be of yellow color If this is the first button Second, third, fourth, fifth So this should be in yellow color This should be in yellow color So in this way I will use my nth of type pseudo class For this example Let's see the example What I am going to do in the example I have 4 posts This is my first post This is my second post This is my third post If I want the background color of my second post To change I can use nth of type I will write it straight If my post is my class Post Of type And in this I specify my background color Let's suppose I want This type of color Now let's do it safe And refresh So no change has been made Because in the nth of type In this parenthesis I have to give me a value of n Let's suppose I have given my value of n 2 Now I will refresh it This paragraph I have changed the background color Because this is the post of nth If I have to select the whole Then all these posts I can divide them in the form of div I can write div here I have kept this much part If we talk about the second div Then I have kept this second post If we talk about the third div Then I have kept the third post And this is my third post And this is my third post And this is my Fourth div Let's refresh it And now what can we do Here in the post I can apply my divs Save and refresh This is my second div So the background color has changed And if I put n here So 2n means that Every second element will change If I start counting From the top There are 5 elements And here This is my first element This is my second element This is my fourth element This is my fifth element This is my sixth element This is my seventh element And I have written nth of type 2n So counting from top If this is the first element Then the color will change If this is the first element Then the color will change If we start counting from the top Then how can we change the color of every second element Or how can we change the property of the CSS Let's do this Save and now refresh So what happened The background color of every even post Will change If I want to change the background color of every third post Then I am going to write here 3n So now 1, 2, 3 The color will change And in the same way If there was a sixth post Then the color of the sixth post would change If I do 1n Then after doing 1n The color of every post will change If this is my div Then the background color of this and this And all the background colors of every div Will change and come to me Let's do this Save and refresh In fact we can read nth of type In detail That nth of type CSS Will change the position among siblings Of the same type That means it will calculate the position That first is second and third And in fact you will get many examples of nth of type So you can explore mdn In this way We can take formulas instead of n We have taken this single number That is first paragraph and second paragraph So we have tried single number We have tried 2n, 3n Similarly we can modify our 2n plus 1 With mathematical formulas We can modify our property For now we are reading 4 sudo classes But if you want to read sudo classes sudo class So after going to mdn We will get a long list It is a modal, it is full screen Apart from this read only If there is any disabled element Then what is in its CSS Because usually if there is a button Disabled on a website It is usually shown in gray color So it can be used and implemented You can implement it by default You can implement it by default If there is something blank, valid Or if there is something invalid So you can go through this list After taking some time And explore this list With a few sudo classes So that you can know in what way If in future if you have to use any new sudo class Then how will we use it And how will we implement it",
+    "chunks": [
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 0.0,
+            "end": 3.4,
+            "text": "Next topic is called pseudo class."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 3.4,
+            "end": 8.4,
+            "text": "We have learnt that if we want to apply CSS to a group of elements,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 8.4,
+            "end": 10.9,
+            "text": "then what selectors can we use for that?"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 10.9,
+            "end": 17.7,
+            "text": "Now we are going to talk about how to change CSS based on an element state."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 17.7,
+            "end": 21.1,
+            "text": "For example, we can have any button on any web page."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 21.1,
+            "end": 25.2,
+            "text": "We want the color of the button to change,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 25.2,
+            "end": 27.8,
+            "text": "or we can have a lot of text."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 27.8,
+            "end": 33.7,
+            "text": "We want to take our cursor and hover the text as soon as we change the color."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 33.7,
+            "end": 36.2,
+            "text": "Or we have radio buttons,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 36.2,
+            "end": 39.4,
+            "text": "like I have one button, yes button and no button."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 39.4,
+            "end": 41.7,
+            "text": "And I want to select yes as soon as we select yes,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 41.7,
+            "end": 45.5,
+            "text": "or no as soon as we select yes."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 45.5,
+            "end": 48.7,
+            "text": "Or we can do the same with check boxes."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 48.7,
+            "end": 52.2,
+            "text": "Or we can do that if I have made a list of 20 elements,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 52.2,
+            "end": 57.2,
+            "text": "then all the odd elements will have different background colors."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 57.2,
+            "end": 58.900000000000006,
+            "text": "Or I want to give them a border."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 58.900000000000006,
+            "end": 63.0,
+            "text": "So there are many conditions like this that are based on an element state."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 63.0,
+            "end": 66.3,
+            "text": "So we are going to study some major pseudo classes from them."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 66.3,
+            "end": 69.0,
+            "text": "Now a pseudo class is actually a keyword,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 69.0,
+            "end": 74.0,
+            "text": "that is a special word in CSS, which is added to a selector."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 74.0,
+            "end": 77.30000000000001,
+            "text": "So the selector, that is, we are talking about the state of the element,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 77.30000000000001,
+            "end": 79.5,
+            "text": "first we will write the name of that element,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 79.5,
+            "end": 81.9,
+            "text": "or we will write the name of a group of elements."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 81.9,
+            "end": 85.4,
+            "text": "And after that we write our pseudo class."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 85.4,
+            "end": 91.4,
+            "text": "Sudo class, which specifies a special state in which a selected element should be."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 91.4,
+            "end": 94.2,
+            "text": "That is, if this special state of my element is there,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 94.2,
+            "end": 96.2,
+            "text": "then only the property of CSS will be applied."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 96.2,
+            "end": 98.10000000000001,
+            "text": "Like if there is a button on my page,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 98.10000000000001,
+            "end": 99.60000000000001,
+            "text": "then we will hover over the button,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 99.60000000000001,
+            "end": 101.4,
+            "text": "then only its color should be changed."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 101.4,
+            "end": 104.0,
+            "text": "So for this we use pseudo classes."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 104.0,
+            "end": 106.80000000000001,
+            "text": "First of all, let's talk about the hover pseudo class."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 106.80000000000001,
+            "end": 112.9,
+            "text": "Hover means when we move our cursor and take an element on the screen."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 112.9,
+            "end": 114.80000000000001,
+            "text": "Like if I talk about this page,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 114.80000000000001,
+            "end": 117.80000000000001,
+            "text": "then here if I take my cursor over the login button,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 117.80000000000001,
+            "end": 122.0,
+            "text": "that is, I am hovering over the login button."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 122.0,
+            "end": 124.80000000000001,
+            "text": "Or I am hovering over it over the sign up button."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 124.80000000000001,
+            "end": 129.1,
+            "text": "Or I am hovering over the user name input box."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 129.1,
+            "end": 133.6,
+            "text": "So if we want to change the color of any particular element on the basis of hover,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 133.6,
+            "end": 136.3,
+            "text": "then we will write the name of that element."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 136.3,
+            "end": 138.9,
+            "text": "We will write colon, it is important to apply colon,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 138.9,
+            "end": 141.1,
+            "text": "and after that we will write in the pseudo class."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 141.2,
+            "end": 142.6,
+            "text": "Hover and after that normally,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 142.6,
+            "end": 145.29999999999998,
+            "text": "like we define CSS properties, we will do the same."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 145.29999999999998,
+            "end": 147.4,
+            "text": "Now let's see an example of this."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 147.4,
+            "end": 150.6,
+            "text": "Now I want to hover over the buttons as soon as I hover over it."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 150.6,
+            "end": 153.4,
+            "text": "Similarly, the background color of these buttons should be black"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 153.4,
+            "end": 156.2,
+            "text": "and the color of the text should be white."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 156.2,
+            "end": 158.9,
+            "text": "So for that I will go into my CSS."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 158.9,
+            "end": 161.5,
+            "text": "What I have to do in the last part of CSS?"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 161.5,
+            "end": 163.7,
+            "text": "I have to write the name of my element, button,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 163.7,
+            "end": 165.6,
+            "text": "and after that I will write colon."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 165.6,
+            "end": 168.7,
+            "text": "After colon, I will define my pseudo class."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 168.79999999999998,
+            "end": 172.79999999999998,
+            "text": "And inside I have to tell the properties that I want the background color black"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 172.79999999999998,
+            "end": 176.39999999999998,
+            "text": "and I want the color of the text white."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 176.39999999999998,
+            "end": 177.79999999999998,
+            "text": "Let's do this safe."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 177.79999999999998,
+            "end": 180.1,
+            "text": "Now we will come back to the page and refresh."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 181.39999999999998,
+            "end": 184.0,
+            "text": "As soon as my cursor, my arrow,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 184.0,
+            "end": 187.1,
+            "text": "goes over the button, the color of my background will be black"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 187.1,
+            "end": 189.2,
+            "text": "and the color of my text will be white."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 189.6,
+            "end": 191.0,
+            "text": "If we go over the up vote button,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 191.0,
+            "end": 195.79999999999998,
+            "text": "then the color of the up vote button will be black and the color of the text will be white."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 195.79999999999998,
+            "end": 197.6,
+            "text": "But if I am going over the login,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 197.6,
+            "end": 200.5,
+            "text": "then the background color of the login was not black,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 200.5,
+            "end": 202.5,
+            "text": "but the color of the text is white."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 202.5,
+            "end": 203.5,
+            "text": "I can see that."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 203.5,
+            "end": 204.9,
+            "text": "And if I go over the sign up button,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 204.9,
+            "end": 206.7,
+            "text": "then no change has come on the sign up button."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 206.7,
+            "end": 209.4,
+            "text": "Now the answer and up vote buttons,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 209.4,
+            "end": 211.6,
+            "text": "I can see a complete change on them."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 211.6,
+            "end": 214.79999999999998,
+            "text": "But I can't see a change on the login and sign up button."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 214.79999999999998,
+            "end": 216.9,
+            "text": "There is a particular reason for this."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 216.9,
+            "end": 219.0,
+            "text": "And that reason is specificity."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 219.0,
+            "end": 221.4,
+            "text": "This is a property, this is an algorithm,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 221.4,
+            "end": 224.5,
+            "text": "on which the CSS should be given priority"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 224.5,
+            "end": 226.5,
+            "text": "and the CSS should not be given priority."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 226.5,
+            "end": 227.5,
+            "text": "This is the decision."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 227.5,
+            "end": 231.0,
+            "text": "So we are going to learn about specificity in detail in a little while."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 231.0,
+            "end": 233.0,
+            "text": "Till then, what I have to pay attention to?"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 233.0,
+            "end": 236.6,
+            "text": "I have to pay attention to the fact that the property of my hover is pseudo class."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 236.6,
+            "end": 239.7,
+            "text": "Because of that, if any element is hovered,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 239.7,
+            "end": 241.8,
+            "text": "then I can manipulate its properties."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 241.8,
+            "end": 244.9,
+            "text": "Once the same thing applies to any other element,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 244.9,
+            "end": 247.9,
+            "text": "let's apply it on the heading, which is my H3 headings."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 247.9,
+            "end": 249.9,
+            "text": "If it is hovered on them,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 249.9,
+            "end": 252.3,
+            "text": "then I have to remove their underline."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 252.3,
+            "end": 254.9,
+            "text": "If I have to implement this thing, then what will we do for it?"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 255.0,
+            "end": 257.0,
+            "text": "For that, we will write H3."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 257.0,
+            "end": 259.5,
+            "text": "I can write hover."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 259.5,
+            "end": 264.3,
+            "text": "To remove the underline, I will have to write text declaration none."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 264.3,
+            "end": 266.3,
+            "text": "Let's do this, refresh."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 266.3,
+            "end": 268.8,
+            "text": "And now as soon as I am hovering over them,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 268.8,
+            "end": 270.3,
+            "text": "what is happening?"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 270.3,
+            "end": 272.8,
+            "text": "As soon as I hover over it, its underline is being removed."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 272.8,
+            "end": 277.8,
+            "text": "Or by changing its underline, I can convert it into an overline."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 277.8,
+            "end": 279.8,
+            "text": "By saving it, it will be refreshed."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 279.8,
+            "end": 283.3,
+            "text": "As soon as I scrolled it, the underline will be converted to an overline."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 283.40000000000003,
+            "end": 285.40000000000003,
+            "text": "So, if I hover over it, it will be in an overline."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 285.40000000000003,
+            "end": 287.40000000000003,
+            "text": "It will be converted to an overline."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 287.40000000000003,
+            "end": 292.40000000000003,
+            "text": "So, this way, our hover pseudo class is useful to us."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 292.40000000000003,
+            "end": 295.40000000000003,
+            "text": "Next pseudo class, which we will talk about is my active class."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 295.40000000000003,
+            "end": 298.2,
+            "text": "Active means, for buttons,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 298.2,
+            "end": 302.2,
+            "text": "active means, whenever any element is being clicked,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 302.2,
+            "end": 305.2,
+            "text": "then a button will be active when it is clicked."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 305.2,
+            "end": 309.2,
+            "text": "Or when a certain portion is clicked on our website,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 309.2,
+            "end": 311.2,
+            "text": "then we are calling it active."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 311.3,
+            "end": 313.3,
+            "text": "So, if any element is active,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 313.3,
+            "end": 315.3,
+            "text": "in that state, if I want to change the CSS properties,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 315.3,
+            "end": 317.3,
+            "text": "then I will use the pseudo class."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 317.3,
+            "end": 318.3,
+            "text": "By using the active name,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 318.3,
+            "end": 320.3,
+            "text": "when I click on this button,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 320.3,
+            "end": 322.3,
+            "text": "I want its color to be changed to pink."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 322.3,
+            "end": 324.3,
+            "text": "So, what can we do for that?"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 324.3,
+            "end": 329.3,
+            "text": "I can write button, active,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 329.3,
+            "end": 332.3,
+            "text": "and background color."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 332.3,
+            "end": 335.3,
+            "text": "We are going to convert it into dark pink."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 335.3,
+            "end": 336.3,
+            "text": "Refresh."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 336.3,
+            "end": 338.3,
+            "text": "Now as soon as I am going to answer the button,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 338.3,
+            "end": 340.3,
+            "text": "then my color is getting black."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 340.40000000000003,
+            "end": 342.40000000000003,
+            "text": "Now, I have just hovered."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 342.40000000000003,
+            "end": 344.40000000000003,
+            "text": "But as soon as I clicked on this,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 344.40000000000003,
+            "end": 346.40000000000003,
+            "text": "it will be converted into pink."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 346.40000000000003,
+            "end": 348.40000000000003,
+            "text": "If I hovered it in the same way,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 348.40000000000003,
+            "end": 350.40000000000003,
+            "text": "then it will be converted into pink."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 350.40000000000003,
+            "end": 352.40000000000003,
+            "text": "Now, let's talk about the login button."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 352.40000000000003,
+            "end": 354.40000000000003,
+            "text": "If I hovered, its background color will not change."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 354.40000000000003,
+            "end": 358.40000000000003,
+            "text": "Because it has been set here with the help of ID."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 358.40000000000003,
+            "end": 360.40000000000003,
+            "text": "The same thing can not be changed"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 360.40000000000003,
+            "end": 362.40000000000003,
+            "text": "by the help of ID in the sign up button."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 362.40000000000003,
+            "end": 364.40000000000003,
+            "text": "It will not change in maximum cases."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 364.40000000000003,
+            "end": 366.40000000000003,
+            "text": "Why it will not change?"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 366.40000000000003,
+            "end": 368.40000000000003,
+            "text": "We will learn about it now."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 368.5,
+            "end": 370.5,
+            "text": "So, I clicked on it."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 370.5,
+            "end": 372.5,
+            "text": "What happened?"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 372.5,
+            "end": 374.5,
+            "text": "There will be no change in the background color."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 374.5,
+            "end": 376.5,
+            "text": "But I want to change the foreground color."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 376.5,
+            "end": 378.5,
+            "text": "The color of the text,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 378.5,
+            "end": 380.5,
+            "text": "if I want it to be black,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 380.5,
+            "end": 382.5,
+            "text": "then refresh."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 382.5,
+            "end": 384.5,
+            "text": "And as soon as I clicked on it,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 384.5,
+            "end": 386.5,
+            "text": "the color of the text has become black again."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 386.5,
+            "end": 388.5,
+            "text": "If I click on the answer,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 388.5,
+            "end": 390.5,
+            "text": "then it will be pink and black."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 390.5,
+            "end": 392.5,
+            "text": "So, we can do the same thing here."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 392.5,
+            "end": 394.5,
+            "text": "If I click on this name,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 394.5,
+            "end": 396.5,
+            "text": "then in that case,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 396.6,
+            "end": 399.6,
+            "text": "it will become bold and the color of it will become dark green."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 399.6,
+            "end": 401.6,
+            "text": "So, what can we do for that case?"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 401.6,
+            "end": 403.6,
+            "text": "Let's see how to select the names."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 403.6,
+            "end": 405.6,
+            "text": "The name comes in the text of our paragraph."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 405.6,
+            "end": 407.6,
+            "text": "So, what can we do directly?"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 407.6,
+            "end": 409.6,
+            "text": "We can choose for the paragraph"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 409.6,
+            "end": 411.6,
+            "text": "that whenever the paragraph is active,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 411.6,
+            "end": 413.6,
+            "text": "in that case,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 413.6,
+            "end": 415.6,
+            "text": "the font weight"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 415.6,
+            "end": 417.6,
+            "text": "becomes bold"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 417.6,
+            "end": 419.6,
+            "text": "and color"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 419.6,
+            "end": 421.6,
+            "text": "becomes green."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 421.6,
+            "end": 423.6,
+            "text": "It will be red."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 423.6,
+            "end": 425.6,
+            "text": "It will be red."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 425.70000000000005,
+            "end": 427.70000000000005,
+            "text": "Let's refresh it."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 427.70000000000005,
+            "end": 429.70000000000005,
+            "text": "As soon as I clicked on it,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 429.70000000000005,
+            "end": 431.70000000000005,
+            "text": "it is turning green."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 431.70000000000005,
+            "end": 433.70000000000005,
+            "text": "If I click on Adam,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 433.70000000000005,
+            "end": 435.70000000000005,
+            "text": "then it will turn green."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 435.70000000000005,
+            "end": 437.70000000000005,
+            "text": "If I click on Katelyn,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 437.70000000000005,
+            "end": 439.70000000000005,
+            "text": "then it will turn green."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 439.70000000000005,
+            "end": 441.70000000000005,
+            "text": "But it is turning green."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 441.70000000000005,
+            "end": 443.70000000000005,
+            "text": "This link is also in the paragraph."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 443.70000000000005,
+            "end": 445.70000000000005,
+            "text": "So, by clicking on it,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 445.70000000000005,
+            "end": 447.70000000000005,
+            "text": "this is also my piece of text."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 447.70000000000005,
+            "end": 449.70000000000005,
+            "text": "It is getting bold and the color of it is changing."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 449.70000000000005,
+            "end": 451.70000000000005,
+            "text": "Next, the pseudoclass we are going to talk about is"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 451.70000000000005,
+            "end": 453.70000000000005,
+            "text": "the name of the text."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 453.8,
+            "end": 455.8,
+            "text": "The pseudoclass is usually used for our radio buttons"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 455.8,
+            "end": 457.8,
+            "text": "or check boxes."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 457.8,
+            "end": 459.8,
+            "text": "So, as soon as there is any radio button,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 459.8,
+            "end": 461.8,
+            "text": "as soon as I select it,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 461.8,
+            "end": 463.8,
+            "text": "I am going to change its CSS."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 463.8,
+            "end": 465.8,
+            "text": "So, we will use the check state for it."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 465.8,
+            "end": 467.8,
+            "text": "And as soon as there is any check box,"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 467.8,
+            "end": 469.8,
+            "text": "I have ticked it."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 469.8,
+            "end": 471.8,
+            "text": "We will use the check state for it."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 471.8,
+            "end": 473.8,
+            "text": "So, what I am going to do for its example"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 473.8,
+            "end": 475.8,
+            "text": "is we will make two radio buttons"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 475.8,
+            "end": 477.8,
+            "text": "on the end of the page."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 477.8,
+            "end": 479.8,
+            "text": "We will create a div."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 479.8,
+            "end": 481.8,
+            "text": "We are going to create a div."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 482.8,
+            "end": 484.8,
+            "text": "We will set two inputs."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 484.8,
+            "end": 486.8,
+            "text": "We are going to set type as well."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 486.8,
+            "end": 488.8,
+            "text": "Radio button."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 488.8,
+            "end": 490.8,
+            "text": "Same thing here."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 490.8,
+            "end": 492.8,
+            "text": "We are going to set input type."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 494.8,
+            "end": 497.8,
+            "text": "Now, for both of them, we are going to give labels."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 497.8,
+            "end": 499.8,
+            "text": "First, I am giving the ID to the radio button."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 499.8,
+            "end": 501.8,
+            "text": "Yes."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 501.8,
+            "end": 503.8,
+            "text": "Second, I am giving the ID to the radio button."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 503.8,
+            "end": 505.8,
+            "text": "No."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 505.8,
+            "end": 507.8,
+            "text": "Now, we are going to give the label for yes."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 507.8,
+            "end": 509.8,
+            "text": "And it will come in the text."
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 509.8,
+            "end": 511.8,
+            "text": "The second label will be in the text"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 511.8,
+            "end": 512.8,
+            "text": "Yes"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 512.8,
+            "end": 513.8,
+            "text": "Let's give the second label"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 513.8,
+            "end": 515.8,
+            "text": "For"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 515.8,
+            "end": 517.8,
+            "text": "No"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 517.8,
+            "end": 519.8,
+            "text": "Let's do it safe and refresh"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 519.8,
+            "end": 521.8,
+            "text": "So in this way"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 521.8,
+            "end": 523.8,
+            "text": "I can see two buttons, radio buttons"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 523.8,
+            "end": 525.8,
+            "text": "Let's zoom in a little on this"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 525.8,
+            "end": 527.8,
+            "text": "If I click yes"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 527.8,
+            "end": 529.8,
+            "text": "Then this is clicking and this is clicking on no"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 529.8,
+            "end": 531.8,
+            "text": "Now we can click on both"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 531.8,
+            "end": 533.8,
+            "text": "But we can't do it when we give"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 533.8,
+            "end": 535.8,
+            "text": "the same name to both"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 535.8,
+            "end": 537.8,
+            "text": "I am going to give the name"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 537.8,
+            "end": 539.8,
+            "text": "So let's give the name"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 539.8,
+            "end": 541.8,
+            "text": "Name is equal to"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 541.8,
+            "end": 543.8,
+            "text": "Agreement"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 543.8,
+            "end": 545.8,
+            "text": "Let's give the name to it"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 545.8,
+            "end": 547.8,
+            "text": "Yes or No in the agreement"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 547.8,
+            "end": 549.8,
+            "text": "Let's do it again"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 549.8,
+            "end": 551.8,
+            "text": "Click on yes, click on yes, click on no"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 551.8,
+            "end": 553.8,
+            "text": "Now I want to"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 553.8,
+            "end": 555.8,
+            "text": "As soon as I click on yes"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 555.8,
+            "end": 557.8,
+            "text": "What is the same? The text of yes"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 557.8,
+            "end": 559.8,
+            "text": "It should be in red and in bold"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 559.8,
+            "end": 561.8,
+            "text": "And as soon as I click on no"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 561.8,
+            "end": 563.8,
+            "text": "The text should be in red and in bold"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 563.8,
+            "end": 565.8,
+            "text": "So what I have to do for that"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 565.8,
+            "end": 567.8,
+            "text": "I have to use it"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 567.8,
+            "end": 569.8,
+            "text": "To use the checked pseudo class"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 569.8,
+            "end": 571.8,
+            "text": "If I want to change this label"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 571.8,
+            "end": 573.8,
+            "text": "So I want to click on yes"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 573.8,
+            "end": 575.8,
+            "text": "As soon as my input type"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 575.8,
+            "end": 577.8,
+            "text": "Which type"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 577.8,
+            "end": 579.8,
+            "text": "Is equal to"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 579.8,
+            "end": 581.8,
+            "text": "Radio"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 581.8,
+            "end": 583.8,
+            "text": "As soon as it is checked"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 583.8,
+            "end": 585.8,
+            "text": "What I have to do"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 585.8,
+            "end": 587.8,
+            "text": "Let's color"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 587.8,
+            "end": 589.8,
+            "text": "Colors here"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 589.8,
+            "end": 591.8,
+            "text": "I have to change my color to red"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 591.8,
+            "end": 593.8,
+            "text": "And along with that"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 593.8,
+            "end": 595.8,
+            "text": "I have to do"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 595.8,
+            "end": 597.8,
+            "text": "My font weight"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 597.8,
+            "end": 599.8,
+            "text": "Let's do it safe and"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 599.8,
+            "end": 601.8,
+            "text": "Refresh"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 601.8,
+            "end": 603.8,
+            "text": "As soon as I refresh"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 603.8,
+            "end": 605.8,
+            "text": "If I click on no"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 605.8,
+            "end": 607.8,
+            "text": "Then the change is not coming"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 607.8,
+            "end": 609.8,
+            "text": "Because the CSS property"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 609.8,
+            "end": 611.8,
+            "text": "I have applied on the radio button"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 611.8,
+            "end": 613.8,
+            "text": "And I want to change"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 613.8,
+            "end": 615.8,
+            "text": "The label that I have attached"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 615.8,
+            "end": 617.8,
+            "text": "When does this label come"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 617.8,
+            "end": 619.8,
+            "text": "As soon as I write the input"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 619.8,
+            "end": 621.8,
+            "text": "Immediately after that my label will come"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 621.8,
+            "end": 623.8,
+            "text": "So I can say that"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 623.8,
+            "end": 625.8,
+            "text": "The label and"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 625.8,
+            "end": 627.8,
+            "text": "The sibling relation"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 627.8,
+            "end": 629.8,
+            "text": "In this radio button"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 629.8,
+            "end": 631.8,
+            "text": "So we will use the sibling descendant"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 631.8,
+            "end": 633.8,
+            "text": "As soon as this radio button is checked"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 633.8,
+            "end": 635.8,
+            "text": "I want to apply the property"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 635.8,
+            "end": 637.8,
+            "text": "On the label"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 637.8,
+            "end": 639.8,
+            "text": "And these two changes"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 639.8,
+            "end": 641.8,
+            "text": "Should be shown in the label"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 641.8,
+            "end": 643.8,
+            "text": "So in this way"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 643.8,
+            "end": 645.8,
+            "text": "We are merging multiple CSS properties"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 645.8,
+            "end": 647.8,
+            "text": "We will do this now refresh"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 647.8,
+            "end": 649.8,
+            "text": "As soon as I clicked on"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 649.8,
+            "end": 651.8,
+            "text": "In the same way, it came in red color"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 651.8,
+            "end": 653.8,
+            "text": "As soon as I clicked on"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 653.8,
+            "end": 655.8,
+            "text": "In the same way, it came in red color"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 655.8,
+            "end": 657.8,
+            "text": "So in this way we will use the CSS property"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 657.8,
+            "end": 659.8,
+            "text": "And in this way"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 659.8,
+            "end": 661.8,
+            "text": "We will be using this checked pseudo class"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 661.8,
+            "end": 663.8,
+            "text": "The next pseudo class"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 663.8,
+            "end": 665.8,
+            "text": "Which we will talk about and the important one"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 665.8,
+            "end": 667.8,
+            "text": "Is my nth of type"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 667.8,
+            "end": 669.8,
+            "text": "What does nth of type pseudo class do"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 669.8,
+            "end": 671.8,
+            "text": "It helps you to select"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 671.8,
+            "end": 673.8,
+            "text": "Your nth elements"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 673.8,
+            "end": 675.8,
+            "text": "What are nth elements"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 675.8,
+            "end": 677.8,
+            "text": "If your math is strong"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 677.8,
+            "end": 679.8,
+            "text": "Whichever element you want to select"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 679.8,
+            "end": 681.8,
+            "text": "In the sequence"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 681.8,
+            "end": 683.8,
+            "text": "We usually denote it with nth"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 683.8,
+            "end": 685.8,
+            "text": "If I have a lot of elements"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 685.8,
+            "end": 687.8,
+            "text": "I have 5 elements"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 687.8,
+            "end": 689.8,
+            "text": "1, 2, 3, 4, 5"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 689.8,
+            "end": 691.8,
+            "text": "We can assume these elements as buttons"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 691.8,
+            "end": 693.8,
+            "text": "Now if I want"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 693.8,
+            "end": 695.8,
+            "text": "Every odd number button to be of yellow color"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 695.8,
+            "end": 697.8,
+            "text": "If this is the first button"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 697.8,
+            "end": 699.8,
+            "text": "Second, third, fourth, fifth"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 699.8,
+            "end": 701.8,
+            "text": "So this should be in yellow color"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 701.8,
+            "end": 703.8,
+            "text": "This should be in yellow color"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 703.8,
+            "end": 705.8,
+            "text": "So in this way"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 705.8,
+            "end": 707.8,
+            "text": "I will use my nth of type pseudo class"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 707.8,
+            "end": 709.8,
+            "text": "For this example"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 709.8,
+            "end": 711.8,
+            "text": "Let's see the example"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 711.8,
+            "end": 713.8,
+            "text": "What I am going to do in the example"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 713.8,
+            "end": 715.8,
+            "text": "I have 4 posts"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 715.8,
+            "end": 717.8,
+            "text": "This is my first post"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 717.8,
+            "end": 719.8,
+            "text": "This is my second post"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 719.8,
+            "end": 721.8,
+            "text": "This is my third post"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 721.8,
+            "end": 723.8,
+            "text": "If I want the background color of my second post"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 723.8,
+            "end": 725.8,
+            "text": "To change"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 725.8,
+            "end": 727.8,
+            "text": "I can use nth of type"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 727.8,
+            "end": 729.8,
+            "text": "I will write it straight"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 729.8,
+            "end": 731.8,
+            "text": "If my post is my class"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 731.8,
+            "end": 733.8,
+            "text": "Post"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 733.8,
+            "end": 735.8,
+            "text": "Of type"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 735.8,
+            "end": 737.8,
+            "text": "And in this"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 737.8,
+            "end": 739.8,
+            "text": "I specify my background color"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 739.8,
+            "end": 741.8,
+            "text": "Let's suppose I want"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 741.8,
+            "end": 743.8,
+            "text": "This type of color"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 743.8,
+            "end": 745.8,
+            "text": "Now let's do it safe"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 745.8,
+            "end": 747.8,
+            "text": "And refresh"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 747.8,
+            "end": 749.8,
+            "text": "So no change has been made"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 749.8,
+            "end": 751.8,
+            "text": "Because in the nth of type"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 751.8,
+            "end": 753.8,
+            "text": "In this parenthesis"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 753.8,
+            "end": 755.8,
+            "text": "I have to give me a value of n"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 755.8,
+            "end": 757.8,
+            "text": "Let's suppose I have given my value of n"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 757.8,
+            "end": 759.8,
+            "text": "2"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 759.8,
+            "end": 761.8,
+            "text": "Now I will refresh it"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 761.8,
+            "end": 763.8,
+            "text": "This paragraph"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 763.8,
+            "end": 765.8,
+            "text": "I have changed the background color"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 765.8,
+            "end": 767.8,
+            "text": "Because this is the post of nth"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 767.8,
+            "end": 769.8,
+            "text": "If I have to select the whole"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 769.8,
+            "end": 771.8,
+            "text": "Then all these posts"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 771.8,
+            "end": 773.8,
+            "text": "I can divide them in the form of div"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 773.8,
+            "end": 775.8,
+            "text": "I can write div here"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 775.8,
+            "end": 777.8,
+            "text": "I have kept this much part"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 777.8,
+            "end": 779.8,
+            "text": "If we talk about the second div"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 779.8,
+            "end": 781.8,
+            "text": "Then I have kept this second post"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 781.8,
+            "end": 783.8,
+            "text": "If we talk about the third div"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 783.8,
+            "end": 785.8,
+            "text": "Then I have kept the third post"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 785.8,
+            "end": 787.8,
+            "text": "And this is my third post"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 787.8,
+            "end": 789.8,
+            "text": "And this is my third post"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 789.8,
+            "end": 791.8,
+            "text": "And this is my"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 791.8,
+            "end": 793.8,
+            "text": "Fourth div"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 793.8,
+            "end": 795.8,
+            "text": "Let's refresh it"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 795.8,
+            "end": 797.8,
+            "text": "And now what can we do"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 797.8,
+            "end": 799.8,
+            "text": "Here in the post"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 799.8,
+            "end": 801.8,
+            "text": "I can apply my divs"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 801.8,
+            "end": 803.8,
+            "text": "Save and refresh"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 803.8,
+            "end": 805.8,
+            "text": "This is my second div"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 805.8,
+            "end": 807.8,
+            "text": "So the background color has changed"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 807.8,
+            "end": 809.8,
+            "text": "And if I put n here"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 809.8,
+            "end": 811.8,
+            "text": "So 2n means that"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 811.8,
+            "end": 813.8,
+            "text": "Every second element will change"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 813.8,
+            "end": 815.8,
+            "text": "If I start counting"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 815.8,
+            "end": 817.8,
+            "text": "From the top"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 817.8,
+            "end": 819.8,
+            "text": "There are 5 elements"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 819.8,
+            "end": 821.8,
+            "text": "And here"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 821.8,
+            "end": 823.8,
+            "text": "This is my first element"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 823.8,
+            "end": 825.8,
+            "text": "This is my second element"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 825.8,
+            "end": 827.8,
+            "text": "This is my fourth element"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 827.8,
+            "end": 829.8,
+            "text": "This is my fifth element"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 829.8,
+            "end": 831.8,
+            "text": "This is my sixth element"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 831.8,
+            "end": 833.8,
+            "text": "This is my seventh element"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 833.8,
+            "end": 835.8,
+            "text": "And I have written nth of type 2n"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 835.8,
+            "end": 837.8,
+            "text": "So counting from top"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 837.8,
+            "end": 839.8,
+            "text": "If this is the first element"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 839.8,
+            "end": 841.8,
+            "text": "Then the color will change"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 841.8,
+            "end": 843.8,
+            "text": "If this is the first element"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 843.8,
+            "end": 845.8,
+            "text": "Then the color will change"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 845.8,
+            "end": 847.8,
+            "text": "If we start counting from the top"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 847.8,
+            "end": 849.8,
+            "text": "Then how can we change the color of every second element"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 849.8,
+            "end": 851.8,
+            "text": "Or how can we change the property of the CSS"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 851.8,
+            "end": 853.8,
+            "text": "Let's do this"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 853.8,
+            "end": 855.8,
+            "text": "Save and now refresh"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 855.8,
+            "end": 857.8,
+            "text": "So what happened"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 857.8,
+            "end": 859.8,
+            "text": "The background color of every even post"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 859.8,
+            "end": 861.8,
+            "text": "Will change"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 861.8,
+            "end": 863.8,
+            "text": "If I want to change the background color of every third post"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 863.8,
+            "end": 865.8,
+            "text": "Then I am going to write here"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 865.8,
+            "end": 867.8,
+            "text": "3n"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 867.8,
+            "end": 869.8,
+            "text": "So now 1, 2, 3"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 869.8,
+            "end": 871.8,
+            "text": "The color will change"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 871.8,
+            "end": 873.8,
+            "text": "And in the same way"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 873.8,
+            "end": 875.8,
+            "text": "If there was a sixth post"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 875.8,
+            "end": 877.8,
+            "text": "Then the color of the sixth post would change"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 877.8,
+            "end": 879.8,
+            "text": "If I do 1n"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 879.8,
+            "end": 881.8,
+            "text": "Then after doing 1n"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 881.8,
+            "end": 883.8,
+            "text": "The color of every post will change"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 883.8,
+            "end": 885.8,
+            "text": "If this is my div"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 885.8,
+            "end": 887.8,
+            "text": "Then the background color of this and this"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 887.8,
+            "end": 889.8,
+            "text": "And all the background colors of every div"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 889.8,
+            "end": 891.8,
+            "text": "Will change and come to me"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 891.8,
+            "end": 893.8,
+            "text": "Let's do this"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 893.8,
+            "end": 895.8,
+            "text": "Save and refresh"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 895.8,
+            "end": 897.8,
+            "text": "In fact we can read nth of type"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 897.8,
+            "end": 899.8,
+            "text": "In detail"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 899.8,
+            "end": 901.8,
+            "text": "That nth of type CSS"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 901.8,
+            "end": 903.8,
+            "text": "Will change the position among siblings"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 903.8,
+            "end": 905.8,
+            "text": "Of the same type"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 905.8,
+            "end": 907.8,
+            "text": "That means it will calculate the position"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 907.8,
+            "end": 909.8,
+            "text": "That first is second and third"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 909.8,
+            "end": 911.8,
+            "text": "And in fact you will get many examples of nth of type"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 911.8,
+            "end": 913.8,
+            "text": "So you can explore mdn"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 913.8,
+            "end": 915.8,
+            "text": "In this way"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 915.8,
+            "end": 917.8,
+            "text": "We can take formulas instead of n"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 917.8,
+            "end": 919.8,
+            "text": "We have taken this single number"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 919.8,
+            "end": 921.8,
+            "text": "That is first paragraph and second paragraph"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 921.8,
+            "end": 923.8,
+            "text": "So we have tried single number"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 923.8,
+            "end": 925.8,
+            "text": "We have tried 2n, 3n"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 925.8,
+            "end": 927.8,
+            "text": "Similarly we can modify our 2n plus 1"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 927.8,
+            "end": 929.8,
+            "text": "With mathematical formulas"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 929.8,
+            "end": 931.8,
+            "text": "We can modify our property"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 931.8,
+            "end": 933.8,
+            "text": "For now we are reading 4 sudo classes"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 933.8,
+            "end": 935.8,
+            "text": "But if you want to read sudo classes"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 935.8,
+            "end": 937.8,
+            "text": "sudo class"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 937.8,
+            "end": 939.8,
+            "text": "So after going to mdn"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 939.8,
+            "end": 941.8,
+            "text": "We will get a long list"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 941.8,
+            "end": 943.8,
+            "text": "It is a modal, it is full screen"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 943.8,
+            "end": 945.8,
+            "text": "Apart from this read only"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 945.8,
+            "end": 947.8,
+            "text": "If there is any disabled element"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 947.8,
+            "end": 949.8,
+            "text": "Then what is in its CSS"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 949.8,
+            "end": 951.8,
+            "text": "Because usually if there is a button"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 951.8,
+            "end": 953.8,
+            "text": "Disabled on a website"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 953.8,
+            "end": 955.8,
+            "text": "It is usually shown in gray color"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 955.8,
+            "end": 957.8,
+            "text": "So it can be used and implemented"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 957.8,
+            "end": 959.8,
+            "text": "You can implement it by default"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 959.8,
+            "end": 961.8,
+            "text": "You can implement it by default"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 961.8,
+            "end": 963.8,
+            "text": "If there is something blank, valid"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 963.8,
+            "end": 965.8,
+            "text": "Or if there is something invalid"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 965.8,
+            "end": 967.8,
+            "text": "So you can go through this list"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 967.8,
+            "end": 969.8,
+            "text": "After taking some time"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 969.8,
+            "end": 971.8,
+            "text": "And explore this list"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 971.8,
+            "end": 973.8,
+            "text": "With a few sudo classes"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 973.8,
+            "end": 975.8,
+            "text": "So that you can know in what way"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 975.8,
+            "end": 977.8,
+            "text": "If in future if you have to use any new sudo class"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 977.8,
+            "end": 979.8,
+            "text": "Then how will we use it"
+        },
+        {
+            "number": "13. Pseudo Class",
+            "title": "no_title",
+            "start": 979.8,
+            "end": 981.8,
+            "text": "And how will we implement it"
+        }
+    ]
+}

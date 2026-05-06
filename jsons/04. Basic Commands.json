@@ -1,0 +1,1001 @@
+{
+    "number": "04. Basic Commands",
+    "title": "no_title",
+    "full_text": "Now let's talk about some basic commands. Our first basic command is LS. LS means List Files. List Files means that wherever we are, meaning wherever we are in our system, in the command line, we can see all the files of that folder. So basically we can think of this command as Show My Files. Whenever we are standing in the path of our system, let's suppose this is our folder called Delta. In the folder, we have two more folders. One is CSS, the other is JS. In the CSS, we have two more folders. This is our chapter 0, and this is our chapter 1. So if we run the LS command on this Delta, then we will run the LS command on Delta. So all the folders or files of Delta will be printed for us. What are the folders? There is a CSS folder and a JS folder. So the print will be printed for us in CSS and JS. Similarly, if we are in any other folder, then all the folders and files in that folder, here I am saying it again and again in the folder, so whenever I am saying the folder, I mean the directory. So I am going to use the directory and folder a little interchangeably in this section. The directory means basically a folder in which there can be other folders and other files. So if we are in any directory, then all the files of that folder will be listed for us. So before writing the LS command, we come to the point where we are exactly right now. Where are we? Here in Shraddha Khapra's Macbook Air, we are in Tilde. Tilde is our home directory in Mac. Generally, what is home directory? If we have made an account in any system, like suppose our laptop, we have made an account on the laptop with our name, like I have made an account with Shraddha Khapra's name, then that account will become a user in itself. Who will become the user of that system? The user of that system has become Shraddha Khapra. Similarly, who will be the user of your system? It can be the user of that system. You can be the user of that system. Your name can be anything. Your name is Rahul Kumar. So our entire system runs through that name. So whenever we set the password on our computer, that password is exactly our profile. The name we have set up our operating system. Now, I have set up my system through this name. So that name is showing me here. And along with that, it is showing me the tilde. Tilde means in the Mac operating system, our home directory. Home directory means the main folder in which all the things are stored. Now, it sounds a little strange. But the desktop of our Mac system is also in our home directory. So, whether it is downloaded, it is desktop, videos, photos, documents, whatever it is, it is all in the Mac, in the home directory. And where are we now? We are now in the home directory. So, if you are using Windows, in the beginning, where will you be in the windows? In your home directory. Now, we can print all the folders and files of the home directory. We will write our ls command, and what happened? We have all the things. This is a complete list. We have all the folders and files. We typed ls here. There is a folder called alpha, Android Studios, Projects folder, Pictures folder, Python folder, the folder called tries, Utils, Web Classroom, Web Development, Heaps, Idea, Projects, Library, There are many different files like this. We have received many different folders like this. So, we have run our ls command. With the ls command, all the folders and files are stored here, here is our home directory. All the folders and files will be listed here. Now, to learn the terminal, we can also type our commands with the help of the app, and check that all the commands that were in our directory are printed here or not. The second command we will talk about is PWD. PWD means Print Working Directory. The meaning of the word Working Directory is that it tells us where we are, that which folder we are in right now. Which location we are in right now, and which location we are working on the terminal. So, PWD means Print Working Directory, our working directory, or the folder we are working on right now. For example, if I have printed PWD here, then we have come to know that in the folder called Users, there is a folder called Shraddha Khapra, or you can call it the user directory, which is the directory called Shraddha Khapra, which we are working on right now. So, all these folders that were printed above, were stored in the directory called Shraddha Khapra. Now, we have another command which is our Clear command. Clear command has a lot of information on our screen, which is the old command we have run, so we clear it. For example, if we type Clear here, then our entire screen is clear. Now, if we want, we can print all our items, all the directories, folders, files, so that it can be printed like this. If we want, we can clear it again. Now, when we were learning JavaScript, our browser console was working. Similarly, our terminal works, like if we want to bring old commands, then we press the up arrow key. By pressing the upwards arrow key, all our old commands are gone. By pressing the downwards arrow key, all our new commands are gone. So, if we want to run some command again and again, for some old command, then we can use upwards and downwards arrows.",
+    "chunks": [
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 0.0,
+            "end": 3.4,
+            "text": "Now let's talk about some basic commands."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 3.4,
+            "end": 6.8,
+            "text": "Our first basic command is LS."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 6.8,
+            "end": 9.8,
+            "text": "LS means List Files."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 9.8,
+            "end": 13.200000000000001,
+            "text": "List Files means that wherever we are,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 13.200000000000001,
+            "end": 16.0,
+            "text": "meaning wherever we are in our system,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 16.0,
+            "end": 17.400000000000002,
+            "text": "in the command line,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 17.400000000000002,
+            "end": 21.3,
+            "text": "we can see all the files of that folder."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 21.3,
+            "end": 24.1,
+            "text": "So basically we can think of this command as Show My Files."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 24.1,
+            "end": 27.3,
+            "text": "Whenever we are standing in the path of our system,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 27.3,
+            "end": 31.4,
+            "text": "let's suppose this is our folder called Delta."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 31.4,
+            "end": 34.2,
+            "text": "In the folder, we have two more folders."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 34.2,
+            "end": 36.2,
+            "text": "One is CSS, the other is JS."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 36.2,
+            "end": 38.7,
+            "text": "In the CSS, we have two more folders."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 38.7,
+            "end": 42.9,
+            "text": "This is our chapter 0, and this is our chapter 1."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 42.9,
+            "end": 46.3,
+            "text": "So if we run the LS command on this Delta,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 46.3,
+            "end": 48.7,
+            "text": "then we will run the LS command on Delta."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 48.7,
+            "end": 52.400000000000006,
+            "text": "So all the folders or files of Delta will be printed for us."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 52.400000000000006,
+            "end": 53.900000000000006,
+            "text": "What are the folders?"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 53.900000000000006,
+            "end": 56.1,
+            "text": "There is a CSS folder and a JS folder."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 56.2,
+            "end": 59.5,
+            "text": "So the print will be printed for us in CSS and JS."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 59.5,
+            "end": 62.2,
+            "text": "Similarly, if we are in any other folder,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 62.2,
+            "end": 64.8,
+            "text": "then all the folders and files in that folder,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 64.8,
+            "end": 66.5,
+            "text": "here I am saying it again and again in the folder,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 66.5,
+            "end": 67.7,
+            "text": "so whenever I am saying the folder,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 67.7,
+            "end": 69.0,
+            "text": "I mean the directory."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 69.0,
+            "end": 73.8,
+            "text": "So I am going to use the directory and folder a little interchangeably in this section."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 73.8,
+            "end": 77.0,
+            "text": "The directory means basically a folder in which"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 77.0,
+            "end": 79.6,
+            "text": "there can be other folders and other files."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 79.6,
+            "end": 81.7,
+            "text": "So if we are in any directory,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 81.7,
+            "end": 84.8,
+            "text": "then all the files of that folder will be listed for us."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 85.3,
+            "end": 87.3,
+            "text": "So before writing the LS command,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 87.3,
+            "end": 90.1,
+            "text": "we come to the point where we are exactly right now."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 90.1,
+            "end": 91.1,
+            "text": "Where are we?"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 91.1,
+            "end": 93.3,
+            "text": "Here in Shraddha Khapra's Macbook Air,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 93.3,
+            "end": 94.6,
+            "text": "we are in Tilde."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 94.6,
+            "end": 97.6,
+            "text": "Tilde is our home directory in Mac."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 97.6,
+            "end": 99.7,
+            "text": "Generally, what is home directory?"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 99.7,
+            "end": 104.5,
+            "text": "If we have made an account in any system,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 104.5,
+            "end": 106.3,
+            "text": "like suppose our laptop,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 106.3,
+            "end": 108.3,
+            "text": "we have made an account on the laptop with our name,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 108.3,
+            "end": 110.4,
+            "text": "like I have made an account with Shraddha Khapra's name,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 110.4,
+            "end": 113.4,
+            "text": "then that account will become a user in itself."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 113.5,
+            "end": 115.0,
+            "text": "Who will become the user of that system?"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 115.0,
+            "end": 118.0,
+            "text": "The user of that system has become Shraddha Khapra."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 118.0,
+            "end": 120.80000000000001,
+            "text": "Similarly, who will be the user of your system?"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 120.80000000000001,
+            "end": 122.2,
+            "text": "It can be the user of that system."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 122.2,
+            "end": 123.10000000000001,
+            "text": "You can be the user of that system."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 123.10000000000001,
+            "end": 124.30000000000001,
+            "text": "Your name can be anything."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 124.30000000000001,
+            "end": 125.9,
+            "text": "Your name is Rahul Kumar."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 125.9,
+            "end": 129.3,
+            "text": "So our entire system runs through that name."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 129.3,
+            "end": 131.9,
+            "text": "So whenever we set the password on our computer,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 131.9,
+            "end": 134.6,
+            "text": "that password is exactly our profile."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 134.6,
+            "end": 138.6,
+            "text": "The name we have set up our operating system."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 138.6,
+            "end": 141.1,
+            "text": "Now, I have set up my system through this name."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 141.1,
+            "end": 143.1,
+            "text": "So that name is showing me here."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 143.29999999999998,
+            "end": 145.29999999999998,
+            "text": "And along with that, it is showing me the tilde."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 145.29999999999998,
+            "end": 148.29999999999998,
+            "text": "Tilde means in the Mac operating system,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 148.29999999999998,
+            "end": 149.79999999999998,
+            "text": "our home directory."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 149.79999999999998,
+            "end": 151.79999999999998,
+            "text": "Home directory means the main folder"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 151.79999999999998,
+            "end": 153.79999999999998,
+            "text": "in which all the things are stored."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 153.79999999999998,
+            "end": 156.29999999999998,
+            "text": "Now, it sounds a little strange."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 156.29999999999998,
+            "end": 159.29999999999998,
+            "text": "But the desktop of our Mac system"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 159.29999999999998,
+            "end": 161.79999999999998,
+            "text": "is also in our home directory."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 161.79999999999998,
+            "end": 163.29999999999998,
+            "text": "So, whether it is downloaded,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 163.29999999999998,
+            "end": 164.79999999999998,
+            "text": "it is desktop, videos,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 164.79999999999998,
+            "end": 166.79999999999998,
+            "text": "photos, documents, whatever it is,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 166.79999999999998,
+            "end": 168.79999999999998,
+            "text": "it is all in the Mac,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 168.79999999999998,
+            "end": 170.29999999999998,
+            "text": "in the home directory."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 170.29999999999998,
+            "end": 171.29999999999998,
+            "text": "And where are we now?"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 171.3,
+            "end": 173.3,
+            "text": "We are now in the home directory."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 173.3,
+            "end": 175.3,
+            "text": "So, if you are using Windows,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 175.3,
+            "end": 177.3,
+            "text": "in the beginning, where will you be in the windows?"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 177.3,
+            "end": 178.8,
+            "text": "In your home directory."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 178.8,
+            "end": 182.8,
+            "text": "Now, we can print all the folders and files of the home directory."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 182.8,
+            "end": 184.8,
+            "text": "We will write our ls command,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 184.8,
+            "end": 186.3,
+            "text": "and what happened?"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 186.3,
+            "end": 188.3,
+            "text": "We have all the things."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 188.3,
+            "end": 191.3,
+            "text": "This is a complete list."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 191.3,
+            "end": 193.3,
+            "text": "We have all the folders and files."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 193.3,
+            "end": 194.8,
+            "text": "We typed ls here."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 194.8,
+            "end": 196.3,
+            "text": "There is a folder called alpha,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 196.3,
+            "end": 197.3,
+            "text": "Android Studios,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 197.3,
+            "end": 198.3,
+            "text": "Projects folder,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 198.3,
+            "end": 199.3,
+            "text": "Pictures folder,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 199.3,
+            "end": 200.8,
+            "text": "Python folder,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 200.8,
+            "end": 201.8,
+            "text": "the folder called tries,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 201.8,
+            "end": 203.3,
+            "text": "Utils, Web Classroom,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 203.3,
+            "end": 204.3,
+            "text": "Web Development,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 204.3,
+            "end": 205.3,
+            "text": "Heaps,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 205.3,
+            "end": 206.8,
+            "text": "Idea, Projects,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 206.8,
+            "end": 207.8,
+            "text": "Library,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 207.8,
+            "end": 210.3,
+            "text": "There are many different files like this."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 210.3,
+            "end": 213.3,
+            "text": "We have received many different folders like this."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 213.3,
+            "end": 215.8,
+            "text": "So, we have run our ls command."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 215.8,
+            "end": 216.8,
+            "text": "With the ls command,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 216.8,
+            "end": 219.8,
+            "text": "all the folders and files are stored here,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 219.8,
+            "end": 221.3,
+            "text": "here is our home directory."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 221.3,
+            "end": 224.3,
+            "text": "All the folders and files will be listed here."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 224.3,
+            "end": 226.3,
+            "text": "Now, to learn the terminal,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 226.3,
+            "end": 228.3,
+            "text": "we can also type our commands with the help of the app,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 228.3,
+            "end": 230.3,
+            "text": "and check that all the commands"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 230.3,
+            "end": 233.8,
+            "text": "that were in our directory are printed here or not."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 233.8,
+            "end": 236.8,
+            "text": "The second command we will talk about is PWD."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 236.8,
+            "end": 239.8,
+            "text": "PWD means Print Working Directory."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 239.8,
+            "end": 241.8,
+            "text": "The meaning of the word Working Directory is"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 241.8,
+            "end": 243.8,
+            "text": "that it tells us where we are,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 243.8,
+            "end": 245.8,
+            "text": "that which folder we are in right now."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 245.8,
+            "end": 247.8,
+            "text": "Which location we are in right now,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 247.8,
+            "end": 250.8,
+            "text": "and which location we are working on the terminal."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 250.8,
+            "end": 253.8,
+            "text": "So, PWD means Print Working Directory,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 253.8,
+            "end": 255.3,
+            "text": "our working directory,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 255.3,
+            "end": 258.8,
+            "text": "or the folder we are working on right now."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 258.8,
+            "end": 262.8,
+            "text": "For example, if I have printed PWD here,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 262.8,
+            "end": 265.8,
+            "text": "then we have come to know that in the folder called Users,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 265.8,
+            "end": 267.8,
+            "text": "there is a folder called Shraddha Khapra,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 267.8,
+            "end": 269.8,
+            "text": "or you can call it the user directory,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 269.8,
+            "end": 271.8,
+            "text": "which is the directory called Shraddha Khapra,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 271.8,
+            "end": 273.8,
+            "text": "which we are working on right now."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 273.8,
+            "end": 276.8,
+            "text": "So, all these folders that were printed above,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 276.8,
+            "end": 279.8,
+            "text": "were stored in the directory called Shraddha Khapra."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 279.8,
+            "end": 283.8,
+            "text": "Now, we have another command which is our Clear command."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 283.8,
+            "end": 286.8,
+            "text": "Clear command has a lot of information on our screen,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 286.8,
+            "end": 288.8,
+            "text": "which is the old command we have run,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 288.8,
+            "end": 290.8,
+            "text": "so we clear it."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 290.8,
+            "end": 292.8,
+            "text": "For example, if we type Clear here,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 292.8,
+            "end": 294.8,
+            "text": "then our entire screen is clear."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 294.8,
+            "end": 296.8,
+            "text": "Now, if we want, we can print all our"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 296.8,
+            "end": 300.8,
+            "text": "items, all the directories, folders, files,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 300.8,
+            "end": 302.8,
+            "text": "so that it can be printed like this."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 302.8,
+            "end": 305.8,
+            "text": "If we want, we can clear it again."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 305.8,
+            "end": 307.8,
+            "text": "Now, when we were learning JavaScript,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 307.8,
+            "end": 309.8,
+            "text": "our browser console was working."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 309.8,
+            "end": 311.8,
+            "text": "Similarly, our terminal works,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 311.8,
+            "end": 313.8,
+            "text": "like if we want to bring old commands,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 313.8,
+            "end": 316.8,
+            "text": "then we press the up arrow key."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 316.8,
+            "end": 318.8,
+            "text": "By pressing the upwards arrow key,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 318.8,
+            "end": 320.8,
+            "text": "all our old commands are gone."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 320.8,
+            "end": 322.8,
+            "text": "By pressing the downwards arrow key,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 322.8,
+            "end": 324.8,
+            "text": "all our new commands are gone."
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 324.8,
+            "end": 327.8,
+            "text": "So, if we want to run some command again and again,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 327.8,
+            "end": 328.8,
+            "text": "for some old command,"
+        },
+        {
+            "number": "04. Basic Commands",
+            "title": "no_title",
+            "start": 328.8,
+            "end": 331.8,
+            "text": "then we can use upwards and downwards arrows."
+        }
+    ]
+}

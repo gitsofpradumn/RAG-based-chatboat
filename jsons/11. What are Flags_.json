@@ -1,0 +1,826 @@
+{
+    "number": "08. What are Flags",
+    "title": "",
+    "full_text": "Next we will talk about flags. Flags are some of our characters which can pass external information to a command which modifies the behavior of the command. Suppose we have to print all the files in a folder, then we can use our ls command. But if we want, we can type some additional things with the ls command so that we can extract more information from it, all the other directory and files. The original behavior of the ls command is the same, but it has been modified and altered. To understand this in detail, we will learn our manual command. We can use manual or we can call it man command. We can use any other command to open all the instruction manual. Instruction manual means we have read the commands like ls command, clear command, our pwd command, our cd command, our makedir command. If we want to know how our ls command works, I want to know its details. So, in every command system, there is a manual. The manual is the entire birth page. To access that manual, we use our man command. If we write a man in front of any command, it gives us information about that particular command. If I write man ls command, it will give me ls command information. If I write man mkdir, it will give me the information of the make directory command. Let's try it once. Let's minimize it a little. So, our ls command will show us the entire information. Now, we will read it carefully. Here, we can see ls, i.e. ls command means list directory contents. The synopsis of this is shown in the description. For each operant, that name is a file or a type other than directory, ls displays its name as well as any requested associated information. That is, we get all the files, directories and related information displayed for us. Here, the following options are also available. What are the options available? For example, we have options where we can write minus 1, minus a. This is not minus, this is basically hyphen a. Or hyphen small a, hyphen capital b. We write this way. All the additional information of this is called flags. For example, we are given additional options with ls command. For example, if we write minus l with ls, then what will happen? List in long format. That means, all the files that were displayed, will now be displayed in a long format with additional information. In this way, we can modify our ls command by writing hyphen l. And this hyphen l is our flag. Now, we have entered this in our manual. This is our BSD General Commands Manual. Now, we can exit from here. And to exit, if we type any number, any key, press, it won't work. What do we have to do? To quit the keyboard, to exit from this manual, we have to press the Q key. As soon as we press Q, we will exit from here. Let's clear it a little more. Now, we have come back out of here. We will do our window size. So, we have come back here. Now, we can go inside the desktop. We can go inside the Delta Folder. Now, we have to print all the files of the Delta Folder. We have come here to print folders. Now, we can use our flag as well. Like, ls-l. So, we have to pay attention to all the folders. All the folders and files are printed for us. But, we have started getting additional information with everyone. Like, this is our July 31st, August 6th, August 6th. In this way, we have some time, some users are showing us. We are showing some other things. We won't go into detail about these things. But, we have come to know that we can type additional things with our commands. So, we can get additional information from which our command will be modified. We call these extra things flags. We won't use these flags much now. But, when we are working with NPM or get commands, we have many flags with which we deal. So, this is our flag. We go back to our root directory. Now, we have one more interesting flag which we can explore. For that, we have to do manls. So, in different flags of manls, we have a hyphen a. What does hyphen a? Include directory entries whose name begins with a dot. Basically, it includes all the files which name starts with a dot. Generally, our files are hidden. Generally, it starts with a dot. So, what we will do is, we will do ls in the root directory. We will do ls. These are all our files which are displayed for us. This time, we will do ls-a. With ls-a, we will get many additional files. If we notice all these files, like this folder with cache, not files, but directories. These are cups, this is Dart, this is DB shell. We have local, NPM, VS code. We are starting with dots and these are all the folders which if you open your system normally, you will not see them. So, the hidden folders which we have are displayed with us. This is a magic of our flags. We can combine our ls and l flags. We can do minus ls or we can do it in desktop. If we do normal ls in desktop, then it will come and we will do ls-la. With that, all our hidden files will come. Like some screenshots are coming. But, along with that, information will also come. Let's see the difference. We did ls and we did ls-l. So, the same files came, but with that, we got some additional information. But, if we did ls-a, then the files are the same. These are three folders, but apart from that, these are two additional folders. The folder of the store has come and we got these files. To combine the flags, we write hyphen and both the flags. So, the flags have been combined. So, the hidden files have also come and along with that, the information has also come. So, in some way, our flags work.",
+    "chunks": [
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 0.0,
+            "end": 2.56,
+            "text": "Next we will talk about flags."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 2.56,
+            "end": 8.86,
+            "text": "Flags are some of our characters which can pass external information to a command"
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 8.86,
+            "end": 11.26,
+            "text": "which modifies the behavior of the command."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 11.26,
+            "end": 15.6,
+            "text": "Suppose we have to print all the files in a folder,"
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 15.6,
+            "end": 17.92,
+            "text": "then we can use our ls command."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 17.92,
+            "end": 23.14,
+            "text": "But if we want, we can type some additional things with the ls command"
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 23.14,
+            "end": 26.080000000000002,
+            "text": "so that we can extract more information from it,"
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 26.080000000000002,
+            "end": 28.32,
+            "text": "all the other directory and files."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 28.32,
+            "end": 32.46,
+            "text": "The original behavior of the ls command is the same,"
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 32.46,
+            "end": 35.34,
+            "text": "but it has been modified and altered."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 35.34,
+            "end": 39.96,
+            "text": "To understand this in detail, we will learn our manual command."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 39.96,
+            "end": 43.54,
+            "text": "We can use manual or we can call it man command."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 43.54,
+            "end": 49.92,
+            "text": "We can use any other command to open all the instruction manual."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 49.92,
+            "end": 56.5,
+            "text": "Instruction manual means we have read the commands like ls command, clear command,"
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 56.5,
+            "end": 61.78,
+            "text": "our pwd command, our cd command, our makedir command."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 61.78,
+            "end": 66.82,
+            "text": "If we want to know how our ls command works,"
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 66.82,
+            "end": 68.48,
+            "text": "I want to know its details."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 68.48,
+            "end": 72.24,
+            "text": "So, in every command system, there is a manual."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 72.24,
+            "end": 75.64,
+            "text": "The manual is the entire birth page."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 75.64,
+            "end": 79.52,
+            "text": "To access that manual, we use our man command."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 79.52,
+            "end": 82.68,
+            "text": "If we write a man in front of any command,"
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 82.68,
+            "end": 86.46000000000001,
+            "text": "it gives us information about that particular command."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 86.46000000000001,
+            "end": 90.04,
+            "text": "If I write man ls command, it will give me ls command information."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 90.04,
+            "end": 94.46000000000001,
+            "text": "If I write man mkdir, it will give me the information of the make directory command."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 94.46000000000001,
+            "end": 96.46000000000001,
+            "text": "Let's try it once."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 96.46000000000001,
+            "end": 100.66000000000001,
+            "text": "Let's minimize it a little."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 100.66000000000001,
+            "end": 105.82000000000001,
+            "text": "So, our ls command will show us the entire information."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 105.82000000000001,
+            "end": 107.30000000000001,
+            "text": "Now, we will read it carefully."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 107.30000000000001,
+            "end": 111.78,
+            "text": "Here, we can see ls, i.e. ls command means list directory contents."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 111.88,
+            "end": 114.56,
+            "text": "The synopsis of this is shown in the description."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 114.56,
+            "end": 118.88,
+            "text": "For each operant, that name is a file or a type other than directory,"
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 118.88,
+            "end": 122.76,
+            "text": "ls displays its name as well as any requested associated information."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 122.76,
+            "end": 128.08,
+            "text": "That is, we get all the files, directories and related information displayed for us."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 128.08,
+            "end": 131.16,
+            "text": "Here, the following options are also available."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 131.16,
+            "end": 132.66,
+            "text": "What are the options available?"
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 132.66,
+            "end": 137.76,
+            "text": "For example, we have options where we can write minus 1, minus a."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 137.76,
+            "end": 140.73999999999998,
+            "text": "This is not minus, this is basically hyphen a."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 140.73999999999998,
+            "end": 143.73999999999998,
+            "text": "Or hyphen small a, hyphen capital b."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 143.73999999999998,
+            "end": 144.73999999999998,
+            "text": "We write this way."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 144.73999999999998,
+            "end": 148.73999999999998,
+            "text": "All the additional information of this is called flags."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 148.73999999999998,
+            "end": 152.73999999999998,
+            "text": "For example, we are given additional options with ls command."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 152.73999999999998,
+            "end": 156.73999999999998,
+            "text": "For example, if we write minus l with ls, then what will happen?"
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 156.73999999999998,
+            "end": 158.73999999999998,
+            "text": "List in long format."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 158.73999999999998,
+            "end": 161.73999999999998,
+            "text": "That means, all the files that were displayed,"
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 161.73999999999998,
+            "end": 166.73999999999998,
+            "text": "will now be displayed in a long format with additional information."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 166.74,
+            "end": 172.74,
+            "text": "In this way, we can modify our ls command by writing hyphen l."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 172.74,
+            "end": 175.74,
+            "text": "And this hyphen l is our flag."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 175.74,
+            "end": 178.74,
+            "text": "Now, we have entered this in our manual."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 178.74,
+            "end": 181.74,
+            "text": "This is our BSD General Commands Manual."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 181.74,
+            "end": 184.74,
+            "text": "Now, we can exit from here."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 184.74,
+            "end": 188.74,
+            "text": "And to exit, if we type any number, any key, press, it won't work."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 188.74,
+            "end": 190.74,
+            "text": "What do we have to do?"
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 190.74,
+            "end": 195.74,
+            "text": "To quit the keyboard, to exit from this manual,"
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 195.74,
+            "end": 197.74,
+            "text": "we have to press the Q key."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 197.74,
+            "end": 202.74,
+            "text": "As soon as we press Q, we will exit from here."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 202.74,
+            "end": 204.74,
+            "text": "Let's clear it a little more."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 204.74,
+            "end": 207.74,
+            "text": "Now, we have come back out of here."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 207.74,
+            "end": 213.74,
+            "text": "We will do our window size."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 213.74,
+            "end": 215.74,
+            "text": "So, we have come back here."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 215.74,
+            "end": 217.74,
+            "text": "Now, we can go inside the desktop."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 217.74,
+            "end": 221.74,
+            "text": "We can go inside the Delta Folder."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 222.74,
+            "end": 225.74,
+            "text": "Now, we have to print all the files of the Delta Folder."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 225.74,
+            "end": 227.74,
+            "text": "We have come here to print folders."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 227.74,
+            "end": 229.74,
+            "text": "Now, we can use our flag as well."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 229.74,
+            "end": 231.74,
+            "text": "Like, ls-l."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 231.74,
+            "end": 233.74,
+            "text": "So, we have to pay attention to all the folders."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 233.74,
+            "end": 235.74,
+            "text": "All the folders and files are printed for us."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 235.74,
+            "end": 238.74,
+            "text": "But, we have started getting additional information with everyone."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 238.74,
+            "end": 243.74,
+            "text": "Like, this is our July 31st, August 6th, August 6th."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 243.74,
+            "end": 248.74,
+            "text": "In this way, we have some time, some users are showing us."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 248.74,
+            "end": 250.74,
+            "text": "We are showing some other things."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 250.74,
+            "end": 252.74,
+            "text": "We won't go into detail about these things."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 252.74,
+            "end": 257.74,
+            "text": "But, we have come to know that we can type additional things with our commands."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 257.74,
+            "end": 263.74,
+            "text": "So, we can get additional information from which our command will be modified."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 263.74,
+            "end": 267.74,
+            "text": "We call these extra things flags."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 267.74,
+            "end": 269.74,
+            "text": "We won't use these flags much now."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 269.74,
+            "end": 274.74,
+            "text": "But, when we are working with NPM or get commands,"
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 274.74,
+            "end": 277.74,
+            "text": "we have many flags with which we deal."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 277.74,
+            "end": 279.74,
+            "text": "So, this is our flag."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 279.74,
+            "end": 283.74,
+            "text": "We go back to our root directory."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 283.74,
+            "end": 286.74,
+            "text": "Now, we have one more interesting flag which we can explore."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 286.74,
+            "end": 288.74,
+            "text": "For that, we have to do manls."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 288.74,
+            "end": 293.74,
+            "text": "So, in different flags of manls, we have a hyphen a."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 293.74,
+            "end": 295.74,
+            "text": "What does hyphen a?"
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 295.74,
+            "end": 298.74,
+            "text": "Include directory entries whose name begins with a dot."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 298.74,
+            "end": 302.74,
+            "text": "Basically, it includes all the files which name starts with a dot."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 302.74,
+            "end": 305.74,
+            "text": "Generally, our files are hidden."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 305.74,
+            "end": 309.74,
+            "text": "Generally, it starts with a dot."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 309.74,
+            "end": 313.74,
+            "text": "So, what we will do is, we will do ls in the root directory."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 313.74,
+            "end": 315.74,
+            "text": "We will do ls."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 315.74,
+            "end": 319.74,
+            "text": "These are all our files which are displayed for us."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 319.74,
+            "end": 321.74,
+            "text": "This time, we will do ls-a."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 321.74,
+            "end": 325.74,
+            "text": "With ls-a, we will get many additional files."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 325.74,
+            "end": 330.74,
+            "text": "If we notice all these files, like this folder with cache,"
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 330.74,
+            "end": 332.74,
+            "text": "not files, but directories."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 332.74,
+            "end": 335.74,
+            "text": "These are cups, this is Dart, this is DB shell."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 335.74,
+            "end": 339.74,
+            "text": "We have local, NPM, VS code."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 339.74,
+            "end": 342.74,
+            "text": "We are starting with dots and these are all the folders"
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 342.74,
+            "end": 346.74,
+            "text": "which if you open your system normally, you will not see them."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 346.74,
+            "end": 350.74,
+            "text": "So, the hidden folders which we have are displayed with us."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 350.74,
+            "end": 353.74,
+            "text": "This is a magic of our flags."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 353.74,
+            "end": 358.74,
+            "text": "We can combine our ls and l flags."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 358.74,
+            "end": 363.74,
+            "text": "We can do minus ls or we can do it in desktop."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 363.74,
+            "end": 368.74,
+            "text": "If we do normal ls in desktop, then it will come and we will do ls-la."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 368.74,
+            "end": 371.74,
+            "text": "With that, all our hidden files will come."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 371.74,
+            "end": 373.74,
+            "text": "Like some screenshots are coming."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 373.74,
+            "end": 376.74,
+            "text": "But, along with that, information will also come."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 376.74,
+            "end": 378.74,
+            "text": "Let's see the difference."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 378.74,
+            "end": 381.74,
+            "text": "We did ls and we did ls-l."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 381.74,
+            "end": 386.74,
+            "text": "So, the same files came, but with that, we got some additional information."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 386.74,
+            "end": 391.74,
+            "text": "But, if we did ls-a, then the files are the same."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 391.74,
+            "end": 394.74,
+            "text": "These are three folders, but apart from that, these are two additional folders."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 394.74,
+            "end": 398.74,
+            "text": "The folder of the store has come and we got these files."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 398.74,
+            "end": 403.74,
+            "text": "To combine the flags, we write hyphen and both the flags."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 403.74,
+            "end": 404.74,
+            "text": "So, the flags have been combined."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 404.74,
+            "end": 407.74,
+            "text": "So, the hidden files have also come and along with that, the information has also come."
+        },
+        {
+            "number": "08. What are Flags",
+            "title": "",
+            "start": 407.74,
+            "end": 410.74,
+            "text": "So, in some way, our flags work."
+        }
+    ]
+}

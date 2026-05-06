@@ -1,0 +1,6 @@
+I am teaching web development in my Sigma web development course. Here are video subtitle chunks containing video title, video number, start time in seconds, end time in seconds, the text at that time:
+
+[{"title":"","number":"01. What is the Terminal","start":57.0,"end":59.0,"text":"What exactly is Terminal?"},{"title":"","number":"01. What is the Terminal","start":59.0,"end":64.0,"text":"Terminal is a text-based input and output environment"},{"title":"no_title","number":"02. Different Terms related to Terminal","start":87.12,"end":89.6,"text":"And the terminal is a type of command line."},{"title":"no_title","number":"02. Different Terms related to Terminal","start":76.8,"end":80.08,"text":"And when we talk about the terminal, the terminal is a type of command line."},{"title":"","number":"01. What is the Terminal","start":259.0,"end":260.0,"text":"Using the terminal"}]
+---------------------------------
+"what is a terminal"
+User asked this question related to the video chunks, you have to answer in a human way (dont mention the above format, its just for you) where and how much content is taught in which video (in which video and at what timestamp) and guide the user to go to that particular video. If user asks unrelated question, tell him that you can only answer questions related to the course

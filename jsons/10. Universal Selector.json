@@ -1,0 +1,819 @@
+{
+    "number": "3. Universal Selector",
+    "title": "no_title",
+    "full_text": "Hi, we are going to read in detail the selectors in CSS in this chapter. For the start of this chapter, there is an HTML file that we have made, you can download it and start with it. You will get a code in this way in HTML. When you open this HTML file in your browser, you will see a page like this. There is a platform called Kora, which is quite popular. When you go to college for admission during the school time, students explore it a lot. There are some things from that platform, like the links of our navigation, or the option of upvoting, the button of answering. So, in a way, we have tried to make a very basic, very small version of Kora. You will get the entire code in HTML. We don't have to pay any attention to how this HTML code came. If you want, you can start with any other code, the concepts of it. But with this, you will start, so I am applying the same concept elements. You will be able to apply the same concepts with this. Now, the entire page is visible. There is no styling available in this, no CSS is available. We will slowly make it a little more colorful. We are going to add a lot of CSS in this chapter. For that, we have already made a file named style.css. And we have linked this file with our index.html file. So, you have to create a style.css file with this. How do you create a file? We have already learned this in the last chapter. You don't have to do anything, just go to the vscode and click on the new file. And give your file a name. You can give any name you want. And now, let's start with the selectors. We have seen the selectors in the last chapter. And what is their work? Their work is to select any element or any set of group of elements in the entire index.html file. Or select an individual element so that we can apply the style on it. We have seen one selector in the selected selectors. Which was our element selector. With which we can apply CSS on all the H1s. Or I can apply CSS on all the buttons. But in this chapter, we will see a lot of different types of selectors and apply them. First, we will revise the old format we have learned from the selectors. For example, in the last chapter, I used to write the format of my HTML element. Then I used to write the curly braces. And inside, I used to write the property and its value. Now, this property, colon, value-writing system will remain the same for everyone. What is the selector? The selector is this part of my CSS format in which I am selecting any element. Here, I have selected the heading of H1. So basically, this H1 will be my selector here. Now, let's talk about the place of H1. We can use any other types of selectors. The first and easiest selector we will talk about is my universal selector. Universal means that selects all the elements. It is written here that this is to select everything in a document. When I have to write something like this in my CSS file, which applies to the entire HTML document. For that, we use universal selector. And for universal selector, we write asterisk. The star symbol on the keyboard will be asterisk. In the programming language, in general, the symbol is called asterisk. So, we write this asterisk and select all the elements. And after that, all the property values we have written in it will be applied to every single element of the document. Now, let's look at an example of this in our HTML file. This is my HTML file. Let's understand this a little bit before selecting it. What I have done is that the first tag I have used in the body tag is my header tag. This is the whole part of this horizontal line. This is the header tag. In this, I have written the core in H1, made the buttons, made the input fields. And I have made my menu in the navigation tag. After that, I have used the main tag. And then I have put small posts in all this information. People ask questions on the core or post something. I have created something like that. So, this is my one paragraph tag, H3 tag and my buttons combination. Then we have repeated the same thing. I have created the same thing four times. You can see the name. If I want to follow this person, I will have to click on this link. Although, it won't be that valid if I click on it. But I have made an anchor tag here. Here, this is the H3 heading, which is already in bold. And we have created two buttons that we can't click on right now. Because we haven't learned JavaScript yet. But this is the basic format of how we have created different elements in HTML. Now, if I have to use Universal Selector in style.css, then what will I write? I will write Asterisk and then my curly braces. So, what am I going to do for Universal Selector? I am going to give a font family to the entire major file. What will we do? We will write font family. And we are going to change the font of all the documents. We can take any random font in this. Let's suppose we take Korea New. And we don't take a single font in this list. We take it save and refresh. So, this way, the font of all the documents has changed. And as soon as I have written Universal Selector, like we used to write H1, then the headings would change. If we had written buttons, then the buttons would change. If we had written divs, then all the divs would change. But because I have written Asterisk, then what happened? The whole document has been selected. Whether it is a button, whether it is input, whether it is anchor tag, or links, all the text has changed. So, this is the universal selector. But the practical day to day websites, the beautiful websites we see, we are not usually using them. Because it brings a lot of changes together. Whereas, in real life websites, we have to bring a lot of changes with the help of CSS. With this, we can try another option. If I want the background color of everything to be blue for me, then if we refresh it, then the background color of everything has become blue. In fact, the buttons of this have become background blue. So, the things that I have to apply for the entire document, we can use for that for our universal selector.",
+    "chunks": [
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 0.0,
+            "end": 4.6000000000000005,
+            "text": "Hi, we are going to read in detail the selectors in CSS in this chapter."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 4.6000000000000005,
+            "end": 12.4,
+            "text": "For the start of this chapter, there is an HTML file that we have made, you can download it and start with it."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 12.4,
+            "end": 16.0,
+            "text": "You will get a code in this way in HTML."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 16.0,
+            "end": 20.6,
+            "text": "When you open this HTML file in your browser, you will see a page like this."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 20.6,
+            "end": 23.6,
+            "text": "There is a platform called Kora, which is quite popular."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 23.6,
+            "end": 29.400000000000002,
+            "text": "When you go to college for admission during the school time, students explore it a lot."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 29.4,
+            "end": 36.4,
+            "text": "There are some things from that platform, like the links of our navigation,"
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 36.4,
+            "end": 40.4,
+            "text": "or the option of upvoting, the button of answering."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 40.4,
+            "end": 45.4,
+            "text": "So, in a way, we have tried to make a very basic, very small version of Kora."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 45.4,
+            "end": 47.4,
+            "text": "You will get the entire code in HTML."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 47.4,
+            "end": 50.4,
+            "text": "We don't have to pay any attention to how this HTML code came."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 50.4,
+            "end": 54.4,
+            "text": "If you want, you can start with any other code, the concepts of it."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 54.4,
+            "end": 58.4,
+            "text": "But with this, you will start, so I am applying the same concept elements."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 58.4,
+            "end": 61.4,
+            "text": "You will be able to apply the same concepts with this."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 61.4,
+            "end": 63.4,
+            "text": "Now, the entire page is visible."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 63.4,
+            "end": 67.4,
+            "text": "There is no styling available in this, no CSS is available."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 67.4,
+            "end": 70.4,
+            "text": "We will slowly make it a little more colorful."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 70.4,
+            "end": 73.4,
+            "text": "We are going to add a lot of CSS in this chapter."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 73.4,
+            "end": 76.4,
+            "text": "For that, we have already made a file named style.css."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 76.4,
+            "end": 80.4,
+            "text": "And we have linked this file with our index.html file."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 80.4,
+            "end": 84.4,
+            "text": "So, you have to create a style.css file with this."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 84.4,
+            "end": 85.4,
+            "text": "How do you create a file?"
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 85.4,
+            "end": 87.4,
+            "text": "We have already learned this in the last chapter."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 87.4,
+            "end": 91.4,
+            "text": "You don't have to do anything, just go to the vscode and click on the new file."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 91.4,
+            "end": 92.4,
+            "text": "And give your file a name."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 92.4,
+            "end": 94.4,
+            "text": "You can give any name you want."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 94.4,
+            "end": 96.4,
+            "text": "And now, let's start with the selectors."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 96.4,
+            "end": 99.4,
+            "text": "We have seen the selectors in the last chapter."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 99.4,
+            "end": 100.4,
+            "text": "And what is their work?"
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 100.4,
+            "end": 109.4,
+            "text": "Their work is to select any element or any set of group of elements in the entire index.html file."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 109.4,
+            "end": 114.4,
+            "text": "Or select an individual element so that we can apply the style on it."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 115.4,
+            "end": 118.4,
+            "text": "We have seen one selector in the selected selectors."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 118.4,
+            "end": 120.4,
+            "text": "Which was our element selector."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 120.4,
+            "end": 126.4,
+            "text": "With which we can apply CSS on all the H1s."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 126.4,
+            "end": 130.4,
+            "text": "Or I can apply CSS on all the buttons."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 130.4,
+            "end": 135.4,
+            "text": "But in this chapter, we will see a lot of different types of selectors and apply them."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 135.4,
+            "end": 140.4,
+            "text": "First, we will revise the old format we have learned from the selectors."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 140.4,
+            "end": 147.4,
+            "text": "For example, in the last chapter, I used to write the format of my HTML element."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 147.4,
+            "end": 149.4,
+            "text": "Then I used to write the curly braces."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 149.4,
+            "end": 153.4,
+            "text": "And inside, I used to write the property and its value."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 153.4,
+            "end": 158.4,
+            "text": "Now, this property, colon, value-writing system will remain the same for everyone."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 158.4,
+            "end": 159.4,
+            "text": "What is the selector?"
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 159.4,
+            "end": 166.4,
+            "text": "The selector is this part of my CSS format in which I am selecting any element."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 166.4,
+            "end": 169.4,
+            "text": "Here, I have selected the heading of H1."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 169.4,
+            "end": 172.4,
+            "text": "So basically, this H1 will be my selector here."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 172.4,
+            "end": 174.4,
+            "text": "Now, let's talk about the place of H1."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 174.4,
+            "end": 177.4,
+            "text": "We can use any other types of selectors."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 177.4,
+            "end": 182.4,
+            "text": "The first and easiest selector we will talk about is my universal selector."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 182.4,
+            "end": 186.4,
+            "text": "Universal means that selects all the elements."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 186.4,
+            "end": 189.4,
+            "text": "It is written here that this is to select everything in a document."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 189.4,
+            "end": 195.4,
+            "text": "When I have to write something like this in my CSS file, which applies to the entire HTML document."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 195.4,
+            "end": 198.4,
+            "text": "For that, we use universal selector."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 198.4,
+            "end": 202.4,
+            "text": "And for universal selector, we write asterisk."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 202.4,
+            "end": 209.4,
+            "text": "The star symbol on the keyboard will be asterisk."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 209.4,
+            "end": 213.4,
+            "text": "In the programming language, in general, the symbol is called asterisk."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 213.4,
+            "end": 218.4,
+            "text": "So, we write this asterisk and select all the elements."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 218.4,
+            "end": 225.4,
+            "text": "And after that, all the property values we have written in it will be applied to every single element of the document."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 225.4,
+            "end": 228.4,
+            "text": "Now, let's look at an example of this in our HTML file."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 228.4,
+            "end": 229.4,
+            "text": "This is my HTML file."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 229.4,
+            "end": 232.4,
+            "text": "Let's understand this a little bit before selecting it."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 232.4,
+            "end": 237.4,
+            "text": "What I have done is that the first tag I have used in the body tag is my header tag."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 237.4,
+            "end": 243.4,
+            "text": "This is the whole part of this horizontal line."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 243.4,
+            "end": 245.4,
+            "text": "This is the header tag."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 245.4,
+            "end": 250.4,
+            "text": "In this, I have written the core in H1, made the buttons, made the input fields."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 250.4,
+            "end": 254.4,
+            "text": "And I have made my menu in the navigation tag."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 254.4,
+            "end": 256.4,
+            "text": "After that, I have used the main tag."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 256.4,
+            "end": 261.4,
+            "text": "And then I have put small posts in all this information."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 261.4,
+            "end": 263.4,
+            "text": "People ask questions on the core or post something."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 263.4,
+            "end": 265.4,
+            "text": "I have created something like that."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 265.4,
+            "end": 269.4,
+            "text": "So, this is my one paragraph tag, H3 tag and my buttons combination."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 269.4,
+            "end": 271.4,
+            "text": "Then we have repeated the same thing."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 271.4,
+            "end": 275.4,
+            "text": "I have created the same thing four times."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 275.4,
+            "end": 276.4,
+            "text": "You can see the name."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 276.4,
+            "end": 279.4,
+            "text": "If I want to follow this person, I will have to click on this link."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 279.4,
+            "end": 281.4,
+            "text": "Although, it won't be that valid if I click on it."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 281.4,
+            "end": 284.4,
+            "text": "But I have made an anchor tag here."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 284.4,
+            "end": 288.4,
+            "text": "Here, this is the H3 heading, which is already in bold."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 288.4,
+            "end": 291.4,
+            "text": "And we have created two buttons that we can't click on right now."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 291.4,
+            "end": 294.4,
+            "text": "Because we haven't learned JavaScript yet."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 294.4,
+            "end": 299.4,
+            "text": "But this is the basic format of how we have created different elements in HTML."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 299.4,
+            "end": 303.4,
+            "text": "Now, if I have to use Universal Selector in style.css,"
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 303.4,
+            "end": 304.4,
+            "text": "then what will I write?"
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 304.4,
+            "end": 307.4,
+            "text": "I will write Asterisk and then my curly braces."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 307.4,
+            "end": 309.4,
+            "text": "So, what am I going to do for Universal Selector?"
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 309.4,
+            "end": 314.4,
+            "text": "I am going to give a font family to the entire major file."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 314.4,
+            "end": 315.4,
+            "text": "What will we do?"
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 315.4,
+            "end": 316.4,
+            "text": "We will write font family."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 316.4,
+            "end": 319.4,
+            "text": "And we are going to change the font of all the documents."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 319.4,
+            "end": 322.4,
+            "text": "We can take any random font in this."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 322.4,
+            "end": 323.4,
+            "text": "Let's suppose we take Korea New."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 323.4,
+            "end": 326.4,
+            "text": "And we don't take a single font in this list."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 326.4,
+            "end": 328.4,
+            "text": "We take it save and refresh."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 328.4,
+            "end": 332.4,
+            "text": "So, this way, the font of all the documents has changed."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 332.4,
+            "end": 335.4,
+            "text": "And as soon as I have written Universal Selector,"
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 335.4,
+            "end": 338.4,
+            "text": "like we used to write H1, then the headings would change."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 338.4,
+            "end": 341.4,
+            "text": "If we had written buttons, then the buttons would change."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 341.4,
+            "end": 343.4,
+            "text": "If we had written divs, then all the divs would change."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 343.4,
+            "end": 345.4,
+            "text": "But because I have written Asterisk,"
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 345.4,
+            "end": 346.4,
+            "text": "then what happened?"
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 346.4,
+            "end": 347.4,
+            "text": "The whole document has been selected."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 347.4,
+            "end": 351.4,
+            "text": "Whether it is a button, whether it is input, whether it is anchor tag,"
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 351.4,
+            "end": 355.4,
+            "text": "or links, all the text has changed."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 355.4,
+            "end": 357.4,
+            "text": "So, this is the universal selector."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 357.4,
+            "end": 359.4,
+            "text": "But the practical day to day websites,"
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 359.4,
+            "end": 361.4,
+            "text": "the beautiful websites we see,"
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 361.4,
+            "end": 363.4,
+            "text": "we are not usually using them."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 363.4,
+            "end": 366.4,
+            "text": "Because it brings a lot of changes together."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 366.4,
+            "end": 367.4,
+            "text": "Whereas, in real life websites,"
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 367.4,
+            "end": 371.4,
+            "text": "we have to bring a lot of changes with the help of CSS."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 371.4,
+            "end": 373.4,
+            "text": "With this, we can try another option."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 373.4,
+            "end": 377.4,
+            "text": "If I want the background color of everything to be blue for me,"
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 377.4,
+            "end": 379.4,
+            "text": "then if we refresh it,"
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 379.4,
+            "end": 382.4,
+            "text": "then the background color of everything has become blue."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 382.4,
+            "end": 385.4,
+            "text": "In fact, the buttons of this have become background blue."
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 385.4,
+            "end": 391.4,
+            "text": "So, the things that I have to apply for the entire document,"
+        },
+        {
+            "number": "3. Universal Selector",
+            "title": "no_title",
+            "start": 391.4,
+            "end": 394.4,
+            "text": "we can use for that for our universal selector."
+        }
+    ]
+}

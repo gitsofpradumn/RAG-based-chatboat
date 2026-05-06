@@ -1,0 +1,609 @@
+{
+    "number": "14. Pseudo Element",
+    "title": "no_title",
+    "full_text": "Next we will read about pseudo elements. Like we read about pseudo class, the work of pseudo class was to select elements on a particular state. Similarly, pseudo elements are used to change the CSS of any element. Like I have written a big paragraph, and if I want to change the color of the first line in the CSS of that paragraph, or change the color of the first letter, or change the color of the last letter, we use pseudo elements to do this. Like we write pseudo elements using the help of a colon, if you write single colon, then your browser will not give you an error, but we will write things with proper syntax using our double colon. First, let's talk about the first letter of this pseudo element. The first letter is that, whether you have selected a heading, or you have selected a paragraph, or you have selected something else, if you write a first letter in it, like if I have written ABC, then if I want to change the A property or the CSS styling in it, then I will use the first letter. Let's see an example of this. For example, the heading I have for the paragraph, I want that the first letter, that is, the color of the first letter changes to green. So what we will do to implement it? I will go into the CSS and write a double colon in the first letter of the first letter, in the first letter, I want that the color of the foreground changes to black or green. Save and Refresh. So what happened in this? The color of the first letter has changed to green. If I want to change it to black, then it will be black. If we want to change it to pink, then we save it, then it will be converted to pink. So in this way, if I want to bring any changes in the first letter, then we will use this first letter pseudo element for that. Similarly, we have another pseudo element, the first line. What we will do for that? The paragraph we created in the last class, this is a paragraph, this is the paragraph that I see in the last page of my page. What I am going to do in this? I will insert a big line in it. So in this paragraph, I will see a big paragraph displayed. Now this paragraph is completely green. But I want the first line of the paragraph to be changed. P, first line. The color of the first line changes to purple. Save and Refresh. So in this, the color of the first line is changing to purple. The color of the second line is still green, but the color of the first line has changed to purple. We can change the color to red too. Save and Refresh. Now the color of the red is equal. We can change it to blue. So this color will be blue. So in this way, if there is a big paragraph or something else, in which we want to change the color of the first line, then we will use this first line pseudo element for that. And another third very famous which we will use many times, is the pseudo element. We have the name of Selection. What is the work of Selection? If I have any web page, I select any portion on it. So after selecting that portion, if I want to change any CSS, then we will use the Selection pseudo element for that. The example of this is that if I have a lot of text written, now by default, this background of blue is showing in the selected area. But I want to show the background of yellow. So what can we do for that? For that, I can write P double colon. Here I will write Selection. In Selection, I want my background color to be yellowish. I want to set a very light yellow. Something like lemon or lime green. Let's take it once. I want to go towards this yellow from the color picker. I want to go for a safe and refresh. Now if I select a part in my paragraph, then the color of my background, the selected portion, will come with the yellowish background. Because I have created a paragraph here in the post, so I will select some things here. So I will get to see the same thing here. In the selected area, I will get a yellow color in the background. Here also yellow, here also yellow. So in this way, we use the Selection pseudo element to change the CSS of the selected portion. And as we had a lot of pseudo classes, we also have a lot of pseudo elements that you can explore. The other three that are most commonly used, we have discussed them.",
+    "chunks": [
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 0.0,
+            "end": 2.7,
+            "text": "Next we will read about pseudo elements."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 2.7,
+            "end": 4.4,
+            "text": "Like we read about pseudo class,"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 4.4,
+            "end": 8.9,
+            "text": "the work of pseudo class was to select elements on a particular state."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 8.9,
+            "end": 15.3,
+            "text": "Similarly, pseudo elements are used to change the CSS of any element."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 15.3,
+            "end": 17.6,
+            "text": "Like I have written a big paragraph,"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 17.6,
+            "end": 22.2,
+            "text": "and if I want to change the color of the first line in the CSS of that paragraph,"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 22.2,
+            "end": 26.7,
+            "text": "or change the color of the first letter, or change the color of the last letter,"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 26.8,
+            "end": 30.5,
+            "text": "we use pseudo elements to do this."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 30.5,
+            "end": 36.8,
+            "text": "Like we write pseudo elements using the help of a colon,"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 36.8,
+            "end": 40.8,
+            "text": "if you write single colon, then your browser will not give you an error,"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 40.8,
+            "end": 44.9,
+            "text": "but we will write things with proper syntax using our double colon."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 44.9,
+            "end": 49.5,
+            "text": "First, let's talk about the first letter of this pseudo element."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 49.5,
+            "end": 52.5,
+            "text": "The first letter is that, whether you have selected a heading,"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 52.5,
+            "end": 55.4,
+            "text": "or you have selected a paragraph, or you have selected something else,"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 55.5,
+            "end": 59.4,
+            "text": "if you write a first letter in it, like if I have written ABC,"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 59.4,
+            "end": 63.8,
+            "text": "then if I want to change the A property or the CSS styling in it,"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 63.8,
+            "end": 66.0,
+            "text": "then I will use the first letter."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 66.0,
+            "end": 67.7,
+            "text": "Let's see an example of this."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 67.7,
+            "end": 69.5,
+            "text": "For example, the heading I have for the paragraph,"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 69.5,
+            "end": 74.7,
+            "text": "I want that the first letter, that is, the color of the first letter changes to green."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 74.7,
+            "end": 76.7,
+            "text": "So what we will do to implement it?"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 76.7,
+            "end": 84.8,
+            "text": "I will go into the CSS and write a double colon in the first letter of the first letter,"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 84.89999999999999,
+            "end": 91.8,
+            "text": "in the first letter, I want that the color of the foreground changes to black or green."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 92.8,
+            "end": 94.8,
+            "text": "Save and Refresh."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 94.8,
+            "end": 95.8,
+            "text": "So what happened in this?"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 95.8,
+            "end": 100.3,
+            "text": "The color of the first letter has changed to green."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 100.3,
+            "end": 105.3,
+            "text": "If I want to change it to black, then it will be black."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 105.3,
+            "end": 113.3,
+            "text": "If we want to change it to pink, then we save it, then it will be converted to pink."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 113.3,
+            "end": 116.8,
+            "text": "So in this way, if I want to bring any changes in the first letter,"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 116.8,
+            "end": 120.3,
+            "text": "then we will use this first letter pseudo element for that."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 120.3,
+            "end": 123.8,
+            "text": "Similarly, we have another pseudo element, the first line."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 123.8,
+            "end": 124.8,
+            "text": "What we will do for that?"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 124.8,
+            "end": 128.3,
+            "text": "The paragraph we created in the last class, this is a paragraph,"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 128.3,
+            "end": 131.8,
+            "text": "this is the paragraph that I see in the last page of my page."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 131.8,
+            "end": 133.8,
+            "text": "What I am going to do in this?"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 133.8,
+            "end": 137.3,
+            "text": "I will insert a big line in it."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 137.3,
+            "end": 141.8,
+            "text": "So in this paragraph, I will see a big paragraph displayed."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 141.8,
+            "end": 144.8,
+            "text": "Now this paragraph is completely green."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 144.8,
+            "end": 148.8,
+            "text": "But I want the first line of the paragraph to be changed."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 149.8,
+            "end": 152.8,
+            "text": "P, first line."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 152.8,
+            "end": 157.8,
+            "text": "The color of the first line changes to purple."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 157.8,
+            "end": 159.8,
+            "text": "Save and Refresh."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 159.8,
+            "end": 163.8,
+            "text": "So in this, the color of the first line is changing to purple."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 163.8,
+            "end": 165.8,
+            "text": "The color of the second line is still green,"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 165.8,
+            "end": 168.8,
+            "text": "but the color of the first line has changed to purple."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 168.8,
+            "end": 172.8,
+            "text": "We can change the color to red too."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 172.8,
+            "end": 174.8,
+            "text": "Save and Refresh."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 174.8,
+            "end": 176.8,
+            "text": "Now the color of the red is equal."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 176.8,
+            "end": 179.8,
+            "text": "We can change it to blue."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 179.8,
+            "end": 182.8,
+            "text": "So this color will be blue."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 182.8,
+            "end": 185.8,
+            "text": "So in this way, if there is a big paragraph or something else,"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 185.8,
+            "end": 187.8,
+            "text": "in which we want to change the color of the first line,"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 187.8,
+            "end": 191.8,
+            "text": "then we will use this first line pseudo element for that."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 191.8,
+            "end": 194.8,
+            "text": "And another third very famous which we will use many times,"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 194.8,
+            "end": 196.8,
+            "text": "is the pseudo element."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 196.8,
+            "end": 198.8,
+            "text": "We have the name of Selection."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 198.8,
+            "end": 200.8,
+            "text": "What is the work of Selection?"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 200.8,
+            "end": 205.8,
+            "text": "If I have any web page, I select any portion on it."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 205.8,
+            "end": 208.8,
+            "text": "So after selecting that portion, if I want to change any CSS,"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 208.8,
+            "end": 211.8,
+            "text": "then we will use the Selection pseudo element for that."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 211.8,
+            "end": 215.8,
+            "text": "The example of this is that if I have a lot of text written,"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 215.8,
+            "end": 221.8,
+            "text": "now by default, this background of blue is showing in the selected area."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 221.8,
+            "end": 224.8,
+            "text": "But I want to show the background of yellow."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 224.8,
+            "end": 226.8,
+            "text": "So what can we do for that?"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 226.8,
+            "end": 229.8,
+            "text": "For that, I can write P double colon."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 229.8,
+            "end": 231.8,
+            "text": "Here I will write Selection."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 231.8,
+            "end": 236.8,
+            "text": "In Selection, I want my background color to be yellowish."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 236.8,
+            "end": 241.8,
+            "text": "I want to set a very light yellow."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 241.8,
+            "end": 246.8,
+            "text": "Something like lemon or lime green."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 246.8,
+            "end": 248.8,
+            "text": "Let's take it once."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 248.8,
+            "end": 252.8,
+            "text": "I want to go towards this yellow from the color picker."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 252.8,
+            "end": 254.8,
+            "text": "I want to go for a safe and refresh."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 254.8,
+            "end": 257.8,
+            "text": "Now if I select a part in my paragraph,"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 257.8,
+            "end": 260.8,
+            "text": "then the color of my background, the selected portion,"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 260.8,
+            "end": 263.8,
+            "text": "will come with the yellowish background."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 263.8,
+            "end": 265.8,
+            "text": "Because I have created a paragraph here in the post,"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 265.8,
+            "end": 267.8,
+            "text": "so I will select some things here."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 267.8,
+            "end": 269.8,
+            "text": "So I will get to see the same thing here."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 269.8,
+            "end": 272.8,
+            "text": "In the selected area, I will get a yellow color in the background."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 272.8,
+            "end": 275.8,
+            "text": "Here also yellow, here also yellow."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 275.8,
+            "end": 277.8,
+            "text": "So in this way, we use the Selection pseudo element"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 277.8,
+            "end": 280.8,
+            "text": "to change the CSS of the selected portion."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 280.8,
+            "end": 282.8,
+            "text": "And as we had a lot of pseudo classes,"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 282.8,
+            "end": 286.8,
+            "text": "we also have a lot of pseudo elements that you can explore."
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 286.8,
+            "end": 289.8,
+            "text": "The other three that are most commonly used,"
+        },
+        {
+            "number": "14. Pseudo Element",
+            "title": "no_title",
+            "start": 289.8,
+            "end": 291.8,
+            "text": "we have discussed them."
+        }
+    ]
+}

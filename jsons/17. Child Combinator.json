@@ -1,0 +1,679 @@
+{
+    "number": "10. Child Combinator",
+    "title": "no_title",
+    "full_text": "Next we will talk about child combinator If we want to establish a child relation between two selectors We will use child combinator Child relation is if I write any div If I am creating a paragraph in the div And after that I am ending the div again So the relation between this div and this paragraph This is my child relation So if I want to select all the paragraphs Which come in the div And come in the sense of direct descendants Direct descendants means If there is a paragraph in the div And let's assume that there is an unordered list in the paragraph I am creating an ally in the unordered list So for the div, the child combinator I can use I can do it only for the paragraph Not for UL and for the ally So the one who is coming directly in one level We are talking about that here So I can write in the div So we write a greater than sign I have to apply the style on all the paragraphs I have given an example of this here All the buttons inside the span I have to apply my styling on them So I can write property value pairs So we call this child combinator Not selector, but combinator will come to me So I combined two selectors And the combinator between the two is my child combinator Because the child parent relation is coming here So I am talking about the buttons Which come immediately in the span And directly come in the span The whole buttons are talking here For this, let's see an example in our document Now I want that all the divs inside the children element That is, all the inputs in the div I want to give a background color to all these inputs Let's suppose background color We give them a little yellowish or reddish shade So what is the relation between div and input? This is child parent relation To establish this, I can write div That all the input children I want to give them a background color A little Let's say dark grey is the color I want to give So I refreshed it So these two got background color Dark grey equal I want to change this color and do something else Here a light color Dark salmon Let's see So I got this dark salmon color Now I can type anything in it So what is this relation? This is my direct child descendant relation Now there is one more thing Let's talk about the direct descendant in this Means if I have written this nav u l l i a What could I have done in these four levels? Simply I could have written nav and a Let's do this safe And now this is my old styling Means whatever I have written in navigation If I refresh it Then there will be no change in the style Because my descendant selector does what? That all the anchor tags in navigation Give all these colors He doesn't see that it should be a direct descendant Means navigation where it is written Or in navigation Anker tag is coming But navigation's direct child is not Navigation's direct child is an unordered list Unordered list's direct children are allies And in allies, there is one level A So in the descendant selector You can skip multiple levels and select your elements But whenever we talk about your child selector We can go within one level We can't go on multiple levels So this is a child combinator's disadvantage That's why we use our descendant selector more in practical cases So the drawback of this is If I have written nav A Then styling will be applied But if I write nav child combinator And refresh it Then my style is gone And it won't be applied So here we will use the descendant selector",
+    "chunks": [
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 0.0,
+            "end": 2.7600000000000002,
+            "text": "Next we will talk about child combinator"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 2.7600000000000002,
+            "end": 7.0,
+            "text": "If we want to establish a child relation between two selectors"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 7.0,
+            "end": 9.24,
+            "text": "We will use child combinator"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 9.24,
+            "end": 12.36,
+            "text": "Child relation is if I write any div"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 12.36,
+            "end": 14.64,
+            "text": "If I am creating a paragraph in the div"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 14.64,
+            "end": 17.0,
+            "text": "And after that I am ending the div again"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 17.0,
+            "end": 19.72,
+            "text": "So the relation between this div and this paragraph"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 19.72,
+            "end": 21.0,
+            "text": "This is my child relation"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 21.0,
+            "end": 23.88,
+            "text": "So if I want to select all the paragraphs"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 23.88,
+            "end": 25.240000000000002,
+            "text": "Which come in the div"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 25.240000000000002,
+            "end": 28.64,
+            "text": "And come in the sense of direct descendants"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 29.080000000000002,
+            "end": 30.64,
+            "text": "Direct descendants means"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 30.64,
+            "end": 33.120000000000005,
+            "text": "If there is a paragraph in the div"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 34.120000000000005,
+            "end": 37.64,
+            "text": "And let's assume that there is an unordered list in the paragraph"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 37.64,
+            "end": 39.96,
+            "text": "I am creating an ally in the unordered list"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 39.96,
+            "end": 42.84,
+            "text": "So for the div, the child combinator I can use"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 42.84,
+            "end": 44.52,
+            "text": "I can do it only for the paragraph"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 44.52,
+            "end": 46.760000000000005,
+            "text": "Not for UL and for the ally"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 46.760000000000005,
+            "end": 48.92,
+            "text": "So the one who is coming directly in one level"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 48.92,
+            "end": 50.36,
+            "text": "We are talking about that here"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 50.36,
+            "end": 52.36,
+            "text": "So I can write in the div"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 52.36,
+            "end": 54.2,
+            "text": "So we write a greater than sign"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 54.2,
+            "end": 57.56,
+            "text": "I have to apply the style on all the paragraphs"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 57.84,
+            "end": 59.760000000000005,
+            "text": "I have given an example of this here"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 59.760000000000005,
+            "end": 62.64,
+            "text": "All the buttons inside the span"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 62.64,
+            "end": 64.76,
+            "text": "I have to apply my styling on them"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 64.76,
+            "end": 66.68,
+            "text": "So I can write property value pairs"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 66.68,
+            "end": 69.72,
+            "text": "So we call this child combinator"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 69.72,
+            "end": 73.2,
+            "text": "Not selector, but combinator will come to me"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 73.2,
+            "end": 75.48,
+            "text": "So I combined two selectors"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 75.48,
+            "end": 78.04,
+            "text": "And the combinator between the two is my child combinator"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 78.04,
+            "end": 80.44,
+            "text": "Because the child parent relation is coming here"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 80.44,
+            "end": 82.36,
+            "text": "So I am talking about the buttons"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 82.36,
+            "end": 84.92,
+            "text": "Which come immediately in the span"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 84.92,
+            "end": 86.44,
+            "text": "And directly come in the span"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 86.44,
+            "end": 88.48,
+            "text": "The whole buttons are talking here"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 88.48,
+            "end": 90.92,
+            "text": "For this, let's see an example in our document"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 90.92,
+            "end": 95.52,
+            "text": "Now I want that all the divs inside the children element"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 95.52,
+            "end": 97.48,
+            "text": "That is, all the inputs in the div"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 97.48,
+            "end": 101.28,
+            "text": "I want to give a background color to all these inputs"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 101.28,
+            "end": 102.64,
+            "text": "Let's suppose background color"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 102.64,
+            "end": 106.76,
+            "text": "We give them a little yellowish or reddish shade"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 106.76,
+            "end": 109.0,
+            "text": "So what is the relation between div and input?"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 109.0,
+            "end": 110.92,
+            "text": "This is child parent relation"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 110.92,
+            "end": 113.52000000000001,
+            "text": "To establish this, I can write div"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 113.52,
+            "end": 116.67999999999999,
+            "text": "That all the input children"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 116.67999999999999,
+            "end": 120.44,
+            "text": "I want to give them a background color"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 120.44,
+            "end": 121.39999999999999,
+            "text": "A little"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 123.39999999999999,
+            "end": 126.92,
+            "text": "Let's say dark grey is the color I want to give"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 126.92,
+            "end": 127.92,
+            "text": "So I refreshed it"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 127.92,
+            "end": 130.07999999999998,
+            "text": "So these two got background color"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 130.07999999999998,
+            "end": 131.35999999999999,
+            "text": "Dark grey equal"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 131.35999999999999,
+            "end": 134.07999999999998,
+            "text": "I want to change this color and do something else"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 136.72,
+            "end": 139.44,
+            "text": "Here a light color"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 141.04,
+            "end": 142.44,
+            "text": "Dark salmon"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 143.84,
+            "end": 144.84,
+            "text": "Let's see"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 146.04000000000002,
+            "end": 148.12,
+            "text": "So I got this dark salmon color"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 148.12,
+            "end": 150.84,
+            "text": "Now I can type anything in it"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 150.84,
+            "end": 152.20000000000002,
+            "text": "So what is this relation?"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 152.20000000000002,
+            "end": 155.8,
+            "text": "This is my direct child descendant relation"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 155.8,
+            "end": 156.76000000000002,
+            "text": "Now there is one more thing"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 156.76000000000002,
+            "end": 159.4,
+            "text": "Let's talk about the direct descendant in this"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 159.4,
+            "end": 163.64000000000001,
+            "text": "Means if I have written this nav u l l i a"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 163.64000000000001,
+            "end": 166.28,
+            "text": "What could I have done in these four levels?"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 166.28,
+            "end": 168.60000000000002,
+            "text": "Simply I could have written nav and a"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 168.60000000000002,
+            "end": 169.88,
+            "text": "Let's do this safe"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 169.88,
+            "end": 171.8,
+            "text": "And now this is my old styling"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 171.8,
+            "end": 174.76000000000002,
+            "text": "Means whatever I have written in navigation"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 174.76000000000002,
+            "end": 176.04000000000002,
+            "text": "If I refresh it"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 176.04000000000002,
+            "end": 178.28,
+            "text": "Then there will be no change in the style"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 178.28,
+            "end": 181.24,
+            "text": "Because my descendant selector does what?"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 181.24,
+            "end": 184.24,
+            "text": "That all the anchor tags in navigation"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 184.24,
+            "end": 185.84,
+            "text": "Give all these colors"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 185.84,
+            "end": 188.96,
+            "text": "He doesn't see that it should be a direct descendant"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 188.96,
+            "end": 191.04000000000002,
+            "text": "Means navigation where it is written"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 191.04000000000002,
+            "end": 192.64000000000001,
+            "text": "Or in navigation"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 192.64000000000001,
+            "end": 194.24,
+            "text": "Anker tag is coming"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 194.24,
+            "end": 196.24,
+            "text": "But navigation's direct child is not"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 196.24,
+            "end": 199.28,
+            "text": "Navigation's direct child is an unordered list"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 199.28,
+            "end": 202.04,
+            "text": "Unordered list's direct children are allies"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 202.04,
+            "end": 204.96,
+            "text": "And in allies, there is one level A"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 204.96,
+            "end": 207.04,
+            "text": "So in the descendant selector"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 207.04,
+            "end": 210.76,
+            "text": "You can skip multiple levels and select your elements"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 210.76,
+            "end": 213.68,
+            "text": "But whenever we talk about your child selector"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 213.68,
+            "end": 215.84,
+            "text": "We can go within one level"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 215.84,
+            "end": 217.8,
+            "text": "We can't go on multiple levels"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 217.8,
+            "end": 220.0,
+            "text": "So this is a child combinator's disadvantage"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 220.0,
+            "end": 224.88,
+            "text": "That's why we use our descendant selector more in practical cases"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 224.88,
+            "end": 227.48,
+            "text": "So the drawback of this is"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 227.48,
+            "end": 228.95999999999998,
+            "text": "If I have written nav A"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 228.95999999999998,
+            "end": 230.6,
+            "text": "Then styling will be applied"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 230.6,
+            "end": 233.44,
+            "text": "But if I write nav child combinator"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 233.44,
+            "end": 234.35999999999999,
+            "text": "And refresh it"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 234.35999999999999,
+            "end": 235.95999999999998,
+            "text": "Then my style is gone"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 235.95999999999998,
+            "end": 237.32,
+            "text": "And it won't be applied"
+        },
+        {
+            "number": "10. Child Combinator",
+            "title": "no_title",
+            "start": 237.32,
+            "end": 239.83999999999997,
+            "text": "So here we will use the descendant selector"
+        }
+    ]
+}

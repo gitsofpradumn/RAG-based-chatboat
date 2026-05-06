@@ -1,0 +1,9 @@
+Welcome to Sigma Web Development course! I see you have a question about the terminal.
+
+So, you want to know "what is a terminal"? Well, in our course, we cover this topic in detail. In Video 1: "What is the Terminal", specifically at timestamp 57 seconds, we start talking about what exactly is the terminal. We explain that it's a text-based input and output environment.
+
+Later on, at around 87-89 seconds, we also discuss the terminal as a type of command line, and how it relates to different terms like CLI (Command Line Interface).
+
+If you want to learn more about terminals in our course, I'd recommend watching Video 1: "What is the Terminal". Just jump to timestamp 57 seconds and start from there. You'll get a solid understanding of what a terminal is and how it works.
+
+Remember, the rest of the content on this topic will be covered in subsequent videos, so don't worry if you feel like you've already seen some information before moving forward.

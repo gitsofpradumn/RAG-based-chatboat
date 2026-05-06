@@ -1,0 +1,693 @@
+{
+    "number": "07. Making Directories",
+    "title": "no_title",
+    "full_text": "Next we will talk about making directories We have seen how we can navigate and clear the directories But as I showed you in the beginning, if we want to make folders or files in a folder then it is possible to do such things from the terminal For that we use our command MKDIR MKDIR is for Make Directory This command creates folders for us not just files, but folders Now to create folders, we will create another folder Let's minimize and talk about Delta To create folders in Make Directory, we have to write our command MKDIR and then we can write the name of our folder But where will this folder be created? This folder will be created in our root directory But we want to create a folder for Delta So first we go to Delta We will go to CD Desktop slash Delta So we are in this folder Now we will create a folder named new directory So we will enter this folder Now we will print the elements So we have three folders in which we can create a new folder MakeDIR New Directory 2 So we have a new directory 2 folder We will get a new directory 2 We will get a new directory 2 So we will get a new folder Now let's suppose we want to create another folder in New Directory So we can do CD New Directory And there is nothing in it So let's make another folder in MKDIR Let's name this folder Hello So what happened? We have created a folder named Hello So we can create a new folder in any folder Or create a new working directory Now there is one more thing Let's suppose we clear this folder The new directory already exists in Hello And if we try to create another folder in Hello Then it won't be possible As soon as we enter, we will get a file So we can create a new folder in Terminal The folder name doesn't exist there We can also create any folder using Absolute Path For example, if we go back two steps We have come to our desktop And we want to create a folder in New Directory 2 So how can we create it? We can simply make a new folder in MKDIR And where we want to create it? We want to create a folder in Delta In NewDIR2 We want to create a new folder in which we will name Hello2 As soon as we enter, we have created a new folder In NewDIR2 Which is my Hello2 folder So from here, I have used which path From here, we can use Relative Path And create a new folder And if we want, we can use Absolute Path And create a new folder For example, we can create another folder in Hello2 Let's minimize it a little Let's use a Relative Path Let's suppose we create a new folder in Hello2 ABC And here We will write Users Slash Shraddha Khapra Slash desktop Slash So what happened? This is our new Folder Whose name is ABC Our folder is ABC And from which path we are trying to create that folder? Absolute Path As soon as we enter No such file or directory Means, we have written something wrong In User In Shraddha Khapra In Desktop In Delta In NewDIR2 We have Hello2 We have to use it So not user The directory for users Enter and now In Hello2, our folder named ABC So in this way, we can navigate And create our sub-directories Or we can use our Relative and Absolute Paths",
+    "chunks": [
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 0.0,
+            "end": 3.0,
+            "text": "Next we will talk about making directories"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 3.0,
+            "end": 9.0,
+            "text": "We have seen how we can navigate and clear the directories"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 9.0,
+            "end": 15.0,
+            "text": "But as I showed you in the beginning, if we want to make folders or files in a folder"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 15.0,
+            "end": 18.0,
+            "text": "then it is possible to do such things from the terminal"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 18.0,
+            "end": 22.0,
+            "text": "For that we use our command MKDIR"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 22.0,
+            "end": 25.0,
+            "text": "MKDIR is for Make Directory"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 25.0,
+            "end": 30.0,
+            "text": "This command creates folders for us"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 30.0,
+            "end": 35.0,
+            "text": "not just files, but folders"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 35.0,
+            "end": 44.0,
+            "text": "Now to create folders, we will create another folder"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 44.0,
+            "end": 50.0,
+            "text": "Let's minimize and talk about Delta"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 50.0,
+            "end": 56.0,
+            "text": "To create folders in Make Directory, we have to write"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 56.0,
+            "end": 60.0,
+            "text": "our command MKDIR"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 60.0,
+            "end": 62.0,
+            "text": "and then we can write the name of our folder"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 62.0,
+            "end": 64.0,
+            "text": "But where will this folder be created?"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 64.0,
+            "end": 67.0,
+            "text": "This folder will be created in our root directory"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 67.0,
+            "end": 70.0,
+            "text": "But we want to create a folder for Delta"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 70.0,
+            "end": 72.0,
+            "text": "So first we go to Delta"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 72.0,
+            "end": 75.0,
+            "text": "We will go to CD Desktop slash Delta"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 75.0,
+            "end": 78.0,
+            "text": "So we are in this folder"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 78.0,
+            "end": 85.0,
+            "text": "Now we will create a folder named new directory"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 85.0,
+            "end": 89.0,
+            "text": "So we will enter this folder"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 89.0,
+            "end": 91.0,
+            "text": "Now we will print the elements"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 91.0,
+            "end": 97.0,
+            "text": "So we have three folders in which we can create a new folder"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 97.0,
+            "end": 99.0,
+            "text": "MakeDIR New Directory 2"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 99.0,
+            "end": 101.0,
+            "text": "So we have a new directory 2 folder"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 101.0,
+            "end": 103.0,
+            "text": "We will get a new directory 2"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 103.0,
+            "end": 105.0,
+            "text": "We will get a new directory 2"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 105.0,
+            "end": 107.0,
+            "text": "So we will get a new folder"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 107.0,
+            "end": 110.0,
+            "text": "Now let's suppose we want to create another folder in New Directory"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 110.0,
+            "end": 113.0,
+            "text": "So we can do CD New Directory"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 113.0,
+            "end": 115.0,
+            "text": "And there is nothing in it"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 115.0,
+            "end": 121.0,
+            "text": "So let's make another folder in MKDIR"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 121.0,
+            "end": 124.0,
+            "text": "Let's name this folder Hello"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 124.0,
+            "end": 125.0,
+            "text": "So what happened?"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 125.0,
+            "end": 127.0,
+            "text": "We have created a folder named Hello"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 127.0,
+            "end": 132.0,
+            "text": "So we can create a new folder in any folder"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 132.0,
+            "end": 134.0,
+            "text": "Or create a new working directory"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 134.0,
+            "end": 136.0,
+            "text": "Now there is one more thing"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 136.0,
+            "end": 138.0,
+            "text": "Let's suppose we clear this folder"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 138.0,
+            "end": 142.0,
+            "text": "The new directory already exists in Hello"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 142.0,
+            "end": 146.0,
+            "text": "And if we try to create another folder in Hello"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 146.0,
+            "end": 148.0,
+            "text": "Then it won't be possible"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 148.0,
+            "end": 151.0,
+            "text": "As soon as we enter, we will get a file"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 151.0,
+            "end": 154.0,
+            "text": "So we can create a new folder in Terminal"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 154.0,
+            "end": 157.0,
+            "text": "The folder name doesn't exist there"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 157.0,
+            "end": 161.0,
+            "text": "We can also create any folder using Absolute Path"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 161.0,
+            "end": 165.0,
+            "text": "For example, if we go back two steps"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 165.0,
+            "end": 167.0,
+            "text": "We have come to our desktop"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 167.0,
+            "end": 170.0,
+            "text": "And we want to create a folder in New Directory 2"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 170.0,
+            "end": 172.0,
+            "text": "So how can we create it?"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 172.0,
+            "end": 175.0,
+            "text": "We can simply make a new folder in MKDIR"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 175.0,
+            "end": 177.0,
+            "text": "And where we want to create it?"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 177.0,
+            "end": 180.0,
+            "text": "We want to create a folder in Delta"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 180.0,
+            "end": 183.0,
+            "text": "In NewDIR2"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 183.0,
+            "end": 186.0,
+            "text": "We want to create a new folder in which we will name Hello2"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 186.0,
+            "end": 189.0,
+            "text": "As soon as we enter, we have created a new folder"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 189.0,
+            "end": 191.0,
+            "text": "In NewDIR2"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 191.0,
+            "end": 193.0,
+            "text": "Which is my Hello2 folder"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 193.0,
+            "end": 195.0,
+            "text": "So from here, I have used which path"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 195.0,
+            "end": 197.0,
+            "text": "From here, we can use Relative Path"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 197.0,
+            "end": 199.0,
+            "text": "And create a new folder"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 199.0,
+            "end": 201.0,
+            "text": "And if we want, we can use Absolute Path"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 201.0,
+            "end": 203.0,
+            "text": "And create a new folder"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 203.0,
+            "end": 206.0,
+            "text": "For example, we can create another folder in Hello2"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 206.0,
+            "end": 209.0,
+            "text": "Let's minimize it a little"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 209.0,
+            "end": 211.0,
+            "text": "Let's use a Relative Path"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 211.0,
+            "end": 213.0,
+            "text": "Let's suppose we create a new folder in Hello2"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 213.0,
+            "end": 214.0,
+            "text": "ABC"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 214.0,
+            "end": 216.0,
+            "text": "And here"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 216.0,
+            "end": 218.0,
+            "text": "We will write Users"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 218.0,
+            "end": 220.0,
+            "text": "Slash"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 220.0,
+            "end": 222.0,
+            "text": "Shraddha Khapra"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 222.0,
+            "end": 224.0,
+            "text": "Slash desktop"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 224.0,
+            "end": 226.0,
+            "text": "Slash"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 226.0,
+            "end": 228.0,
+            "text": "So what happened? This is our new"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 228.0,
+            "end": 230.0,
+            "text": "Folder"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 230.0,
+            "end": 232.0,
+            "text": "Whose name is ABC"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 232.0,
+            "end": 234.0,
+            "text": "Our folder is ABC"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 234.0,
+            "end": 236.0,
+            "text": "And from which path we are trying to create that folder?"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 236.0,
+            "end": 238.0,
+            "text": "Absolute Path"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 238.0,
+            "end": 240.0,
+            "text": "As soon as we enter"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 240.0,
+            "end": 242.0,
+            "text": "No such file or directory"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 242.0,
+            "end": 244.0,
+            "text": "Means, we have written something wrong"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 244.0,
+            "end": 246.0,
+            "text": "In User"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 246.0,
+            "end": 248.0,
+            "text": "In Shraddha Khapra"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 248.0,
+            "end": 250.0,
+            "text": "In Desktop"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 250.0,
+            "end": 252.0,
+            "text": "In Delta"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 252.0,
+            "end": 254.0,
+            "text": "In NewDIR2"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 254.0,
+            "end": 256.0,
+            "text": "We have"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 256.0,
+            "end": 258.0,
+            "text": "Hello2"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 258.0,
+            "end": 260.0,
+            "text": "We have to use it"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 260.0,
+            "end": 262.0,
+            "text": "So not user"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 262.0,
+            "end": 264.0,
+            "text": "The directory for users"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 264.0,
+            "end": 266.0,
+            "text": "Enter and now"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 266.0,
+            "end": 268.0,
+            "text": "In Hello2, our folder named ABC"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 268.0,
+            "end": 270.0,
+            "text": "So in this way, we can navigate"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 270.0,
+            "end": 272.0,
+            "text": "And create our sub-directories"
+        },
+        {
+            "number": "07. Making Directories",
+            "title": "no_title",
+            "start": 272.0,
+            "end": 274.0,
+            "text": "Or we can use our Relative and Absolute Paths"
+        }
+    ]
+}

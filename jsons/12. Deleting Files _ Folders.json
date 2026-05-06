@@ -1,0 +1,896 @@
+{
+    "number": "10. Deleting Files ",
+    "title": " Folders",
+    "full_text": "Next comes another important command which is used to delete our files and folders. I am giving a disclaimer earlier that these are our commands which we also delete. Especially our files and folders, this command is very sensitive. It means that we delete anything from our computer, we delete some files from some mistake, we delete some folders from some mistake. We get them in our recycle bin and we delete something from a mistake, we can bring them back and restore them. But whatever changes, because our terminal has a lot of power in the system. So whatever commands we use to delete things on the terminal, we delete things that we can never bring back. So we are giving a lot of power to the terminal, so we have to use it carefully. If we want to put a file or folder's delete command, before putting it, we have to think about whether this thing has fallen out of our computer's memory. So we either have it's backup somewhere or we don't need it. That's why we have to use these sensitive commands carefully. First of all, let's talk about the command which is useful to remove our files. If we want to delete any file, we write rm, rm means remove. So for remove files, we write rm and then our file name. So wherever we have written it and that file exists there, then that file will automatically be deleted from our system. So let's do this clearly. Now if we look at the hello, ls, then hello has all these files available. We will delete all the files by doing this. We can remove our abc. And as soon as we enter, what happened? Our folder has also deleted abc. And we can do ls again. So our abc has also deleted from here. So here the file has been deleted. But we have to use this command carefully because we can't retrieve this abc file in any way. Similarly, we can remove our abc.js, our style.css, space.index.html. Enter it and all the files are deleted. Now if we have a development project in the wrong files, then that too is deleted. So I have said remove again and again. We have to use it carefully. And remove xyz.txt. Enter it. So now our hello folder has completely deleted. Now if we want, we can delete the hello folder as well. We will go to level 1. Clear. In the new directory, there is only one folder. Our hello folder. Now to delete the hello folder, we can't use our rm command. As soon as we write rm hello, the same will come. Hello is a directory. The rm command is only to delete files. If we want to remove a directory, then we write remove directory command. rmdir. But this command removes empty folders. If there is any material available in any folder, then it will not remove it. Like here, hello is an empty folder. So we can delete hello. We can write rmdir. Remove directory. Hello. Enter it. Now if we do ls, then nothing will come. So our new directory is empty. Now if we want, we can make a directory. Makedir. We can make hello again. So hello came here. Now we will try to remove the new directory. So one level goes back. Let's do it clear. And here we have ls. So the file of delta, the folder of delta, all these are the directories. And we want to remove the new directory. As soon as we write remove directory, new directory. Enter it. Here it shows directory is not empty. That is our new dir. Because there is already a folder in it. So it is not possible to delete it. So whenever we want to remove it in the directory, which already exists inside it. So we use our flags for that. So if we want to delete any folder, then we write rm-rf. Here r and f are individual flags. For example, if we talk about r, then r means recursive delete. So what does r mean? It means recursively delete. And what does f mean? F basically, it means forced delete. One thing is before deleting, we should be asked what we want to delete things. One is to delete with force. So to understand f, we can think that force will delete everything. And what will r do? It will delete recursive. It means to delete recursive. If I have a folder, there are two more folders in it. So in nested way, it will traverse every folder and delete all the things inside it. So rf combines two flags. To remove any folder available. We call rf recursive force. So the way to delete it is called recursive force. But there is a way to remember it. Like I had mentioned before. rf means remove with force. It is called recursive force. But we can think of it as remove with force. That there is a folder inside it and we are not allowed to delete it. No problem. We will pass the same command and this time we will remove all the materials with force. So we can do that. Again this is a very dangerous command. It will delete everything inside your folder. So we have to use it very carefully. Now if I have to delete my new dir folder, we can write rm-rf and now we can write newdir. So we have removed our new directory. We can do the same thing for our new directory 2. So our new directory 2 will be removed. Now in ls, we have all the files available in the delta folder. So our basic and important things related to terminals are covered. I hope you revise all the commands and use them. Because it is important to hold on to these basic commands. There are many other commands. We will use all the commands. If we have a new command or new flag, we will use it in time. But the core basics which we should understand. Whether we are developing any operating system or any other way. So we have covered all those commands. Please revise these commands once. And keep an eye on them.",
+    "chunks": [
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 0.0,
+            "end": 5.5,
+            "text": "Next comes another important command which is used to delete our files and folders."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 5.5,
+            "end": 11.200000000000001,
+            "text": "I am giving a disclaimer earlier that these are our commands which we also delete."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 11.200000000000001,
+            "end": 15.5,
+            "text": "Especially our files and folders, this command is very sensitive."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 15.5,
+            "end": 21.5,
+            "text": "It means that we delete anything from our computer, we delete some files from some mistake,"
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 21.5,
+            "end": 23.2,
+            "text": "we delete some folders from some mistake."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 23.2,
+            "end": 27.2,
+            "text": "We get them in our recycle bin and we delete something from a mistake,"
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 27.2,
+            "end": 29.9,
+            "text": "we can bring them back and restore them."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 29.9,
+            "end": 35.4,
+            "text": "But whatever changes, because our terminal has a lot of power in the system."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 35.4,
+            "end": 39.4,
+            "text": "So whatever commands we use to delete things on the terminal,"
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 39.4,
+            "end": 42.7,
+            "text": "we delete things that we can never bring back."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 42.7,
+            "end": 48.2,
+            "text": "So we are giving a lot of power to the terminal, so we have to use it carefully."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 48.2,
+            "end": 51.4,
+            "text": "If we want to put a file or folder's delete command,"
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 51.4,
+            "end": 55.9,
+            "text": "before putting it, we have to think about whether this thing has fallen out of our computer's memory."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 55.9,
+            "end": 60.699999999999996,
+            "text": "So we either have it's backup somewhere or we don't need it."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 60.699999999999996,
+            "end": 63.9,
+            "text": "That's why we have to use these sensitive commands carefully."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 63.9,
+            "end": 68.2,
+            "text": "First of all, let's talk about the command which is useful to remove our files."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 68.2,
+            "end": 73.3,
+            "text": "If we want to delete any file, we write rm, rm means remove."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 73.3,
+            "end": 77.3,
+            "text": "So for remove files, we write rm and then our file name."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 77.3,
+            "end": 80.3,
+            "text": "So wherever we have written it and that file exists there,"
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 80.3,
+            "end": 83.4,
+            "text": "then that file will automatically be deleted from our system."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 83.4,
+            "end": 84.9,
+            "text": "So let's do this clearly."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 84.9,
+            "end": 86.9,
+            "text": "Now if we look at the hello,"
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 87.9,
+            "end": 90.9,
+            "text": "ls, then hello has all these files available."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 90.9,
+            "end": 93.4,
+            "text": "We will delete all the files by doing this."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 93.4,
+            "end": 95.9,
+            "text": "We can remove our abc."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 95.9,
+            "end": 98.2,
+            "text": "And as soon as we enter, what happened?"
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 98.2,
+            "end": 100.2,
+            "text": "Our folder has also deleted abc."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 100.2,
+            "end": 101.5,
+            "text": "And we can do ls again."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 101.5,
+            "end": 103.60000000000001,
+            "text": "So our abc has also deleted from here."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 103.60000000000001,
+            "end": 105.4,
+            "text": "So here the file has been deleted."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 105.4,
+            "end": 111.4,
+            "text": "But we have to use this command carefully because we can't retrieve this abc file in any way."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 111.4,
+            "end": 115.4,
+            "text": "Similarly, we can remove our abc.js,"
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 115.4,
+            "end": 118.4,
+            "text": "our style.css,"
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 118.4,
+            "end": 121.4,
+            "text": "space.index.html."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 121.4,
+            "end": 124.4,
+            "text": "Enter it and all the files are deleted."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 124.4,
+            "end": 128.4,
+            "text": "Now if we have a development project in the wrong files, then that too is deleted."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 128.4,
+            "end": 131.4,
+            "text": "So I have said remove again and again."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 131.4,
+            "end": 132.9,
+            "text": "We have to use it carefully."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 132.9,
+            "end": 136.4,
+            "text": "And remove xyz.txt."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 136.4,
+            "end": 137.4,
+            "text": "Enter it."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 137.4,
+            "end": 140.4,
+            "text": "So now our hello folder has completely deleted."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 140.4,
+            "end": 143.4,
+            "text": "Now if we want, we can delete the hello folder as well."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 143.4,
+            "end": 145.4,
+            "text": "We will go to level 1."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 145.4,
+            "end": 146.4,
+            "text": "Clear."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 146.4,
+            "end": 148.4,
+            "text": "In the new directory, there is only one folder."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 148.4,
+            "end": 149.4,
+            "text": "Our hello folder."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 149.4,
+            "end": 153.4,
+            "text": "Now to delete the hello folder, we can't use our rm command."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 153.4,
+            "end": 155.4,
+            "text": "As soon as we write rm hello, the same will come."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 155.4,
+            "end": 156.4,
+            "text": "Hello is a directory."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 156.4,
+            "end": 160.4,
+            "text": "The rm command is only to delete files."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 160.4,
+            "end": 164.4,
+            "text": "If we want to remove a directory, then we write remove directory command."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 164.4,
+            "end": 166.4,
+            "text": "rmdir."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 166.4,
+            "end": 169.4,
+            "text": "But this command removes empty folders."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 169.4,
+            "end": 173.4,
+            "text": "If there is any material available in any folder, then it will not remove it."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 173.4,
+            "end": 177.4,
+            "text": "Like here, hello is an empty folder."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 177.4,
+            "end": 178.4,
+            "text": "So we can delete hello."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 178.4,
+            "end": 180.4,
+            "text": "We can write rmdir."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 180.4,
+            "end": 181.4,
+            "text": "Remove directory."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 181.4,
+            "end": 182.4,
+            "text": "Hello."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 182.4,
+            "end": 183.4,
+            "text": "Enter it."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 183.4,
+            "end": 185.4,
+            "text": "Now if we do ls, then nothing will come."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 185.4,
+            "end": 187.4,
+            "text": "So our new directory is empty."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 187.4,
+            "end": 190.4,
+            "text": "Now if we want, we can make a directory."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 190.4,
+            "end": 191.4,
+            "text": "Makedir."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 191.4,
+            "end": 192.4,
+            "text": "We can make hello again."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 192.4,
+            "end": 193.4,
+            "text": "So hello came here."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 193.4,
+            "end": 197.4,
+            "text": "Now we will try to remove the new directory."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 197.4,
+            "end": 199.4,
+            "text": "So one level goes back."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 199.4,
+            "end": 201.4,
+            "text": "Let's do it clear."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 201.4,
+            "end": 203.4,
+            "text": "And here we have ls."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 203.4,
+            "end": 207.4,
+            "text": "So the file of delta, the folder of delta, all these are the directories."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 207.4,
+            "end": 210.4,
+            "text": "And we want to remove the new directory."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 210.4,
+            "end": 214.4,
+            "text": "As soon as we write remove directory, new directory."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 214.4,
+            "end": 215.4,
+            "text": "Enter it."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 215.4,
+            "end": 217.4,
+            "text": "Here it shows directory is not empty."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 217.4,
+            "end": 219.4,
+            "text": "That is our new dir."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 219.4,
+            "end": 221.4,
+            "text": "Because there is already a folder in it."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 221.4,
+            "end": 223.4,
+            "text": "So it is not possible to delete it."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 223.4,
+            "end": 228.4,
+            "text": "So whenever we want to remove it in the directory, which already exists inside it."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 228.4,
+            "end": 230.4,
+            "text": "So we use our flags for that."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 230.4,
+            "end": 235.4,
+            "text": "So if we want to delete any folder, then we write rm-rf."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 235.4,
+            "end": 238.4,
+            "text": "Here r and f are individual flags."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 238.4,
+            "end": 242.4,
+            "text": "For example, if we talk about r, then r means recursive delete."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 242.4,
+            "end": 244.4,
+            "text": "So what does r mean?"
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 244.4,
+            "end": 245.4,
+            "text": "It means recursively delete."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 245.4,
+            "end": 246.4,
+            "text": "And what does f mean?"
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 246.4,
+            "end": 249.4,
+            "text": "F basically, it means forced delete."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 249.4,
+            "end": 253.4,
+            "text": "One thing is before deleting, we should be asked what we want to delete things."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 253.4,
+            "end": 255.4,
+            "text": "One is to delete with force."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 255.4,
+            "end": 260.4,
+            "text": "So to understand f, we can think that force will delete everything."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 260.4,
+            "end": 261.4,
+            "text": "And what will r do?"
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 261.4,
+            "end": 262.4,
+            "text": "It will delete recursive."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 262.4,
+            "end": 264.4,
+            "text": "It means to delete recursive."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 264.4,
+            "end": 267.4,
+            "text": "If I have a folder, there are two more folders in it."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 267.4,
+            "end": 273.4,
+            "text": "So in nested way, it will traverse every folder and delete all the things inside it."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 273.4,
+            "end": 276.4,
+            "text": "So rf combines two flags."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 276.4,
+            "end": 278.4,
+            "text": "To remove any folder available."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 278.4,
+            "end": 282.4,
+            "text": "We call rf recursive force."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 282.4,
+            "end": 286.4,
+            "text": "So the way to delete it is called recursive force."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 286.4,
+            "end": 289.4,
+            "text": "But there is a way to remember it."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 289.4,
+            "end": 291.4,
+            "text": "Like I had mentioned before."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 291.4,
+            "end": 294.4,
+            "text": "rf means remove with force."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 294.4,
+            "end": 296.4,
+            "text": "It is called recursive force."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 296.4,
+            "end": 298.4,
+            "text": "But we can think of it as remove with force."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 298.4,
+            "end": 302.4,
+            "text": "That there is a folder inside it and we are not allowed to delete it."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 302.4,
+            "end": 303.4,
+            "text": "No problem."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 303.4,
+            "end": 307.4,
+            "text": "We will pass the same command and this time we will remove all the materials with force."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 307.4,
+            "end": 309.4,
+            "text": "So we can do that."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 309.4,
+            "end": 311.4,
+            "text": "Again this is a very dangerous command."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 311.4,
+            "end": 313.4,
+            "text": "It will delete everything inside your folder."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 313.4,
+            "end": 315.4,
+            "text": "So we have to use it very carefully."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 315.4,
+            "end": 324.4,
+            "text": "Now if I have to delete my new dir folder, we can write rm-rf and now we can write newdir."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 324.4,
+            "end": 327.4,
+            "text": "So we have removed our new directory."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 327.4,
+            "end": 329.4,
+            "text": "We can do the same thing for our new directory 2."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 329.4,
+            "end": 331.4,
+            "text": "So our new directory 2 will be removed."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 331.4,
+            "end": 336.4,
+            "text": "Now in ls, we have all the files available in the delta folder."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 336.4,
+            "end": 343.4,
+            "text": "So our basic and important things related to terminals are covered."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 343.4,
+            "end": 347.4,
+            "text": "I hope you revise all the commands and use them."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 347.4,
+            "end": 350.4,
+            "text": "Because it is important to hold on to these basic commands."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 350.4,
+            "end": 352.4,
+            "text": "There are many other commands."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 352.4,
+            "end": 354.4,
+            "text": "We will use all the commands."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 354.4,
+            "end": 359.4,
+            "text": "If we have a new command or new flag, we will use it in time."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 359.4,
+            "end": 364.4,
+            "text": "But the core basics which we should understand."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 364.4,
+            "end": 369.4,
+            "text": "Whether we are developing any operating system or any other way."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 369.4,
+            "end": 371.4,
+            "text": "So we have covered all those commands."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 371.4,
+            "end": 373.4,
+            "text": "Please revise these commands once."
+        },
+        {
+            "number": "10. Deleting Files ",
+            "title": " Folders",
+            "start": 373.4,
+            "end": 375.4,
+            "text": "And keep an eye on them."
+        }
+    ]
+}

@@ -1,0 +1,588 @@
+{
+    "number": "9. Sibling Combinator",
+    "title": "no_title",
+    "full_text": "Next, we will talk about the adjacent sibling combinator. We have seen the selector word till now, now we will see the combinator word. What are the combinators? When we want to use multiple selectors, the combination of the two is our combinator. Combinator is like plus sign, a combinator. The first combinator in CSS is my adjacent or sibling combinator. We have given an example of this. If I write P or H3, what is this individually? If I write only P, it will be my element selector. If I write only H3, it will be my element selector. But if I want to combine these two selectors and I want a sibling combinator, I will put plus sign here. Plus sign means that I am trying to select all the heading 3 or H3 which is written immediately after the paragraph. For example, here I have written a paragraph tag and after that I have written H3. After this, I have written another H3, after that I have written a div. And within the div, I have created an H3. Now if I want to use only this H3, I can take out this H3 after this paragraph. So, if I want to apply the style of all the H3's after all the paragraphs, I can write P plus H3. The hierarchy of this hierarchy, we have talked about it before. So, what will be the hierarchy of this hierarchy? P and H3 are at the same level. Because P is coming after H3, neither can P be the parent of H3, nor can P be the child of H3. It means that they are not at the same level, nor at the same level. When I talk about div and H3, div will come up and H3 will come down because div is on the outside and H3 is written inside. But because P and these two are written at the same level, that is why we will make their relation in the Html a sibling relation. That is, a sibling relation which is on the equal level. Now if we are at the equal level, we will use plus sign. So, whenever you see any element 1 plus element 2 or this type of relation, it means that we are trying to select all the elements 2 which are immediately and at the same level are followed by element 1. Let's see an example of this. What am I going to do? All the paragraph tags are my paragraph tag. After paragraph tag, immediately a H3 heading comes. This paragraph tag also immediately comes as an H3 heading. This paragraph tag also immediately comes as an H3 heading. So, all the paragraph tags whose H3 heading is coming immediately, I want to give an underline to that heading. So, I want to give an underline to the heading 3 of paragraph tag. I want to remind you for underline, we had read in CSS basics which property is text decoration. So, I will write text decoration for this and here I will write underline. Let's do this, save and now refresh. So, after paragraph tag immediately, all the headings 3 were my headings 3, this was, this was and this was. All of these have got an underline. So, my sibling combinator is used like this. Although it will not be used frequently, but you can see its usage somewhere, so we should know how to do this. One more thing we can try here, that all my classes, from the name of the upvote, I have given this upvote button. So, after this upvote button, which is my answer button, because its color is very grayish and looks weird, so what I am going to do, I am going to change its color and give it light blueish color. So, all the classes here, from the name of the upvote, from the name of the upvote, the ones who are immediately after them, I am going to select the button, so I will write dot class, upvote plus button. If you look carefully, the button on the same level of this class, the button on the same level of this class, is the answer button itself. I am going to give background color to this, some light blueish colors are going to be selected. Let's say, cornflower blue, save and refresh. So, all the answers, the background color has been changed. Now, if I want to change this, I can also change the color of my font. By changing the color of the font, we can give it some dark blue color, refresh.",
+    "chunks": [
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 0.0,
+            "end": 3.72,
+            "text": "Next, we will talk about the adjacent sibling combinator."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 3.72,
+            "end": 7.6000000000000005,
+            "text": "We have seen the selector word till now, now we will see the combinator word."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 7.6000000000000005,
+            "end": 9.24,
+            "text": "What are the combinators?"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 9.24,
+            "end": 19.48,
+            "text": "When we want to use multiple selectors, the combination of the two is our combinator."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 19.48,
+            "end": 22.92,
+            "text": "Combinator is like plus sign, a combinator."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 22.92,
+            "end": 28.28,
+            "text": "The first combinator in CSS is my adjacent or sibling combinator."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 28.28,
+            "end": 30.6,
+            "text": "We have given an example of this."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 30.6,
+            "end": 35.24,
+            "text": "If I write P or H3, what is this individually?"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 35.24,
+            "end": 39.52,
+            "text": "If I write only P, it will be my element selector."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 39.52,
+            "end": 43.0,
+            "text": "If I write only H3, it will be my element selector."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 43.0,
+            "end": 48.6,
+            "text": "But if I want to combine these two selectors and I want a sibling combinator,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 48.6,
+            "end": 50.72,
+            "text": "I will put plus sign here."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 50.72,
+            "end": 56.64,
+            "text": "Plus sign means that I am trying to select all the heading 3 or H3"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 56.64,
+            "end": 60.04,
+            "text": "which is written immediately after the paragraph."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 60.04,
+            "end": 68.76,
+            "text": "For example, here I have written a paragraph tag and after that I have written H3."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 68.76,
+            "end": 74.08,
+            "text": "After this, I have written another H3, after that I have written a div."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 74.08,
+            "end": 81.08,
+            "text": "And within the div, I have created an H3."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 81.08,
+            "end": 85.28,
+            "text": "Now if I want to use only this H3,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 85.28,
+            "end": 90.84,
+            "text": "I can take out this H3 after this paragraph."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 90.84,
+            "end": 96.56,
+            "text": "So, if I want to apply the style of all the H3's after all the paragraphs,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 96.56,
+            "end": 99.2,
+            "text": "I can write P plus H3."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 99.2,
+            "end": 104.28,
+            "text": "The hierarchy of this hierarchy, we have talked about it before."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 104.28,
+            "end": 107.04,
+            "text": "So, what will be the hierarchy of this hierarchy?"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 107.04,
+            "end": 110.44,
+            "text": "P and H3 are at the same level."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 110.44,
+            "end": 115.48,
+            "text": "Because P is coming after H3, neither can P be the parent of H3,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 115.48,
+            "end": 117.6,
+            "text": "nor can P be the child of H3."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 117.6,
+            "end": 123.4,
+            "text": "It means that they are not at the same level, nor at the same level."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 123.4,
+            "end": 128.44,
+            "text": "When I talk about div and H3, div will come up and H3 will come down"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 128.44,
+            "end": 131.44,
+            "text": "because div is on the outside and H3 is written inside."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 131.44,
+            "end": 134.48,
+            "text": "But because P and these two are written at the same level,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 134.48,
+            "end": 138.48,
+            "text": "that is why we will make their relation in the Html a sibling relation."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 138.51999999999998,
+            "end": 141.51999999999998,
+            "text": "That is, a sibling relation which is on the equal level."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 141.51999999999998,
+            "end": 144.51999999999998,
+            "text": "Now if we are at the equal level, we will use plus sign."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 144.51999999999998,
+            "end": 149.51999999999998,
+            "text": "So, whenever you see any element 1 plus element 2 or this type of relation,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 149.51999999999998,
+            "end": 153.51999999999998,
+            "text": "it means that we are trying to select all the elements 2"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 153.51999999999998,
+            "end": 158.51999999999998,
+            "text": "which are immediately and at the same level are followed by element 1."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 158.51999999999998,
+            "end": 160.51999999999998,
+            "text": "Let's see an example of this."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 160.51999999999998,
+            "end": 165.51999999999998,
+            "text": "What am I going to do? All the paragraph tags are my paragraph tag."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 165.56,
+            "end": 169.56,
+            "text": "After paragraph tag, immediately a H3 heading comes."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 169.56,
+            "end": 173.56,
+            "text": "This paragraph tag also immediately comes as an H3 heading."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 173.56,
+            "end": 176.56,
+            "text": "This paragraph tag also immediately comes as an H3 heading."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 176.56,
+            "end": 181.56,
+            "text": "So, all the paragraph tags whose H3 heading is coming immediately,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 181.56,
+            "end": 184.56,
+            "text": "I want to give an underline to that heading."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 184.56,
+            "end": 190.56,
+            "text": "So, I want to give an underline to the heading 3 of paragraph tag."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 190.6,
+            "end": 196.6,
+            "text": "I want to remind you for underline, we had read in CSS basics which property is text decoration."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 196.6,
+            "end": 200.6,
+            "text": "So, I will write text decoration for this and here I will write underline."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 200.6,
+            "end": 203.6,
+            "text": "Let's do this, save and now refresh."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 203.6,
+            "end": 207.6,
+            "text": "So, after paragraph tag immediately, all the headings 3 were my headings 3,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 207.6,
+            "end": 209.6,
+            "text": "this was, this was and this was."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 209.6,
+            "end": 212.6,
+            "text": "All of these have got an underline."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 212.6,
+            "end": 216.6,
+            "text": "So, my sibling combinator is used like this."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 216.6,
+            "end": 218.6,
+            "text": "Although it will not be used frequently,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 218.64,
+            "end": 220.64,
+            "text": "but you can see its usage somewhere,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 220.64,
+            "end": 223.64,
+            "text": "so we should know how to do this."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 223.64,
+            "end": 225.64,
+            "text": "One more thing we can try here,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 225.64,
+            "end": 228.64,
+            "text": "that all my classes, from the name of the upvote,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 228.64,
+            "end": 230.64,
+            "text": "I have given this upvote button."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 230.64,
+            "end": 232.64,
+            "text": "So, after this upvote button,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 232.64,
+            "end": 234.64,
+            "text": "which is my answer button,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 234.64,
+            "end": 236.64,
+            "text": "because its color is very grayish and looks weird,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 236.64,
+            "end": 238.64,
+            "text": "so what I am going to do,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 238.64,
+            "end": 242.64,
+            "text": "I am going to change its color and give it light blueish color."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 242.64,
+            "end": 245.64,
+            "text": "So, all the classes here, from the name of the upvote,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 245.67999999999998,
+            "end": 247.67999999999998,
+            "text": "from the name of the upvote,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 247.67999999999998,
+            "end": 249.67999999999998,
+            "text": "the ones who are immediately after them,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 249.67999999999998,
+            "end": 251.67999999999998,
+            "text": "I am going to select the button,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 251.67999999999998,
+            "end": 253.67999999999998,
+            "text": "so I will write dot class,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 253.67999999999998,
+            "end": 255.67999999999998,
+            "text": "upvote plus button."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 255.67999999999998,
+            "end": 257.68,
+            "text": "If you look carefully,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 257.68,
+            "end": 259.68,
+            "text": "the button on the same level of this class,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 259.68,
+            "end": 261.68,
+            "text": "the button on the same level of this class,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 261.68,
+            "end": 263.68,
+            "text": "is the answer button itself."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 265.68,
+            "end": 267.68,
+            "text": "I am going to give background color to this,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 267.68,
+            "end": 270.68,
+            "text": "some light blueish colors are going to be selected."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 270.68,
+            "end": 272.68,
+            "text": "Let's say, cornflower blue,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 272.68,
+            "end": 274.68,
+            "text": "save and refresh."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 274.72,
+            "end": 276.72,
+            "text": "So, all the answers,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 276.72,
+            "end": 278.72,
+            "text": "the background color has been changed."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 278.72,
+            "end": 280.72,
+            "text": "Now, if I want to change this,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 280.72,
+            "end": 283.72,
+            "text": "I can also change the color of my font."
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 283.72,
+            "end": 286.72,
+            "text": "By changing the color of the font,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 286.72,
+            "end": 289.72,
+            "text": "we can give it some dark blue color,"
+        },
+        {
+            "number": "9. Sibling Combinator",
+            "title": "no_title",
+            "start": 289.72,
+            "end": 291.72,
+            "text": "refresh."
+        }
+    ]
+}

@@ -1,0 +1,294 @@
+{
+    "number": "4. Element Selector",
+    "title": "no_title",
+    "full_text": "Next, we are going to talk about the next selector. This is my element selector and we have already read it in the last part. The element selector works is to select all the elements of the same type. For example, if I want to select all the headings of H1, then I will write H1, then curly braces, and any property and value can be defined in it. So here, this H1 is my element selector. Let's see an example of this. What am I going to do in my index.html file? All the H3 headings that I have asked or commented on, I am going to change the color for them. I am going to change the color for all the statements that I have written. I will write H3 and then I can define my color as let's suppose purple. Let's do this save and refresh. So all these H3 headings will change the color for them. I can do the same thing for my H1. I have written a cora here in H1. So for H1, if I want, I can define my color. In fact, what are we going to do? I will go and search for cora directly. And after going to cora, you won't get color on this page. What are we going to do? We will open any page of the blog. Inspect and the color of the sign in button. I am going to copy this because the color of the sign in button and the original color of the cora is almost the same. I can see the hash code here B9 to B27. So I am going to write the same thing B9 to B27. Let's do this save and I will do this cross. And now let's do refresh. So what happened? The original color of the cora is the same as the original color of the website. I have given the heading of my H1. Now there is another thing in the element selector that if you write multiple elements separately from the comma, then you can apply one set of properties. If I want to give the same color to my H3 and H1, then I can write H1 comma H3. And I will remove it from here. Save and now refresh. So what happened? The same color of my H3 is also the same. This color and the same color of H1 is also the same. So I have given the same color to both the headings. So whenever I have to give the same property to multiple types of elements, then we can write them separately from the comma for different types of elements.",
+    "chunks": [
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 0.0,
+            "end": 2.4,
+            "text": "Next, we are going to talk about the next selector."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 2.4,
+            "end": 7.0,
+            "text": "This is my element selector and we have already read it in the last part."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 7.0,
+            "end": 11.6,
+            "text": "The element selector works is to select all the elements of the same type."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 11.6,
+            "end": 18.2,
+            "text": "For example, if I want to select all the headings of H1, then I will write H1, then curly braces,"
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 18.2,
+            "end": 21.400000000000002,
+            "text": "and any property and value can be defined in it."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 21.400000000000002,
+            "end": 24.400000000000002,
+            "text": "So here, this H1 is my element selector."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 24.400000000000002,
+            "end": 26.400000000000002,
+            "text": "Let's see an example of this."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 26.4,
+            "end": 29.599999999999998,
+            "text": "What am I going to do in my index.html file?"
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 29.599999999999998,
+            "end": 39.0,
+            "text": "All the H3 headings that I have asked or commented on, I am going to change the color for them."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 39.0,
+            "end": 45.2,
+            "text": "I am going to change the color for all the statements that I have written."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 45.2,
+            "end": 52.0,
+            "text": "I will write H3 and then I can define my color as let's suppose purple."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 52.0,
+            "end": 54.0,
+            "text": "Let's do this save and refresh."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 54.4,
+            "end": 58.6,
+            "text": "So all these H3 headings will change the color for them."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 58.6,
+            "end": 61.2,
+            "text": "I can do the same thing for my H1."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 61.2,
+            "end": 64.4,
+            "text": "I have written a cora here in H1."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 64.4,
+            "end": 70.2,
+            "text": "So for H1, if I want, I can define my color."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 70.2,
+            "end": 71.6,
+            "text": "In fact, what are we going to do?"
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 71.6,
+            "end": 74.6,
+            "text": "I will go and search for cora directly."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 76.6,
+            "end": 82.0,
+            "text": "And after going to cora, you won't get color on this page."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 82.6,
+            "end": 84.0,
+            "text": "What are we going to do?"
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 84.0,
+            "end": 88.0,
+            "text": "We will open any page of the blog."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 88.0,
+            "end": 92.4,
+            "text": "Inspect and the color of the sign in button."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 92.4,
+            "end": 97.4,
+            "text": "I am going to copy this because the color of the sign in button and the original color of the cora is almost the same."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 97.4,
+            "end": 102.2,
+            "text": "I can see the hash code here B9 to B27."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 102.2,
+            "end": 106.8,
+            "text": "So I am going to write the same thing B9 to B27."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 106.8,
+            "end": 110.8,
+            "text": "Let's do this save and I will do this cross."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 110.8,
+            "end": 112.8,
+            "text": "And now let's do refresh."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 112.8,
+            "end": 113.8,
+            "text": "So what happened?"
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 113.8,
+            "end": 116.8,
+            "text": "The original color of the cora is the same as the original color of the website."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 116.8,
+            "end": 118.8,
+            "text": "I have given the heading of my H1."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 118.8,
+            "end": 124.8,
+            "text": "Now there is another thing in the element selector that if you write multiple elements separately from the comma,"
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 124.8,
+            "end": 126.8,
+            "text": "then you can apply one set of properties."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 126.8,
+            "end": 134.8,
+            "text": "If I want to give the same color to my H3 and H1, then I can write H1 comma H3."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 134.8,
+            "end": 137.8,
+            "text": "And I will remove it from here."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 137.8,
+            "end": 139.8,
+            "text": "Save and now refresh."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 139.8,
+            "end": 140.8,
+            "text": "So what happened?"
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 140.8,
+            "end": 142.8,
+            "text": "The same color of my H3 is also the same."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 142.8,
+            "end": 145.8,
+            "text": "This color and the same color of H1 is also the same."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 145.8,
+            "end": 148.8,
+            "text": "So I have given the same color to both the headings."
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 148.8,
+            "end": 152.8,
+            "text": "So whenever I have to give the same property to multiple types of elements,"
+        },
+        {
+            "number": "4. Element Selector",
+            "title": "no_title",
+            "start": 152.8,
+            "end": 156.8,
+            "text": "then we can write them separately from the comma for different types of elements."
+        }
+    ]
+}

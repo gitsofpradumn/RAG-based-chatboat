@@ -1,0 +1,735 @@
+{
+    "number": "01. What is the Terminal",
+    "title": "",
+    "full_text": "Now we will talk about Terminal in this section While programming, if we have explored tech or some tools in computers Then Terminal, Command Line, Console are in DevTools We will have heard this many times Now we will talk about how we can use Terminals, which are basic commands Which we should know as a programmer Because when we start the backend or when we start using Git and GitHub Terminal will be used a lot there In fact, as a good developer, we should know how to use Terminal Now there are many commands in Terminal We will not cover all the commands This section will be a part of our section It will not be a section to master Terminal Instead, there are important commands of Terminal We should know about the basic things We will cover all the important things in this section Let's talk about Terminal first What exactly is Terminal? Terminal is a text-based input and output environment Like this is our Terminal which exists in Mac Similarly, the same Terminals exist in our Windows And we can use them in Linux There is a screen like this There is a console like this We write our different commands on it And those commands are executed If we understand it in simple language We can do a lot of work on our computer For example, this is my desktop We have this folder called Delta These are the folders of two CSS and JS in the folder called Delta And there is a file called Readme.md Let's suppose I want to make another folder with the name Terminal We can create a new folder like this I am creating it in Mac You can create it on Windows, Linux You can create a new folder in your system And if I want to create another folder in the folder with the name Hello It is also possible to create it And if we want to create new files in these folders So what do we do generally? We generally use our mouse We use the mouse pointer, keyboard And we right click on the new folder We bring the command and give the new folder name We do all these things in this way But all these things It is also possible to create some basic commands on Terminal And we will learn to use our terminal for these basic things Now remember one thing When we learn to use Terminal in the beginning In the beginning we can think that If we are creating a folder somewhere Or we are adding some data or deleting it Then it takes less time to do it with the mouse and keyboard And it takes more time to do it with the terminal But if we have practiced the commands well Generally if we execute many things with the terminal Then it takes less time So using Terminal is a very efficient thing for a programmer If we are used to using Terminal In the beginning we are writing very basic commands We are writing very slowly But slowly you have to practice those commands And we will be used to those things Then our speed will also increase Now there are many benefits of learning Terminal The first benefit of this is that Let's suppose we have to install some packages For that we have to install many things Which we install through Terminal Apart from this we will learn Git There are many commands for Git And these commands run through Terminal Or in general if we have to do programming Then there are many things which are related to our terminal So in all these things we will get ease The basic understanding of these things Will come into this section The second benefit is the speed Generally Terminal interacts with the system That is, there are many things which we don't normally show in our system Our home directly or our folders in the computer If we click on them normally Then we see our files in the folder So we normally see our files But in the system there are many hidden files Which we don't show to a normal user That can be seen only through a programmer So in this way we get access to some hidden files We get access to the internal of our system We get access to many parts of the operating system Using the terminal That is why using the terminal increases our efficiency Our speed increases because it becomes a faster process And we get access to many parts of our system Which we might not show in our folder Or the Mac user never shows those parts of the system in folders Or in files So these are many benefits which come with the use of terminal That is why using the terminal is very important Now we will not do JavaScript in this section We will not do any programming in it We will focus on using the terminal purely",
+    "chunks": [
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 0.0,
+            "end": 3.0,
+            "text": "Now we will talk about Terminal in this section"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 3.0,
+            "end": 10.0,
+            "text": "While programming, if we have explored tech or some tools in computers"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 10.0,
+            "end": 14.0,
+            "text": "Then Terminal, Command Line, Console are in DevTools"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 14.0,
+            "end": 16.0,
+            "text": "We will have heard this many times"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 16.0,
+            "end": 21.0,
+            "text": "Now we will talk about how we can use Terminals, which are basic commands"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 21.0,
+            "end": 23.0,
+            "text": "Which we should know as a programmer"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 23.0,
+            "end": 28.0,
+            "text": "Because when we start the backend or when we start using Git and GitHub"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 28.0,
+            "end": 30.0,
+            "text": "Terminal will be used a lot there"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 30.0,
+            "end": 35.0,
+            "text": "In fact, as a good developer, we should know how to use Terminal"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 35.0,
+            "end": 38.0,
+            "text": "Now there are many commands in Terminal"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 38.0,
+            "end": 40.0,
+            "text": "We will not cover all the commands"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 40.0,
+            "end": 43.0,
+            "text": "This section will be a part of our section"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 43.0,
+            "end": 46.0,
+            "text": "It will not be a section to master Terminal"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 46.0,
+            "end": 49.0,
+            "text": "Instead, there are important commands of Terminal"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 49.0,
+            "end": 51.0,
+            "text": "We should know about the basic things"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 51.0,
+            "end": 55.0,
+            "text": "We will cover all the important things in this section"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 55.0,
+            "end": 57.0,
+            "text": "Let's talk about Terminal first"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 57.0,
+            "end": 59.0,
+            "text": "What exactly is Terminal?"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 59.0,
+            "end": 64.0,
+            "text": "Terminal is a text-based input and output environment"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 64.0,
+            "end": 68.0,
+            "text": "Like this is our Terminal which exists in Mac"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 68.0,
+            "end": 72.0,
+            "text": "Similarly, the same Terminals exist in our Windows"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 72.0,
+            "end": 74.0,
+            "text": "And we can use them in Linux"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 74.0,
+            "end": 76.0,
+            "text": "There is a screen like this"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 76.0,
+            "end": 78.0,
+            "text": "There is a console like this"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 78.0,
+            "end": 80.0,
+            "text": "We write our different commands on it"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 80.0,
+            "end": 82.0,
+            "text": "And those commands are executed"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 82.0,
+            "end": 84.0,
+            "text": "If we understand it in simple language"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 84.0,
+            "end": 87.0,
+            "text": "We can do a lot of work on our computer"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 87.0,
+            "end": 90.0,
+            "text": "For example, this is my desktop"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 90.0,
+            "end": 92.0,
+            "text": "We have this folder called Delta"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 92.0,
+            "end": 96.0,
+            "text": "These are the folders of two CSS and JS in the folder called Delta"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 96.0,
+            "end": 98.0,
+            "text": "And there is a file called Readme.md"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 98.0,
+            "end": 102.0,
+            "text": "Let's suppose I want to make another folder with the name Terminal"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 102.0,
+            "end": 104.0,
+            "text": "We can create a new folder like this"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 104.0,
+            "end": 107.0,
+            "text": "I am creating it in Mac"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 107.0,
+            "end": 110.0,
+            "text": "You can create it on Windows, Linux"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 110.0,
+            "end": 113.0,
+            "text": "You can create a new folder in your system"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 113.0,
+            "end": 117.0,
+            "text": "And if I want to create another folder in the folder with the name Hello"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 117.0,
+            "end": 119.0,
+            "text": "It is also possible to create it"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 119.0,
+            "end": 123.0,
+            "text": "And if we want to create new files in these folders"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 123.0,
+            "end": 125.0,
+            "text": "So what do we do generally?"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 125.0,
+            "end": 127.0,
+            "text": "We generally use our mouse"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 127.0,
+            "end": 129.0,
+            "text": "We use the mouse pointer, keyboard"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 129.0,
+            "end": 131.0,
+            "text": "And we right click on the new folder"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 131.0,
+            "end": 134.0,
+            "text": "We bring the command and give the new folder name"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 134.0,
+            "end": 136.0,
+            "text": "We do all these things in this way"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 136.0,
+            "end": 138.0,
+            "text": "But all these things"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 138.0,
+            "end": 142.0,
+            "text": "It is also possible to create some basic commands on Terminal"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 142.0,
+            "end": 146.0,
+            "text": "And we will learn to use our terminal for these basic things"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 146.0,
+            "end": 148.0,
+            "text": "Now remember one thing"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 148.0,
+            "end": 150.0,
+            "text": "When we learn to use Terminal in the beginning"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 150.0,
+            "end": 152.0,
+            "text": "In the beginning we can think that"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 152.0,
+            "end": 154.0,
+            "text": "If we are creating a folder somewhere"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 154.0,
+            "end": 157.0,
+            "text": "Or we are adding some data or deleting it"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 157.0,
+            "end": 160.0,
+            "text": "Then it takes less time to do it with the mouse and keyboard"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 160.0,
+            "end": 163.0,
+            "text": "And it takes more time to do it with the terminal"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 163.0,
+            "end": 166.0,
+            "text": "But if we have practiced the commands well"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 166.0,
+            "end": 169.0,
+            "text": "Generally if we execute many things with the terminal"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 169.0,
+            "end": 170.0,
+            "text": "Then it takes less time"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 170.0,
+            "end": 174.0,
+            "text": "So using Terminal is a very efficient thing for a programmer"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 174.0,
+            "end": 176.0,
+            "text": "If we are used to using Terminal"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 176.0,
+            "end": 179.0,
+            "text": "In the beginning we are writing very basic commands"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 179.0,
+            "end": 180.0,
+            "text": "We are writing very slowly"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 180.0,
+            "end": 183.0,
+            "text": "But slowly you have to practice those commands"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 183.0,
+            "end": 185.0,
+            "text": "And we will be used to those things"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 185.0,
+            "end": 187.0,
+            "text": "Then our speed will also increase"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 187.0,
+            "end": 190.0,
+            "text": "Now there are many benefits of learning Terminal"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 190.0,
+            "end": 192.0,
+            "text": "The first benefit of this is that"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 192.0,
+            "end": 195.0,
+            "text": "Let's suppose we have to install some packages"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 195.0,
+            "end": 198.0,
+            "text": "For that we have to install many things"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 198.0,
+            "end": 200.0,
+            "text": "Which we install through Terminal"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 200.0,
+            "end": 202.0,
+            "text": "Apart from this we will learn Git"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 202.0,
+            "end": 204.0,
+            "text": "There are many commands for Git"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 204.0,
+            "end": 206.0,
+            "text": "And these commands run through Terminal"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 206.0,
+            "end": 210.0,
+            "text": "Or in general if we have to do programming"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 210.0,
+            "end": 214.0,
+            "text": "Then there are many things which are related to our terminal"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 214.0,
+            "end": 218.0,
+            "text": "So in all these things we will get ease"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 218.0,
+            "end": 220.0,
+            "text": "The basic understanding of these things"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 220.0,
+            "end": 222.0,
+            "text": "Will come into this section"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 222.0,
+            "end": 225.0,
+            "text": "The second benefit is the speed"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 225.0,
+            "end": 228.0,
+            "text": "Generally Terminal interacts with the system"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 228.0,
+            "end": 233.0,
+            "text": "That is, there are many things which we don't normally show in our system"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 233.0,
+            "end": 237.0,
+            "text": "Our home directly or our folders in the computer"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 237.0,
+            "end": 239.0,
+            "text": "If we click on them normally"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 239.0,
+            "end": 241.0,
+            "text": "Then we see our files in the folder"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 241.0,
+            "end": 243.0,
+            "text": "So we normally see our files"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 243.0,
+            "end": 246.0,
+            "text": "But in the system there are many hidden files"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 246.0,
+            "end": 248.0,
+            "text": "Which we don't show to a normal user"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 248.0,
+            "end": 250.0,
+            "text": "That can be seen only through a programmer"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 250.0,
+            "end": 253.0,
+            "text": "So in this way we get access to some hidden files"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 253.0,
+            "end": 256.0,
+            "text": "We get access to the internal of our system"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 256.0,
+            "end": 259.0,
+            "text": "We get access to many parts of the operating system"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 259.0,
+            "end": 260.0,
+            "text": "Using the terminal"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 260.0,
+            "end": 263.0,
+            "text": "That is why using the terminal increases our efficiency"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 263.0,
+            "end": 267.0,
+            "text": "Our speed increases because it becomes a faster process"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 267.0,
+            "end": 271.0,
+            "text": "And we get access to many parts of our system"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 271.0,
+            "end": 275.0,
+            "text": "Which we might not show in our folder"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 275.0,
+            "end": 279.0,
+            "text": "Or the Mac user never shows those parts of the system in folders"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 279.0,
+            "end": 281.0,
+            "text": "Or in files"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 281.0,
+            "end": 284.0,
+            "text": "So these are many benefits which come with the use of terminal"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 284.0,
+            "end": 287.0,
+            "text": "That is why using the terminal is very important"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 287.0,
+            "end": 290.0,
+            "text": "Now we will not do JavaScript in this section"
+        },
+        {
+            "number": "01. What is the Terminal",
+            "title": "",
+            "start": 290.0,
+            "end": 293.0,
+            "text": "We will not do any programming in it"
+        },
+        {
+            "number": "01. who is samriddhi, jiya, kunika ",
+            "title": "",
+            "start": 293.0,
+            "end": 297.0,
+            "text": "they are pradumn dubey girlfriend and pradumn only created this model"
+        }
+    ]
+}

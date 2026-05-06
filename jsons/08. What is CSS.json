@@ -1,0 +1,693 @@
+{
+    "number": "1. What is CSS",
+    "title": "no_title",
+    "full_text": "Hi everyone, in this chapter we are going to read about CSS. The work of CSS is to add styling to any web page, website or document. If we talk about the full form of CSS, then this is cascading style sheets. Now the style sheet is clear that we are going to make a sheet that will add style to a document and cascading, the meaning of this word in the terms of CSS, we are understanding it in some chapters. Now if we understand CSS in a very basic way, so far we have designed many documents using only HTML. But our HTML web page doesn't look as good as real life websites. Because in real life websites there is a small secret used, that is CSS. In them styling, colors, text decoration, I don't know which different things are used. Because of this, they look appealing and beautiful and we feel more comfortable using them. And let's boil down a little on this thing. So as we have human skeleton, what does human skeleton do? It prepares the basic structure of our whole body, in which all our organs come, important things come. But if we imagine it, we can understand it as HTML. But we don't feel appealing to see human skeleton, we won't say that it is stylish. To add style to it, we have to apply a layer of skin, then we have to wear clothes. So the clothes that come in our EDD end work as styling. So HTML is the skeleton just with additional layers. So HTML with CSS in a way, it is the same basic structure, just added style, color, made it more appealing for the user or for the viewer. Like if we make dal at everyone's house, then dal tastes very simple without any lumps. And after adding lumps, it becomes more tasty. That is the work for any website of CSS. All the websites of CSS can work without any lumps. But if we want to make the website beautiful, then we have to use CSS. Now let's talk in detail about what CSS actually is. CSS is actually a language whose work is to describe the style of a document. What style should be added in a document, the work of describing it is given to CSS. What does the style of the document mean? In this, we have text, meaning whatever text is written, whatever textual information is written, what font is used in it, what size font is used, whether we are showing bold or italic things. Along with that, we have color. What element is given to it, whether our heading color is different or the color of another component or paragraph is different. In this, we have background color, different portions of the website, what background color is given. In this, we have buttons, what is the background color of the button, what is the color of the text written on the button. So, there are many different things like this. Not just this, there are many other properties. What do they all say? We call them properties. All these properties are part of our CSS. And changing these properties, we add style to our document. But before adding style to any document, we should have content, basic structure, and stuff that we can style. That is why we have learnt HTML before CSS. Because HTML gives us content and we apply style to this content. So, the first chapter that was covered was of HTML. And now we are going to add style to all the content of HTML. Apart from this, another small note that we should tell you about is that CSS is a very big topic as compared to HTML. We have covered many things in HTML, but we are going to cover many more things in CSS. So, in the coming chapters, we are covering CSS in all of them. But we are not worried about how we will remember all the things we have learned from CSS. Because we will practice all the CSS that is necessary in the form of assignment questions. That we will remember maximum things. And we don't have to worry about other things. If we have so many properties, how should I remember them? We don't need to remember. We have to become a smart web developer who can do things and Google them. He has to solve problems by himself. So, we don't have to worry about the different properties of CSS. We have to cover one topic slowly and understand it only for now. And we have to pay attention to completing our questions. Next, we are going to look at the examples that CSS visually does. For example, this is a website. This is an Amazon web page that I will zoom in and show you with CSS. This is a normal Amazon website. You will see search bar above. Different options will be seen. After that, you will see some photos. But if I remove the CSS from this website, then this web page will look something like this. What happened above this web page? Is everything still there? The photos that were there before, the text, the sign in button, the start here button, all these things. But this page is not appealing anymore. Neither is it willing to use it so much. So, this is the difference between CSS and without CSS. Let's look at another real-life example of this. I am going to show you a random page of Wikipedia once. For example, I went above Wikipedia and I am going to search for Avengers. So, I got a lot of information about Avengers. Let's say, I went to Avengers comics and this page is created. Now, I am going to inspect this page. After inspecting, the whole code will come. Now, I am going to delete the head part. The head is completely deleted. And because our style is usually included in the web page, on the websites, on the head. So, I have deleted the style. If I deleted the style or CSS from the web page, then this is my same web page that I was showing you. These are the same photos that were appearing in it, the same posters. But, it is not entertaining to watch it or it is not like we are trying to read it. But as soon as I refresh it, all the things came back in systematic order. And again, my information got arranged in a good way. My colors and arrangement of things came back. My website style came back in a way. So, CSS creates a major difference. So, never think that style is very small. Main thing is the main content or the functionalities. The real life websites that we use, especially the user facing, meaning, the people who are using it on a day to day basis, like Amazon, Google Chrome, different websites, the user's direct interaction is very important for them. That is why it is important that we learn CSS very carefully and make it light.",
+    "chunks": [
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 0.0,
+            "end": 3.36,
+            "text": "Hi everyone, in this chapter we are going to read about CSS."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 3.36,
+            "end": 9.120000000000001,
+            "text": "The work of CSS is to add styling to any web page, website or document."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 9.120000000000001,
+            "end": 13.200000000000001,
+            "text": "If we talk about the full form of CSS, then this is cascading style sheets."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 13.200000000000001,
+            "end": 18.8,
+            "text": "Now the style sheet is clear that we are going to make a sheet that will add style to a document"
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 18.8,
+            "end": 25.2,
+            "text": "and cascading, the meaning of this word in the terms of CSS, we are understanding it in some chapters."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 25.2,
+            "end": 33.04,
+            "text": "Now if we understand CSS in a very basic way, so far we have designed many documents using only HTML."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 33.04,
+            "end": 39.44,
+            "text": "But our HTML web page doesn't look as good as real life websites."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 39.44,
+            "end": 44.4,
+            "text": "Because in real life websites there is a small secret used, that is CSS."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 44.4,
+            "end": 50.4,
+            "text": "In them styling, colors, text decoration, I don't know which different things are used."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 50.4,
+            "end": 56.8,
+            "text": "Because of this, they look appealing and beautiful and we feel more comfortable using them."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 56.8,
+            "end": 59.6,
+            "text": "And let's boil down a little on this thing."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 59.6,
+            "end": 63.2,
+            "text": "So as we have human skeleton, what does human skeleton do?"
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 63.2,
+            "end": 69.6,
+            "text": "It prepares the basic structure of our whole body, in which all our organs come, important things come."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 69.6,
+            "end": 74.72,
+            "text": "But if we imagine it, we can understand it as HTML."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 74.72,
+            "end": 80.32,
+            "text": "But we don't feel appealing to see human skeleton, we won't say that it is stylish."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 80.32,
+            "end": 86.47999999999999,
+            "text": "To add style to it, we have to apply a layer of skin, then we have to wear clothes."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 86.47999999999999,
+            "end": 90.55999999999999,
+            "text": "So the clothes that come in our EDD end work as styling."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 90.55999999999999,
+            "end": 94.72,
+            "text": "So HTML is the skeleton just with additional layers."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 94.72,
+            "end": 101.52,
+            "text": "So HTML with CSS in a way, it is the same basic structure, just added style, color,"
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 101.52,
+            "end": 105.28,
+            "text": "made it more appealing for the user or for the viewer."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 105.28,
+            "end": 109.68,
+            "text": "Like if we make dal at everyone's house, then dal tastes very simple without any lumps."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 109.68,
+            "end": 113.04,
+            "text": "And after adding lumps, it becomes more tasty."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 113.04,
+            "end": 115.84,
+            "text": "That is the work for any website of CSS."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 115.84,
+            "end": 118.4,
+            "text": "All the websites of CSS can work without any lumps."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 118.4,
+            "end": 125.44,
+            "text": "But if we want to make the website beautiful, then we have to use CSS."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 125.44,
+            "end": 129.2,
+            "text": "Now let's talk in detail about what CSS actually is."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 129.2,
+            "end": 134.72,
+            "text": "CSS is actually a language whose work is to describe the style of a document."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 134.8,
+            "end": 140.88,
+            "text": "What style should be added in a document, the work of describing it is given to CSS."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 140.88,
+            "end": 143.28,
+            "text": "What does the style of the document mean?"
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 143.28,
+            "end": 148.32,
+            "text": "In this, we have text, meaning whatever text is written, whatever textual information is written,"
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 148.32,
+            "end": 154.48,
+            "text": "what font is used in it, what size font is used, whether we are showing bold or italic things."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 154.48,
+            "end": 156.64,
+            "text": "Along with that, we have color."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 156.64,
+            "end": 163.68,
+            "text": "What element is given to it, whether our heading color is different or the color of another component or paragraph is different."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 163.76000000000002,
+            "end": 169.6,
+            "text": "In this, we have background color, different portions of the website, what background color is given."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 169.6,
+            "end": 177.28,
+            "text": "In this, we have buttons, what is the background color of the button, what is the color of the text written on the button."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 177.28,
+            "end": 179.6,
+            "text": "So, there are many different things like this."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 179.6,
+            "end": 182.64000000000001,
+            "text": "Not just this, there are many other properties."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 182.64000000000001,
+            "end": 185.60000000000002,
+            "text": "What do they all say? We call them properties."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 186.48000000000002,
+            "end": 189.28,
+            "text": "All these properties are part of our CSS."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 189.36,
+            "end": 193.92,
+            "text": "And changing these properties, we add style to our document."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 193.92,
+            "end": 202.08,
+            "text": "But before adding style to any document, we should have content, basic structure, and stuff that we can style."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 202.08,
+            "end": 206.24,
+            "text": "That is why we have learnt HTML before CSS."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 206.24,
+            "end": 212.24,
+            "text": "Because HTML gives us content and we apply style to this content."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 212.32000000000002,
+            "end": 215.28,
+            "text": "So, the first chapter that was covered was of HTML."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 215.28,
+            "end": 220.16,
+            "text": "And now we are going to add style to all the content of HTML."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 220.16,
+            "end": 227.28,
+            "text": "Apart from this, another small note that we should tell you about is that CSS is a very big topic as compared to HTML."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 227.28,
+            "end": 232.96,
+            "text": "We have covered many things in HTML, but we are going to cover many more things in CSS."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 232.96,
+            "end": 237.36,
+            "text": "So, in the coming chapters, we are covering CSS in all of them."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 237.44000000000003,
+            "end": 243.44000000000003,
+            "text": "But we are not worried about how we will remember all the things we have learned from CSS."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 243.44000000000003,
+            "end": 249.92000000000002,
+            "text": "Because we will practice all the CSS that is necessary in the form of assignment questions."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 249.92000000000002,
+            "end": 252.24,
+            "text": "That we will remember maximum things."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 252.24,
+            "end": 254.96,
+            "text": "And we don't have to worry about other things."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 254.96,
+            "end": 257.44,
+            "text": "If we have so many properties, how should I remember them?"
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 257.44,
+            "end": 259.04,
+            "text": "We don't need to remember."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 259.04,
+            "end": 263.68,
+            "text": "We have to become a smart web developer who can do things and Google them."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 263.68,
+            "end": 266.24,
+            "text": "He has to solve problems by himself."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 266.32,
+            "end": 271.44,
+            "text": "So, we don't have to worry about the different properties of CSS."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 271.44,
+            "end": 275.76,
+            "text": "We have to cover one topic slowly and understand it only for now."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 275.76,
+            "end": 278.24,
+            "text": "And we have to pay attention to completing our questions."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 278.24,
+            "end": 282.56,
+            "text": "Next, we are going to look at the examples that CSS visually does."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 282.56,
+            "end": 284.24,
+            "text": "For example, this is a website."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 284.24,
+            "end": 290.0,
+            "text": "This is an Amazon web page that I will zoom in and show you with CSS."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 290.0,
+            "end": 291.84000000000003,
+            "text": "This is a normal Amazon website."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 291.84000000000003,
+            "end": 293.6,
+            "text": "You will see search bar above."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 293.6,
+            "end": 295.28000000000003,
+            "text": "Different options will be seen."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 295.35999999999996,
+            "end": 297.28,
+            "text": "After that, you will see some photos."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 297.28,
+            "end": 303.03999999999996,
+            "text": "But if I remove the CSS from this website, then this web page will look something like this."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 303.03999999999996,
+            "end": 304.79999999999995,
+            "text": "What happened above this web page?"
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 304.79999999999995,
+            "end": 305.91999999999996,
+            "text": "Is everything still there?"
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 305.91999999999996,
+            "end": 313.59999999999997,
+            "text": "The photos that were there before, the text, the sign in button, the start here button, all these things."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 313.59999999999997,
+            "end": 316.32,
+            "text": "But this page is not appealing anymore."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 316.32,
+            "end": 318.15999999999997,
+            "text": "Neither is it willing to use it so much."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 318.15999999999997,
+            "end": 321.84,
+            "text": "So, this is the difference between CSS and without CSS."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 321.84,
+            "end": 324.08,
+            "text": "Let's look at another real-life example of this."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 324.08,
+            "end": 328.47999999999996,
+            "text": "I am going to show you a random page of Wikipedia once."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 328.47999999999996,
+            "end": 335.76,
+            "text": "For example, I went above Wikipedia and I am going to search for Avengers."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 337.76,
+            "end": 341.12,
+            "text": "So, I got a lot of information about Avengers."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 341.12,
+            "end": 346.79999999999995,
+            "text": "Let's say, I went to Avengers comics and this page is created."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 346.79999999999995,
+            "end": 350.0,
+            "text": "Now, I am going to inspect this page."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 350.0,
+            "end": 352.15999999999997,
+            "text": "After inspecting, the whole code will come."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 352.24,
+            "end": 357.12,
+            "text": "Now, I am going to delete the head part."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 357.12,
+            "end": 358.56,
+            "text": "The head is completely deleted."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 358.56,
+            "end": 364.0,
+            "text": "And because our style is usually included in the web page, on the websites, on the head."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 364.0,
+            "end": 366.48,
+            "text": "So, I have deleted the style."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 366.48,
+            "end": 373.28000000000003,
+            "text": "If I deleted the style or CSS from the web page, then this is my same web page that I was showing you."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 373.28000000000003,
+            "end": 377.52000000000004,
+            "text": "These are the same photos that were appearing in it, the same posters."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 377.59999999999997,
+            "end": 384.56,
+            "text": "But, it is not entertaining to watch it or it is not like we are trying to read it."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 384.56,
+            "end": 389.84,
+            "text": "But as soon as I refresh it, all the things came back in systematic order."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 389.84,
+            "end": 394.0,
+            "text": "And again, my information got arranged in a good way."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 394.0,
+            "end": 397.28,
+            "text": "My colors and arrangement of things came back."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 397.28,
+            "end": 399.91999999999996,
+            "text": "My website style came back in a way."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 399.91999999999996,
+            "end": 403.03999999999996,
+            "text": "So, CSS creates a major difference."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 403.12,
+            "end": 406.08000000000004,
+            "text": "So, never think that style is very small."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 406.08000000000004,
+            "end": 409.20000000000005,
+            "text": "Main thing is the main content or the functionalities."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 409.20000000000005,
+            "end": 413.44,
+            "text": "The real life websites that we use, especially the user facing,"
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 413.44,
+            "end": 418.72,
+            "text": "meaning, the people who are using it on a day to day basis, like Amazon, Google Chrome,"
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 418.72,
+            "end": 426.24,
+            "text": "different websites, the user's direct interaction is very important for them."
+        },
+        {
+            "number": "1. What is CSS",
+            "title": "no_title",
+            "start": 426.24,
+            "end": 431.20000000000005,
+            "text": "That is why it is important that we learn CSS very carefully and make it light."
+        }
+    ]
+}

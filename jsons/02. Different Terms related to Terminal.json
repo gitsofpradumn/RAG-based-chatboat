@@ -1,0 +1,588 @@
+{
+    "number": "02. Different Terms related to Terminal",
+    "title": "no_title",
+    "full_text": "Let's talk about some different terms. Whenever there is a terminal word, we use a lot of terms that we use interchangeably. For example, you may have heard that someone is saying console, shell, command line, terminal. Generally, people use all these terms interchangeably. Generally, when we say any of these words, it means that there is a terminal, a window. We have talked about this type of window. In this window, we are typing some things. The things we type will be our commands. We will type some text that will be our commands. And on the basis of that command, we will give instructions to our system. There will be an output on the basis of that. But there are also internal differences in these terms. Generally, command line means an interface that you can use to type any textual command. Generally, the terminal we use in windows, we call it a command line. Generally, the command line is a little window centric term. Generally, the window users type their instructions and give commands to the system. We call that interface as command line. And when we talk about the terminal, the terminal is a type of command line. The command line is an interface where commands can be typed. The command line is an interface where commands can be typed. And the terminal is a type of command line. Generally, the type of command that we write on the Mac interface, we call it a terminal. So, in the Mac, the terminal is already installed by default. If you are a windows user, then we have to install the terminal. The proper installation video and instructions will be provided to you. So, first we have to install it and then we have to continue with the basic commands. After that, we have heard a term, console. Console is also a command line interface that we use to work with our computer. What was in the beginning? In the beginning, the terminal or the console or the command line, all these were hardware tools. Hardware means that we can imagine it like an ATM machine. This is our ATM machine, which is a complete hardware. On which we type buttons, insert cards, type pins, all these things. But inside the ATM machine, there is some part of it that is a software. So, we can understand that the outside ATM machine is our terminal. If we use it as a Windows, then we can also call it a command line or console. It is very normal to use it interchangeably in terms of differences. So, let's say that our ATM machine is terminal. Now, because the technology has increased, the terminal came in the beginning, so it was a hardware. Now, it has slowly become a software. And the actual software inside the ATM machine is called shell. If the outside ATM hardware is our terminal, then the software run inside it will be a shell in the terminals. Shell is a program that runs on our terminal. Shell also has its own types. One is our popular shell, Bash, Bash, Mac, Linux, Windows. All of them are popular. Another popular shell is our Zshell. Zshell is already installed in the Mac operating system. Although we have written the definitions here, we don't need to remember these definitions. We don't need to focus on them theoretically. This is just for your basic understanding that even though all these terms are talking about one thing, generally our terminal. But in these terms, there are some differences and some meanings. We don't need to remember the exact meaning. We just need to have an idea that our terminal runs inside the terminal. So, we call it shell and the shell also has different types. Now, all the Windows users have to install Git Bash. We can run our Git commands from Git Bash and all the commands we will learn about the terminal in this section, we can run all those commands well. So, you have already given the installation process of Git Bash on Windows. Along with that, you have also given a link where you can install it. If there are any users who are on Mac OS or Linux, they can also install Git Bash through the same link. Now, apart from this, generally on Mac OS, our terminal is already installed. To see the terminal, we can search for the terminal in our Finder and Mac. Here, I have installed Rosetta Terminal but let's suppose I open Terminal. So, what is this? This is my terminal window. We can also enlarge it a little bit in size. Now, here we can see something. Here, we can see the name of the folder, Shraddha Khapra. And ZSH. Here, ZSH means Z Shell. Basically, the shell we talked about, which is pre-installed by default in Mac, is the same extension. Here, ZSH means that Z Shell is running on this terminal. Similarly, when we run on Windows, we will use Git Bash. But the commands will remain the same. It is not like here, on Mac OS, because I will run on the command system and show you. So, it is not like the commands running here will not run in your Windows or Linux. The commands here generally run on all the operating systems. So, we don't have to worry about that. As shown here, we have to follow the same commands. I am reminding you again that all the Windows users have to install Git Bash first. Then, they have to execute their commands.",
+    "chunks": [
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 0.0,
+            "end": 2.4,
+            "text": "Let's talk about some different terms."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 2.4,
+            "end": 8.32,
+            "text": "Whenever there is a terminal word, we use a lot of terms that we use interchangeably."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 8.32,
+            "end": 16.48,
+            "text": "For example, you may have heard that someone is saying console, shell, command line, terminal."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 16.48,
+            "end": 20.240000000000002,
+            "text": "Generally, people use all these terms interchangeably."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 20.240000000000002,
+            "end": 26.48,
+            "text": "Generally, when we say any of these words, it means that there is a terminal, a window."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 26.48,
+            "end": 29.28,
+            "text": "We have talked about this type of window."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 29.28,
+            "end": 32.56,
+            "text": "In this window, we are typing some things."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 32.56,
+            "end": 35.92,
+            "text": "The things we type will be our commands."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 35.92,
+            "end": 39.84,
+            "text": "We will type some text that will be our commands."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 39.84,
+            "end": 43.68,
+            "text": "And on the basis of that command, we will give instructions to our system."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 43.68,
+            "end": 45.92,
+            "text": "There will be an output on the basis of that."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 45.92,
+            "end": 50.16,
+            "text": "But there are also internal differences in these terms."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 50.4,
+            "end": 57.919999999999995,
+            "text": "Generally, command line means an interface that you can use to type any textual command."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 57.919999999999995,
+            "end": 63.28,
+            "text": "Generally, the terminal we use in windows, we call it a command line."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 63.28,
+            "end": 67.44,
+            "text": "Generally, the command line is a little window centric term."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 67.44,
+            "end": 73.92,
+            "text": "Generally, the window users type their instructions and give commands to the system."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 73.92,
+            "end": 76.72,
+            "text": "We call that interface as command line."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 76.8,
+            "end": 80.08,
+            "text": "And when we talk about the terminal, the terminal is a type of command line."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 80.08,
+            "end": 83.6,
+            "text": "The command line is an interface where commands can be typed."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 83.6,
+            "end": 87.12,
+            "text": "The command line is an interface where commands can be typed."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 87.12,
+            "end": 89.6,
+            "text": "And the terminal is a type of command line."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 89.6,
+            "end": 96.0,
+            "text": "Generally, the type of command that we write on the Mac interface, we call it a terminal."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 96.0,
+            "end": 99.92,
+            "text": "So, in the Mac, the terminal is already installed by default."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 99.92,
+            "end": 104.08,
+            "text": "If you are a windows user, then we have to install the terminal."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 104.16,
+            "end": 108.72,
+            "text": "The proper installation video and instructions will be provided to you."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 108.72,
+            "end": 114.24,
+            "text": "So, first we have to install it and then we have to continue with the basic commands."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 114.24,
+            "end": 116.32,
+            "text": "After that, we have heard a term, console."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 116.32,
+            "end": 121.2,
+            "text": "Console is also a command line interface that we use to work with our computer."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 121.2,
+            "end": 122.72,
+            "text": "What was in the beginning?"
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 122.72,
+            "end": 129.6,
+            "text": "In the beginning, the terminal or the console or the command line, all these were hardware tools."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 129.68,
+            "end": 134.48,
+            "text": "Hardware means that we can imagine it like an ATM machine."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 134.48,
+            "end": 137.92,
+            "text": "This is our ATM machine, which is a complete hardware."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 137.92,
+            "end": 142.56,
+            "text": "On which we type buttons, insert cards, type pins, all these things."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 142.56,
+            "end": 148.48,
+            "text": "But inside the ATM machine, there is some part of it that is a software."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 148.48,
+            "end": 154.0,
+            "text": "So, we can understand that the outside ATM machine is our terminal."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 154.0,
+            "end": 157.76,
+            "text": "If we use it as a Windows, then we can also call it a command line or console."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 157.84,
+            "end": 163.84,
+            "text": "It is very normal to use it interchangeably in terms of differences."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 163.84,
+            "end": 166.72,
+            "text": "So, let's say that our ATM machine is terminal."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 166.72,
+            "end": 170.56,
+            "text": "Now, because the technology has increased, the terminal came in the beginning, so it was a hardware."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 170.56,
+            "end": 173.51999999999998,
+            "text": "Now, it has slowly become a software."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 173.51999999999998,
+            "end": 178.32,
+            "text": "And the actual software inside the ATM machine is called shell."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 178.32,
+            "end": 187.35999999999999,
+            "text": "If the outside ATM hardware is our terminal, then the software run inside it will be a shell in the terminals."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 187.44000000000003,
+            "end": 191.44000000000003,
+            "text": "Shell is a program that runs on our terminal."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 191.44000000000003,
+            "end": 193.68,
+            "text": "Shell also has its own types."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 193.68,
+            "end": 198.48000000000002,
+            "text": "One is our popular shell, Bash, Bash, Mac, Linux, Windows."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 198.48000000000002,
+            "end": 200.4,
+            "text": "All of them are popular."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 200.4,
+            "end": 203.68,
+            "text": "Another popular shell is our Zshell."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 203.68,
+            "end": 208.4,
+            "text": "Zshell is already installed in the Mac operating system."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 208.4,
+            "end": 213.92000000000002,
+            "text": "Although we have written the definitions here, we don't need to remember these definitions."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 213.92000000000002,
+            "end": 217.04000000000002,
+            "text": "We don't need to focus on them theoretically."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 217.12,
+            "end": 224.23999999999998,
+            "text": "This is just for your basic understanding that even though all these terms are talking about one thing,"
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 224.23999999999998,
+            "end": 225.84,
+            "text": "generally our terminal."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 225.84,
+            "end": 230.39999999999998,
+            "text": "But in these terms, there are some differences and some meanings."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 230.39999999999998,
+            "end": 232.95999999999998,
+            "text": "We don't need to remember the exact meaning."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 232.95999999999998,
+            "end": 237.84,
+            "text": "We just need to have an idea that our terminal runs inside the terminal."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 237.84,
+            "end": 240.64,
+            "text": "So, we call it shell and the shell also has different types."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 240.64,
+            "end": 246.64,
+            "text": "Now, all the Windows users have to install Git Bash."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 246.72,
+            "end": 252.79999999999998,
+            "text": "We can run our Git commands from Git Bash and all the commands we will learn about the terminal in this section,"
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 252.79999999999998,
+            "end": 255.35999999999999,
+            "text": "we can run all those commands well."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 255.35999999999999,
+            "end": 260.0,
+            "text": "So, you have already given the installation process of Git Bash on Windows."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 260.0,
+            "end": 263.91999999999996,
+            "text": "Along with that, you have also given a link where you can install it."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 263.91999999999996,
+            "end": 271.03999999999996,
+            "text": "If there are any users who are on Mac OS or Linux, they can also install Git Bash through the same link."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 271.03999999999996,
+            "end": 275.91999999999996,
+            "text": "Now, apart from this, generally on Mac OS, our terminal is already installed."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 276.0,
+            "end": 281.2,
+            "text": "To see the terminal, we can search for the terminal in our Finder and Mac."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 281.2,
+            "end": 285.92,
+            "text": "Here, I have installed Rosetta Terminal but let's suppose I open Terminal."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 285.92,
+            "end": 289.20000000000005,
+            "text": "So, what is this? This is my terminal window."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 289.20000000000005,
+            "end": 293.92,
+            "text": "We can also enlarge it a little bit in size."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 293.92,
+            "end": 295.92,
+            "text": "Now, here we can see something."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 295.92,
+            "end": 298.64,
+            "text": "Here, we can see the name of the folder, Shraddha Khapra."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 298.64,
+            "end": 300.64,
+            "text": "And ZSH."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 300.64,
+            "end": 303.44,
+            "text": "Here, ZSH means Z Shell."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 303.44,
+            "end": 308.8,
+            "text": "Basically, the shell we talked about, which is pre-installed by default in Mac,"
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 308.8,
+            "end": 310.8,
+            "text": "is the same extension."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 310.8,
+            "end": 315.36,
+            "text": "Here, ZSH means that Z Shell is running on this terminal."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 315.36,
+            "end": 319.28,
+            "text": "Similarly, when we run on Windows, we will use Git Bash."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 319.28,
+            "end": 320.72,
+            "text": "But the commands will remain the same."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 320.72,
+            "end": 327.44,
+            "text": "It is not like here, on Mac OS, because I will run on the command system and show you."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 327.44,
+            "end": 332.15999999999997,
+            "text": "So, it is not like the commands running here will not run in your Windows or Linux."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 332.24,
+            "end": 336.24,
+            "text": "The commands here generally run on all the operating systems."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 336.24,
+            "end": 338.0,
+            "text": "So, we don't have to worry about that."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 338.0,
+            "end": 340.96000000000004,
+            "text": "As shown here, we have to follow the same commands."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 340.96000000000004,
+            "end": 345.92,
+            "text": "I am reminding you again that all the Windows users have to install Git Bash first."
+        },
+        {
+            "number": "02. Different Terms related to Terminal",
+            "title": "no_title",
+            "start": 345.92,
+            "end": 348.8,
+            "text": "Then, they have to execute their commands."
+        }
+    ]
+}

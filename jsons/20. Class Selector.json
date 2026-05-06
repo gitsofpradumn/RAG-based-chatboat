@@ -1,0 +1,679 @@
+{
+    "number": "6. Class Selector",
+    "title": "no_title",
+    "full_text": "Next selector is my class selector Like id selector is used to apply a particular element We can also give any element a class attribute For example, I have made an h1 element in my html code I have made a button and a paragraph I want these three colors to be added to the code But I want these three to be equal in color So what is the way to make this possible? If I want to group three elements or multiple elements I can use my class attribute Like id attribute is used to apply a class attribute In h1, class is equal to a Let's suppose I have given my class name a I can give the same class to the button And the same class to the paragraph And as soon as I have given the same class to the three elements If I want to select these three elements I will have to write the name of the class Like if we had sections in our school We had section a, section b, section c Although all the students are of 12th class But if I want to give something to section a I will only call section a So by using the name of the class We have grouped the elements We have grouped the elements here We can change the styling of these To use the name of the class, I will use dot operator I will write dot and then the name of the class The name of the class is a After that curly braces And then I can use my property value pair If I want to give these three elements color red I can keep it here In my property color and value red So in this way, on these three elements My color will be red How? Because I have used their class selector So the basic format of using the class selector Is that I write dot and then I write the class name And after that we write the property value pair So this particular selector is my class selector You can use it to select multiple or different types of elements You can also use it to select some types of elements So you can use it in different ways Let's see an example of this For example, I want to give the color background color green to all the upvotes So what I have to do to do that? I will go to index.html Wherever I have written upvotes I will give the class to every button there Let's write the class as upvote So I have written the class name as id Similarly, I have written the class name as upvote Now, by searching the next upvote button There also the class name is upvote Here also the class name is upvote Here also the class name is upvote We have done this safely And now we will go into style And here I am going to write dot My class name was upvote Now here I am going to give every button the background color green Let's do this safely and refresh So whatever buttons I have given to the class upvote Their color has changed to green color If I wanted, I would have given the class name to an answer Let's give the class name to this answer Let's do this safely and refresh So what happened? The background color of the answer has also become green But the answer is different for now So whatever element you give the same class The background color or the CSS property will be changed For example, if I give the same class name I would have given the last paragraph I would have given this class is equal to Save and now refresh So what happened? The background color of the class has also become green So the class property does not see that You have given the same type of elements to the class You can also give the same class to multiple different types of elements And that same property will be applied to every element Irrespective of their type So for now, it does not look good to see So let's remove it from the paragraph And what can I do here? Refresh it I can also white the text here for my upvote So to white the text, let's give it color To or instead of whiteish Let's take a lighter color Let's suppose Alice blue Save and refresh So this is my upvote button",
+    "chunks": [
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 0.0,
+            "end": 3.2,
+            "text": "Next selector is my class selector"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 3.2,
+            "end": 8.64,
+            "text": "Like id selector is used to apply a particular element"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 8.64,
+            "end": 12.24,
+            "text": "We can also give any element a class attribute"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 12.24,
+            "end": 16.72,
+            "text": "For example, I have made an h1 element in my html code"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 16.72,
+            "end": 21.6,
+            "text": "I have made a button and a paragraph"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 21.6,
+            "end": 27.52,
+            "text": "I want these three colors to be added to the code"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 27.52,
+            "end": 33.12,
+            "text": "But I want these three to be equal in color"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 33.12,
+            "end": 35.68,
+            "text": "So what is the way to make this possible?"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 35.68,
+            "end": 39.68,
+            "text": "If I want to group three elements or multiple elements"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 39.68,
+            "end": 43.28,
+            "text": "I can use my class attribute"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 43.28,
+            "end": 47.120000000000005,
+            "text": "Like id attribute is used to apply a class attribute"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 47.120000000000005,
+            "end": 51.120000000000005,
+            "text": "In h1, class is equal to a"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 51.120000000000005,
+            "end": 53.44,
+            "text": "Let's suppose I have given my class name a"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 53.44,
+            "end": 59.599999999999994,
+            "text": "I can give the same class to the button"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 59.599999999999994,
+            "end": 64.4,
+            "text": "And the same class to the paragraph"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 64.4,
+            "end": 66.56,
+            "text": "And as soon as I have given the same class to the three elements"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 66.56,
+            "end": 68.88,
+            "text": "If I want to select these three elements"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 68.88,
+            "end": 71.92,
+            "text": "I will have to write the name of the class"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 71.92,
+            "end": 74.72,
+            "text": "Like if we had sections in our school"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 74.72,
+            "end": 78.0,
+            "text": "We had section a, section b, section c"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 78.0,
+            "end": 80.56,
+            "text": "Although all the students are of 12th class"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 80.64,
+            "end": 83.68,
+            "text": "But if I want to give something to section a"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 83.68,
+            "end": 86.72,
+            "text": "I will only call section a"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 86.72,
+            "end": 89.28,
+            "text": "So by using the name of the class"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 89.28,
+            "end": 91.52000000000001,
+            "text": "We have grouped the elements"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 91.52000000000001,
+            "end": 93.68,
+            "text": "We have grouped the elements here"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 93.68,
+            "end": 96.08,
+            "text": "We can change the styling of these"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 96.08,
+            "end": 99.68,
+            "text": "To use the name of the class, I will use dot operator"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 99.68,
+            "end": 102.56,
+            "text": "I will write dot and then the name of the class"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 102.56,
+            "end": 103.92,
+            "text": "The name of the class is a"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 103.92,
+            "end": 105.28,
+            "text": "After that curly braces"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 105.28,
+            "end": 108.0,
+            "text": "And then I can use my property value pair"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 108.0,
+            "end": 110.0,
+            "text": "If I want to give these three elements color red"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 110.0,
+            "end": 111.6,
+            "text": "I can keep it here"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 111.6,
+            "end": 115.84,
+            "text": "In my property color and value red"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 115.84,
+            "end": 118.48,
+            "text": "So in this way, on these three elements"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 118.48,
+            "end": 120.48,
+            "text": "My color will be red"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 120.48,
+            "end": 123.52,
+            "text": "How? Because I have used their class selector"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 123.52,
+            "end": 125.84,
+            "text": "So the basic format of using the class selector"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 125.84,
+            "end": 128.96,
+            "text": "Is that I write dot and then I write the class name"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 128.96,
+            "end": 131.68,
+            "text": "And after that we write the property value pair"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 131.68,
+            "end": 135.04,
+            "text": "So this particular selector is my class selector"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 135.12,
+            "end": 139.51999999999998,
+            "text": "You can use it to select multiple or different types of elements"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 139.51999999999998,
+            "end": 142.64,
+            "text": "You can also use it to select some types of elements"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 142.64,
+            "end": 144.88,
+            "text": "So you can use it in different ways"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 144.88,
+            "end": 146.48,
+            "text": "Let's see an example of this"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 146.48,
+            "end": 155.35999999999999,
+            "text": "For example, I want to give the color background color green to all the upvotes"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 155.35999999999999,
+            "end": 157.04,
+            "text": "So what I have to do to do that?"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 157.04,
+            "end": 158.79999999999998,
+            "text": "I will go to index.html"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 158.79999999999998,
+            "end": 160.79999999999998,
+            "text": "Wherever I have written upvotes"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 160.79999999999998,
+            "end": 163.44,
+            "text": "I will give the class to every button there"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 163.76,
+            "end": 166.8,
+            "text": "Let's write the class as upvote"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 166.8,
+            "end": 169.04,
+            "text": "So I have written the class name as id"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 169.04,
+            "end": 171.2,
+            "text": "Similarly, I have written the class name as upvote"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 171.2,
+            "end": 173.44,
+            "text": "Now, by searching the next upvote button"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 173.44,
+            "end": 175.2,
+            "text": "There also the class name is upvote"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 175.2,
+            "end": 176.96,
+            "text": "Here also the class name is upvote"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 176.96,
+            "end": 178.48,
+            "text": "Here also the class name is upvote"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 178.48,
+            "end": 179.68,
+            "text": "We have done this safely"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 179.68,
+            "end": 181.44,
+            "text": "And now we will go into style"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 181.44,
+            "end": 183.84,
+            "text": "And here I am going to write dot"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 183.84,
+            "end": 186.07999999999998,
+            "text": "My class name was upvote"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 186.07999999999998,
+            "end": 190.48,
+            "text": "Now here I am going to give every button the background color green"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 190.48,
+            "end": 193.36,
+            "text": "Let's do this safely and refresh"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 193.36,
+            "end": 197.92000000000002,
+            "text": "So whatever buttons I have given to the class upvote"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 197.92000000000002,
+            "end": 200.96,
+            "text": "Their color has changed to green color"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 200.96,
+            "end": 204.96,
+            "text": "If I wanted, I would have given the class name to an answer"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 204.96,
+            "end": 206.88000000000002,
+            "text": "Let's give the class name to this answer"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 206.88000000000002,
+            "end": 208.32000000000002,
+            "text": "Let's do this safely and refresh"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 208.32000000000002,
+            "end": 208.96,
+            "text": "So what happened?"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 208.96,
+            "end": 211.76000000000002,
+            "text": "The background color of the answer has also become green"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 211.76000000000002,
+            "end": 213.68,
+            "text": "But the answer is different for now"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 213.68,
+            "end": 216.72000000000003,
+            "text": "So whatever element you give the same class"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 216.72000000000003,
+            "end": 220.16000000000003,
+            "text": "The background color or the CSS property will be changed"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 220.16000000000003,
+            "end": 223.20000000000002,
+            "text": "For example, if I give the same class name"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 223.2,
+            "end": 226.23999999999998,
+            "text": "I would have given the last paragraph"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 226.23999999999998,
+            "end": 228.23999999999998,
+            "text": "I would have given this class is equal to"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 230.72,
+            "end": 232.32,
+            "text": "Save and now refresh"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 232.32,
+            "end": 232.88,
+            "text": "So what happened?"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 232.88,
+            "end": 236.0,
+            "text": "The background color of the class has also become green"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 236.0,
+            "end": 238.23999999999998,
+            "text": "So the class property does not see that"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 238.23999999999998,
+            "end": 240.64,
+            "text": "You have given the same type of elements to the class"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 240.64,
+            "end": 243.6,
+            "text": "You can also give the same class to multiple different types of elements"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 243.6,
+            "end": 246.64,
+            "text": "And that same property will be applied to every element"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 246.64,
+            "end": 248.39999999999998,
+            "text": "Irrespective of their type"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 248.39999999999998,
+            "end": 250.48,
+            "text": "So for now, it does not look good to see"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 250.48,
+            "end": 252.64,
+            "text": "So let's remove it from the paragraph"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 252.64,
+            "end": 254.48,
+            "text": "And what can I do here?"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 254.48,
+            "end": 256.0,
+            "text": "Refresh it"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 256.0,
+            "end": 259.52,
+            "text": "I can also white the text here for my upvote"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 259.52,
+            "end": 262.08,
+            "text": "So to white the text, let's give it color"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 262.08,
+            "end": 263.52,
+            "text": "To or instead of whiteish"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 263.52,
+            "end": 264.96,
+            "text": "Let's take a lighter color"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 264.96,
+            "end": 266.56,
+            "text": "Let's suppose Alice blue"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 266.56,
+            "end": 268.32,
+            "text": "Save and refresh"
+        },
+        {
+            "number": "6. Class Selector",
+            "title": "no_title",
+            "start": 268.32,
+            "end": 270.96,
+            "text": "So this is my upvote button"
+        }
+    ]
+}

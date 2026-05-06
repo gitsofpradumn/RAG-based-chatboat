@@ -1,0 +1,399 @@
+{
+    "number": "5. Id Selector",
+    "title": "no_title",
+    "full_text": "Next selector is my ID selector We talked about IDs once, where we talked about it, when we studied forms In forms, whenever we define an input type, we would write a label with every input type And in the label, we would write an attribute with the name for And in the input, we would write an id attribute For example, I gave it id, my id So here, I would write in form, for my id So these are both things, I had to write the same so that our browser knows that the label is written for this input So once we have already read the IDs and the same means that the ID we had learned in the forms If we talk about ID in detail, then ID is an element, a particular single element to be selected It is not like all the elements will be selected, the element in which we have written that ID We will select the same element using the elements id attribute And id is always, although we can give multiple elements the same id, but it is not advisable We are always giving a unique id for one element So for example, if I took any element, let's suppose I took an h1 heading, which I gave id id is equal to my id Now to select this h1, what I have to write in id selector? I have to write hash So we used to write hash at the time of the hex code, I have to write hash anyway And then I have to write my id So I used my id and this is absolutely case sensitive If here m is written in small, then m will also come here, if it was written in capital, then it would also come in capital So by doing hash my id, now I can define any property and value for this particular element So if I want to apply CSS on this h1, I have made a lot of h1 But if I want to apply CSS on this one, then I can use id selector Let's see an example of this Let's suppose I have made my own buttons, one is my login button and one is my sign up button What I am going to do is, I will give these two buttons in a different style So first of all, let's find these buttons, here is my login button and here is my sign up button I have already given these buttons id, I have given login id and sign up button If we want, we can name any id, if we want, we can give it button 1 or 2 But it won't be very intuitive We should always give this type of id and class in programming Which will be known as soon as we see what is the element and what it does So to make it a little intuitive, we have kept login and sign up So first of all, let's style our login button To style the login button, we give it background color white Now its background color is grey, so we will change it to white So for this, let's write id selector, hash and login After that curly braces, background color, we give it white Let's do this, save and now refresh So now its background color is equal to white, let's do sign up button Sign up button is background color, we are going to keep the color of the reddish color So in index.html, this is my id, sign up Let's select this too, using my id selector So sign up, we are going to give this background color I can already see it here, let's do this, save and refresh Now along with this, let's change the color of text to white So color to white, let's do this, save and now refresh So this is my login button, this is my sign up button Now nothing happens by clicking it, we will read all those things after CSS But now, what I did, I applied style, but there was a style that was applied only on login It is not that I gave the login background white, so the color of the answer button has changed Or the color of the upvote button has changed, only the color of login has changed Here only the color of sign up and background has changed So in this way, we use our id selector to apply any particular element And we are going to use id selector more commonly, so we are going to remember this",
+    "chunks": [
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 0.0,
+            "end": 3.72,
+            "text": "Next selector is my ID selector"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 3.72,
+            "end": 9.36,
+            "text": "We talked about IDs once, where we talked about it, when we studied forms"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 9.36,
+            "end": 16.0,
+            "text": "In forms, whenever we define an input type, we would write a label with every input type"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 16.0,
+            "end": 19.76,
+            "text": "And in the label, we would write an attribute with the name for"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 19.76,
+            "end": 22.76,
+            "text": "And in the input, we would write an id attribute"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 22.76,
+            "end": 25.92,
+            "text": "For example, I gave it id, my id"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 26.44,
+            "end": 29.92,
+            "text": "So here, I would write in form, for my id"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 29.92,
+            "end": 37.24,
+            "text": "So these are both things, I had to write the same so that our browser knows that the label is written for this input"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 37.24,
+            "end": 42.92,
+            "text": "So once we have already read the IDs and the same means that the ID we had learned in the forms"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 42.92,
+            "end": 49.92,
+            "text": "If we talk about ID in detail, then ID is an element, a particular single element to be selected"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 49.92,
+            "end": 55.24,
+            "text": "It is not like all the elements will be selected, the element in which we have written that ID"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 55.24,
+            "end": 59.24,
+            "text": "We will select the same element using the elements id attribute"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 59.24,
+            "end": 66.24000000000001,
+            "text": "And id is always, although we can give multiple elements the same id, but it is not advisable"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 66.24000000000001,
+            "end": 70.56,
+            "text": "We are always giving a unique id for one element"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 70.56,
+            "end": 77.56,
+            "text": "So for example, if I took any element, let's suppose I took an h1 heading, which I gave id"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 77.56,
+            "end": 81.56,
+            "text": "id is equal to my id"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 81.56,
+            "end": 87.56,
+            "text": "Now to select this h1, what I have to write in id selector? I have to write hash"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 87.56,
+            "end": 90.56,
+            "text": "So we used to write hash at the time of the hex code, I have to write hash anyway"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 90.56,
+            "end": 93.56,
+            "text": "And then I have to write my id"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 93.56,
+            "end": 96.56,
+            "text": "So I used my id and this is absolutely case sensitive"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 96.56,
+            "end": 101.56,
+            "text": "If here m is written in small, then m will also come here, if it was written in capital, then it would also come in capital"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 101.56,
+            "end": 108.56,
+            "text": "So by doing hash my id, now I can define any property and value for this particular element"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 108.56,
+            "end": 113.56,
+            "text": "So if I want to apply CSS on this h1, I have made a lot of h1"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 113.56,
+            "end": 119.56,
+            "text": "But if I want to apply CSS on this one, then I can use id selector"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 119.56,
+            "end": 121.56,
+            "text": "Let's see an example of this"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 121.56,
+            "end": 125.56,
+            "text": "Let's suppose I have made my own buttons, one is my login button and one is my sign up button"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 125.56,
+            "end": 129.56,
+            "text": "What I am going to do is, I will give these two buttons in a different style"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 129.56,
+            "end": 133.56,
+            "text": "So first of all, let's find these buttons, here is my login button and here is my sign up button"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 133.56,
+            "end": 139.56,
+            "text": "I have already given these buttons id, I have given login id and sign up button"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 139.56,
+            "end": 144.56,
+            "text": "If we want, we can name any id, if we want, we can give it button 1 or 2"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 144.56,
+            "end": 146.56,
+            "text": "But it won't be very intuitive"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 146.56,
+            "end": 151.56,
+            "text": "We should always give this type of id and class in programming"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 151.56,
+            "end": 155.56,
+            "text": "Which will be known as soon as we see what is the element and what it does"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 155.56,
+            "end": 159.56,
+            "text": "So to make it a little intuitive, we have kept login and sign up"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 159.56,
+            "end": 162.56,
+            "text": "So first of all, let's style our login button"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 162.56,
+            "end": 165.56,
+            "text": "To style the login button, we give it background color white"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 165.56,
+            "end": 169.56,
+            "text": "Now its background color is grey, so we will change it to white"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 169.56,
+            "end": 174.56,
+            "text": "So for this, let's write id selector, hash and login"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 174.56,
+            "end": 178.56,
+            "text": "After that curly braces, background color, we give it white"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 178.56,
+            "end": 180.56,
+            "text": "Let's do this, save and now refresh"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 180.56,
+            "end": 184.56,
+            "text": "So now its background color is equal to white, let's do sign up button"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 184.56,
+            "end": 188.56,
+            "text": "Sign up button is background color, we are going to keep the color of the reddish color"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 188.56,
+            "end": 193.56,
+            "text": "So in index.html, this is my id, sign up"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 193.56,
+            "end": 196.56,
+            "text": "Let's select this too, using my id selector"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 196.56,
+            "end": 201.56,
+            "text": "So sign up, we are going to give this background color"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 201.56,
+            "end": 205.56,
+            "text": "I can already see it here, let's do this, save and refresh"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 205.56,
+            "end": 210.56,
+            "text": "Now along with this, let's change the color of text to white"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 210.56,
+            "end": 214.56,
+            "text": "So color to white, let's do this, save and now refresh"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 214.56,
+            "end": 217.56,
+            "text": "So this is my login button, this is my sign up button"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 217.56,
+            "end": 221.56,
+            "text": "Now nothing happens by clicking it, we will read all those things after CSS"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 221.56,
+            "end": 227.56,
+            "text": "But now, what I did, I applied style, but there was a style that was applied only on login"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 227.56,
+            "end": 232.56,
+            "text": "It is not that I gave the login background white, so the color of the answer button has changed"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 232.56,
+            "end": 236.56,
+            "text": "Or the color of the upvote button has changed, only the color of login has changed"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 236.56,
+            "end": 239.56,
+            "text": "Here only the color of sign up and background has changed"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 239.56,
+            "end": 244.56,
+            "text": "So in this way, we use our id selector to apply any particular element"
+        },
+        {
+            "number": "5. Id Selector",
+            "title": "no_title",
+            "start": 244.56,
+            "end": 249.56,
+            "text": "And we are going to use id selector more commonly, so we are going to remember this"
+        }
+    ]
+}
